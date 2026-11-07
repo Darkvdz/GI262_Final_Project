@@ -4,7 +4,7 @@ using System;
 
 public class InputReader : MonoBehaviour
 {
-    private InputMaps input;
+    private InputMap input;
 
     // Movement Value
     public Vector2 MoveValue { get; private set; }
@@ -17,7 +17,7 @@ public class InputReader : MonoBehaviour
     {
         if (input == null)
         {
-            input = new InputMaps();
+            input = new InputMap();
         }
     }
 

@@ -1,7 +1,20 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.Rendering.Universal;
 
 public class FlashLight : MonoBehaviour
 {
+    public static FlashLight Instance { get; private set; }
+
+    [Header("Flashlight Settings")]
+    public Light2D spotLight;
+    public float batteryAmount = 100f;
+    public float currentbattery = 100f;
+    [SerializeField] private float drainRate = 2f;
+    [SerializeField] private  float batteryRemain;
+
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
