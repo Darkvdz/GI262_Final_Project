@@ -14,6 +14,8 @@ public class Player : MonoBehaviour
     [Header("Settings")]
     [SerializeField] private float moveSpeed = 5f;
 
+    [SerializeField] private bool isCrouch = false;
+
     private void Awake()
     {
         input = GetComponent<InputReader>();
@@ -24,6 +26,7 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
+        Crouch();
         Move();
     }
 
@@ -32,6 +35,11 @@ public class Player : MonoBehaviour
     private void Move()
     {
         rb.linearVelocity = input.MoveValue * moveSpeed;
+    }
+
+    private void Crouch()
+    {
+        isCrouch = input.CrouchValue;
     }
 
     #endregion
