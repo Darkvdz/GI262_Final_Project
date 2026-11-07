@@ -7,6 +7,8 @@ public abstract class FurnitureObject : MonoBehaviour
     protected bool isLock = false;
     private bool isOnArea = false;
 
+    private bool isInteract = false;
+
     public InputReader input { get; private set; }
 
     public virtual void Interact() 
@@ -19,7 +21,6 @@ public abstract class FurnitureObject : MonoBehaviour
 
     protected virtual void Active(Player player) 
     {
-    
     }
 
 
