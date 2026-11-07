@@ -1,9 +1,9 @@
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D))]
-
 [RequireComponent(typeof(InputReader))]
 [RequireComponent(typeof(FlashLight))]
+
 public class Player : MonoBehaviour
 {
     public InputReader input { get; private set; }
