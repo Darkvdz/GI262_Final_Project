@@ -401,6 +401,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
   moveSpeed: 5
+  isCrouch: 0
 --- !u!114 &71651410
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -413,7 +414,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 835e9289b4b3b0a42b6376595ef859bd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlashLight
-  spotLight: {fileID: 0}
+  spotLight: {fileID: 629476836}
   batteryAmount: 100
   currentbattery: 100
   drainRate: 2
