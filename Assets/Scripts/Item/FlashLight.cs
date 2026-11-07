@@ -13,7 +13,23 @@ public class FlashLight : MonoBehaviour
     [SerializeField] private float drainRate = 2f;
     [SerializeField] private  float batteryRemain;
 
+    private InputReader inputReader;
+    private Camera mainCam;
+    private bool isOn = true;
 
+    private void Awake()
+    {
+        if (Instance == null)
+        {
+            Instance = this;
+        }
+        else
+        {
+            Destroy(gameObject);
+            return;
+        }
+        inputReader = GetComponent<InputReader>();
+    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
