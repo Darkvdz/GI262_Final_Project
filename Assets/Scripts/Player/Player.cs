@@ -7,7 +7,7 @@ using UnityEngine;
 public class Player : MonoBehaviour
 {
     public InputReader input { get; private set; }
-    public FlashLight flashLight { get; private set; };
+    public FlashLight flashLight { get; private set; }
 
     private Rigidbody2D rb;
 
