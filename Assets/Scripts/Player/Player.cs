@@ -41,6 +41,7 @@ public class Player : MonoBehaviour
         flashLight = GetComponent<FlashLight>();
 
         rb = GetComponent<Rigidbody2D>();
+        rb.gravityScale = 0;
 
         CurrentHealth = maxHealth;
         CurrentStamina = maxStamina;
