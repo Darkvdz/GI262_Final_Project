@@ -64,11 +64,6 @@ public class Player : MonoBehaviour
         rb.linearVelocity = input.MoveValue * speed_;
     }
 
-    private void Runnning()
-    {
-        throw new System.NotImplementedException();
-    }
-
     #endregion
 
     #region Hide Set
@@ -76,6 +71,11 @@ public class Player : MonoBehaviour
     public void SetPlayerHide(bool status) 
     {
         isHide = status;
+    }
+
+    public bool GetPlayerHide()
+    {
+        return isHide;
     }
 
     #endregion
