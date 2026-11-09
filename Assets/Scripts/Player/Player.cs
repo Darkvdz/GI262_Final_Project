@@ -9,30 +9,46 @@ public class Player : MonoBehaviour
     public static Player Instance { get; private set; }
     public InputReader input { get; private set; }
     public FlashLight flashLight { get; private set; }
+    public UIManager UIManager_;
+    private PlayerHUD HUD;
 
     private Rigidbody2D rb;
 
     [Header("Settings")]
-    [SerializeField] private float moveSpeed = 5f;
+    [SerializeField] private float maxHealth = 100f;
+    public float CurrentHealth { get; private set; }
 
-    [SerializeField] private bool isCrouch = false;
+    [SerializeField] private float maxStamina = 100f;
+    public float CurrentStamina { get; private set; }
+
+    [SerializeField] private float moveSpeed = 5f;
+    [SerializeField] private float runSpeedMultiplier = 1.5f;
 
     [Header("Staus")]
     private bool isHide = false;
 
 
+    private bool isCrouch => input.CrouchValue;
+
     private void Awake()
     {
         Instance = this;
+
+        UIManager_ = UIManager.Instance;
+        if (UIManager_ != null) { HUD = UIManager_.HUD; }
+
         input = GetComponent<InputReader>();
         flashLight = GetComponent<FlashLight>();
 
         rb = GetComponent<Rigidbody2D>();
+        rb.gravityScale = 0;
+
+        CurrentHealth = maxHealth;
+        CurrentStamina = maxStamina;
     }
 
     private void Update()
     {
-        Crouch();
         Move();
     }
 
@@ -40,12 +56,13 @@ public class Player : MonoBehaviour
 
     private void Move()
     {
-        rb.linearVelocity = input.MoveValue * moveSpeed;
-    }
+        float speed_ = moveSpeed;
 
-    private void Crouch()
-    {
-        isCrouch = input.CrouchValue;
+        if (input.RunValue)
+        {
+            speed_ *= runSpeedMultiplier;
+        }
+        rb.linearVelocity = input.MoveValue * speed_;
     }
 
     #endregion
@@ -55,6 +72,11 @@ public class Player : MonoBehaviour
     public void SetPlayerHide(bool status) 
     {
         isHide = status;
+    }
+
+    public bool GetPlayerHide()
+    {
+        return isHide;
     }
 
     #endregion
