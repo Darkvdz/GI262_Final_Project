@@ -22,14 +22,15 @@ public class Player : MonoBehaviour
     public float CurrentStamina { get; private set; }
 
     [SerializeField] private float moveSpeed = 5f;
+    [SerializeField] private float runSpeedMultiplier = 1.5f;
 
-    [SerializeField] private bool isCrouch = false;
+    private bool isCrouch => input.CrouchValue;
     private void Awake()
     {
         Instance = this;
 
         UIManager_ = UIManager.Instance;
-        HUD = UIManager_.HUD;
+        if (UIManager_ != null) { HUD = UIManager_.HUD; }
 
         input = GetComponent<InputReader>();
         flashLight = GetComponent<FlashLight>();
@@ -42,7 +43,6 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
-        Crouch();
         Move();
     }
 
@@ -50,12 +50,13 @@ public class Player : MonoBehaviour
 
     private void Move()
     {
-        rb.linearVelocity = input.MoveValue * moveSpeed;
-    }
+        float speed_ = moveSpeed;
 
-    private void Crouch()
-    {
-        isCrouch = input.CrouchValue;
+        if (input.RunValue)
+        {
+            speed_ *= runSpeedMultiplier;
+        }
+        rb.linearVelocity = input.MoveValue * speed_;
     }
 
     private void Runnning()
