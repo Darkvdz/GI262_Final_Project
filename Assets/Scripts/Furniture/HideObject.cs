@@ -46,7 +46,7 @@ public class HideObject : FurnitureObject
     {
         base.OnTriggerEnter2D(collision);
 
-
+        print("ss2");
         if (collision.gameObject.CompareTag("Player"))
         {
             if (isCrouchUse)
