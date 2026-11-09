@@ -16,6 +16,11 @@ public class Player : MonoBehaviour
     [SerializeField] private float moveSpeed = 5f;
 
     [SerializeField] private bool isCrouch = false;
+
+    [Header("Staus")]
+    private bool isHide = false;
+
+
     private void Awake()
     {
         Instance = this;
@@ -44,4 +49,14 @@ public class Player : MonoBehaviour
     }
 
     #endregion
+
+    #region Hide Set
+
+    public void SetPlayerHide(bool status) 
+    {
+        isHide = status;
+    }
+
+    #endregion
+
 }
