@@ -9,10 +9,18 @@ public class Player : MonoBehaviour
     public static Player Instance { get; private set; }
     public InputReader input { get; private set; }
     public FlashLight flashLight { get; private set; }
+    public UIManager UIManager_;
+    private PlayerHUD HUD;
 
     private Rigidbody2D rb;
 
     [Header("Settings")]
+    [SerializeField] private float maxHealth = 100f;
+    public float CurrentHealth { get; private set; }
+
+    [SerializeField] private float maxStamina = 100f;
+    public float CurrentStamina { get; private set; }
+
     [SerializeField] private float moveSpeed = 5f;
 
     [SerializeField] private bool isCrouch = false;
@@ -24,10 +32,17 @@ public class Player : MonoBehaviour
     private void Awake()
     {
         Instance = this;
+
+        UIManager_ = UIManager.Instance;
+        HUD = UIManager_.HUD;
+
         input = GetComponent<InputReader>();
         flashLight = GetComponent<FlashLight>();
 
         rb = GetComponent<Rigidbody2D>();
+
+        CurrentHealth = maxHealth;
+        CurrentStamina = maxStamina;
     }
 
     private void Update()
@@ -46,6 +61,11 @@ public class Player : MonoBehaviour
     private void Crouch()
     {
         isCrouch = input.CrouchValue;
+    }
+
+    private void Runnning()
+    {
+        throw new System.NotImplementedException();
     }
 
     #endregion
