@@ -1,17 +1,28 @@
 using UnityEngine;
 using UnityEngine.AI;
 
-public abstract class Ghostbase : MonoBehaviour
+public enum EnumGhostStage
+{
+    Idle,
+    Patrol,
+    Chasing
+}
+
+public abstract class GhostBase : MonoBehaviour
 {
     [Header("Ghost Base Settings")]
-    public Transform target;
+    //public Transform target;
+    public Transform playerTarget;
+
     [SerializeField] private float walkSpeed;
     [SerializeField] private float runSpeed;
 
+    protected EnumGhostStage stage;
     protected NavMeshAgent agent;
 
+    private bool isHiding = false;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
     protected virtual void Start()
     {
         agent = GetComponent<NavMeshAgent>();
@@ -21,10 +32,11 @@ public abstract class Ghostbase : MonoBehaviour
 
         agent.speed = walkSpeed;
 
+        stage = EnumGhostStage.Idle;
 
     }
 
-    // Update is called once per frame
+
     protected virtual void Update()
     {
         Movement(); 
@@ -36,9 +48,20 @@ public abstract class Ghostbase : MonoBehaviour
 
     private void Movement()
     {
-        if (target != null)
+        if (stage == EnumGhostStage.Idle) return;
+
+        if (stage == EnumGhostStage.Chasing)
         {
-            agent.SetDestination(target.position);
+            if (playerTarget != null)
+            {
+                agent.speed = runSpeed;
+                agent.SetDestination(playerTarget.position);
+            }
+        }
+
+        else if (stage == EnumGhostStage.Patrol)
+        {
+            agent.speed = walkSpeed;
         }
     }
 }
