@@ -8,6 +8,7 @@ public class InputReader : MonoBehaviour
 
     // Movement Value
     public Vector2 MoveValue { get; private set; }
+    public bool RunValue { get; private set; }
     public bool CrouchValue { get; private set; } = false;
 
     // Action
@@ -29,6 +30,9 @@ public class InputReader : MonoBehaviour
         input.Gameplay.Move.performed += OnMove;
         input.Gameplay.Move.canceled += OnMove;
 
+        input.Gameplay.Run.performed += OnRun;
+        input.Gameplay.Run.canceled += OnRun;
+
         input.Gameplay.Crouch.performed += OnCrouch;
         input.Gameplay.Crouch.canceled += OnCrouch;
 
@@ -41,6 +45,9 @@ public class InputReader : MonoBehaviour
     {
         input.Gameplay.Move.performed -= OnMove;
         input.Gameplay.Move.canceled -= OnMove;
+
+        input.Gameplay.Run.performed -= OnRun;
+        input.Gameplay.Run.canceled -= OnRun;
 
         input.Gameplay.Crouch.performed -= OnCrouch;
         input.Gameplay.Crouch.canceled -= OnCrouch;
@@ -57,6 +64,18 @@ public class InputReader : MonoBehaviour
     private void OnMove(InputAction.CallbackContext context)
     {
         MoveValue = context.ReadValue<Vector2>();
+    }
+
+    private void OnRun(InputAction.CallbackContext context)
+    {
+        if (context.performed)
+        {
+            RunValue = true;
+        }
+        else
+        {
+            RunValue = false;
+        }
     }
 
     private void OnCrouch(InputAction.CallbackContext context)
