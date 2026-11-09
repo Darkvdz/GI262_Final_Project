@@ -25,21 +25,105 @@ public class FlashLight : MonoBehaviour
         }
         else
         {
-            Destroy(gameObject);
+            Destroy(this);
             return;
         }
+
         inputReader = GetComponent<InputReader>();
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        mainCam= Camera.main;
+        currentbattery = batteryAmount;
+        batteryRemain = currentbattery;
+
+        if (spotLight == null)
+        {
+            spotLight = GetComponentInChildren<Light2D>();
+        }
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        RotateFlashlight();
+        DrainBattery();
     }
+
+    private void OnEnable()
+    {
+        if (inputReader != null)
+        {
+            inputReader.FlashLightEvent += TogglePower;
+        }
+    }
+
+    private void OnDisable()
+    {
+        if (inputReader != null)
+        {
+            inputReader.FlashLightEvent -= TogglePower;
+        }
+    }
+
+    #region Roatate
+
+    private void RotateFlashlight()
+    {
+        if (Mouse.current == null || mainCam == null || spotLight == null) return;
+
+        Vector2 mouseScreenPos = Mouse.current.position.ReadValue();
+        Vector3 mouseWorldPos = mainCam.ScreenToWorldPoint(mouseScreenPos);
+
+        Vector2 lookDir = mouseWorldPos - spotLight.transform.position;
+        float angle = Mathf.Atan2(lookDir.y, lookDir.x) * Mathf.Rad2Deg;
+
+        spotLight.transform.rotation = Quaternion.Euler(0f, 0f, angle - 90f);
+    }
+    #endregion
+
+    #region Battery Management
+
+    private void DrainBattery()
+    {
+        if (isOn && currentbattery > 0f)
+        {
+            currentbattery -= drainRate * Time.deltaTime;
+            batteryRemain = currentbattery;
+
+            if (currentbattery <= 0f)
+            {
+                currentbattery = 0f;
+                batteryRemain = 0f;
+                isOn = false;
+                if (spotLight != null) spotLight.enabled = false;
+            }
+        }
+    }
+
+    public void TogglePower()
+    {
+        if (currentbattery <= 0f) return;
+
+        isOn = !isOn;
+        if (spotLight != null)
+        {
+            spotLight.enabled = isOn;
+        }
+    }
+
+    public void RefillBattery(float amount)
+    {
+        currentbattery = Mathf.Clamp(currentbattery + amount, 0f, batteryAmount);
+        batteryRemain = currentbattery;
+
+        if (currentbattery > 0f && isOn && spotLight != null)
+        {
+            spotLight.enabled = true;
+        }
+    }
+    #endregion
 }

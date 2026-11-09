@@ -6,17 +6,20 @@ public class Battery : ItemBase
 
     public override void Use()
     {
-      
-    }
-
-
-    private void OnTriggerEnter(Collider other)
-    {
-        if (other.CompareTag("Player"))
+        if (FlashLight.Instance != null)
         {
-           Use();
+            FlashLight.Instance.RefillBattery(energyAmount);
+            Destroy(gameObject);
         }
     }
 
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            Use();
+        }
+    }
 
 }

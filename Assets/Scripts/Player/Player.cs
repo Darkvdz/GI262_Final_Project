@@ -1,11 +1,12 @@
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D))]
-
 [RequireComponent(typeof(InputReader))]
 [RequireComponent(typeof(FlashLight))]
+
 public class Player : MonoBehaviour
 {
+    public static Player Instance { get; private set; }
     public InputReader input { get; private set; }
     public FlashLight flashLight { get; private set; }
 
@@ -15,9 +16,9 @@ public class Player : MonoBehaviour
     [SerializeField] private float moveSpeed = 5f;
 
     [SerializeField] private bool isCrouch = false;
-
     private void Awake()
     {
+        Instance = this;
         input = GetComponent<InputReader>();
         flashLight = GetComponent<FlashLight>();
 
