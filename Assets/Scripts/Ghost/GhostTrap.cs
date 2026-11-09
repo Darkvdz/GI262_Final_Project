@@ -1,0 +1,79 @@
+using UnityEngine;
+
+public class GhostTrap : GhostBase
+{
+    [Header("Ghost Trap Settings")]
+    [SerializeField] private float trapRadius = 2f;
+    //[SerializeField] private float timeToDie = 5f;
+    [SerializeField] private float trapCooldown = 3f;
+
+    private bool isTrapping = false;
+    private bool isCooldown = false;
+    private float cooldownTimer = 0f;
+
+    protected override void Start()
+    {
+        base.Start();
+
+        agent.speed = 0f;
+    }
+
+    protected override void Update()
+    {
+        base.Update();
+
+        if (isCooldown)
+        {
+            cooldownTimer -= Time.deltaTime;
+            if (cooldownTimer <= 0f)
+            {
+                isCooldown = false;
+            }
+        }
+    }
+
+    protected override void Behavior()
+    {
+        if (isTrapping || isCooldown || playerTarget == null) return;
+
+        float distanceToPlayer = Vector3.Distance(transform.position, playerTarget.position);
+
+        if (distanceToPlayer <= trapRadius)
+        {
+            Attack(playerTarget);
+        }
+    }
+
+
+    protected override void Attack(Transform targetPlayer)
+    {
+        isTrapping = true;
+
+        if (EventTrap.Instance != null)
+        {
+            EventTrap.Instance.StartEvent(this);
+
+            if (Player.Instance != null)
+            {
+                Player.Instance.input.enabled = false;
+                Player.Instance.GetComponent<Rigidbody2D>().linearVelocity = Vector2.zero;
+            }
+        }
+
+    }
+
+    public void PlayerEscaped()
+    {
+        isTrapping = false;
+        isCooldown = true;
+        cooldownTimer = trapCooldown;
+
+        if (Player.Instance != null)
+        {
+            Player.Instance.input.enabled = true;
+            print("Player has escaped the trap!");
+        }
+    }
+
+
+}
