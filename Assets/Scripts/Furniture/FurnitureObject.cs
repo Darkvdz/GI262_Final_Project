@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(InputReader))]
 
@@ -9,12 +10,39 @@ public abstract class FurnitureObject : MonoBehaviour
 
     private bool isInteract = false;
 
-    public InputReader input { get; private set; }
+    public Player player { get; private set; }
+
+
+
+
+    #region OnInteractSetting
+    private void Awake()
+    {
+        player = Player.Instance;
+    }
+    private void OnEnable()
+    {
+        
+         player.input.InteractEvent += Interact;
+
+    }
+
+    private void OnDisable()
+    {
+        
+         player.input.InteractEvent -= Interact;
+        
+    }
+
+    #endregion
 
     public virtual void Interact() 
     {
+        print("checkkk");
+
         if (isOnArea)
         {
+            print("work");
             Active(Player.Instance); 
         }
     }
@@ -27,6 +55,7 @@ public abstract class FurnitureObject : MonoBehaviour
     #region OnTriger
     protected virtual void OnTriggerEnter2D(Collider2D collision)
     {
+        print("ss");
         if (collision.gameObject.CompareTag("Player"))
         {
             isOnArea = true;
@@ -44,24 +73,6 @@ public abstract class FurnitureObject : MonoBehaviour
 
     #endregion
 
-    #region OnInteractSetting
-
-    private void OnEnable()
-    {
-        if (input != null)
-        {
-            input.InteractEvent += Interact;
-        }
-    }
-
-    private void OnDisable()
-    {
-        if (input != null)
-        {
-            input.InteractEvent -= Interact;
-        }
-    }
-
-    #endregion
+    
 
 }
