@@ -7,18 +7,41 @@ public class HideObject : FurnitureObject
 
     protected override void Active(Player player)
     {
-        if (isCrouchUse)
-        {
-
-        }
-        else 
-        {
         
-        }
     }
 
 
     #region isCrouchUse
+
+    protected override void OnTriggerEnter2D(Collider2D collision)
+    {
+        base.OnTriggerEnter2D(collision);
+
+
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            if (isCrouchUse)
+            {
+
+            }
+        }
+
+    }
+
+    protected override void OnTriggerExit2D(Collider2D collision)
+    {
+        base.OnTriggerExit2D(collision);
+
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            if (isCrouchUse)
+            {
+
+            }
+        }
+
+    }
+
 
     #endregion
 
