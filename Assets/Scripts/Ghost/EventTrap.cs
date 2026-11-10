@@ -51,7 +51,6 @@ public class EventTrap : MonoBehaviour
 
         print("Ghost catch u");
 
-        // 3. สั่งรัน Coroutine
         if (trapCoroutine != null) StopCoroutine(trapCoroutine);
         trapCoroutine = StartCoroutine(DamageSequence());
     }
