@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.AI;
+using System.Collections;
 
 public class GhostPatrol : GhostBase
 {
@@ -8,21 +9,22 @@ public class GhostPatrol : GhostBase
     public float waitDuration = 2f;
     public float detectRadius = 7f;
 
+    [Header("Hitbox Attacking")]
+    public Transform hitPoint;
+    public LayerMask playerLayer;
     public float attackRadius = 1.5f;
 
     private float waitTimer = 0f;
     private bool isWaiting = false;
 
-
-
-    protected virtual void Start()
+    protected override void Start()
     {
         base.Start();
 
         stage = EnumGhostStage.Patrol;
     }
 
-    protected virtual void Update()
+    protected override void Update()
     {
         base.Update();
     }
@@ -31,6 +33,8 @@ public class GhostPatrol : GhostBase
     #region Behavior
     protected override void Behavior()
     {
+        if (stage == EnumGhostStage.Attacking) return;  
+
         #region stage Chasing
 
         if (playerTarget != null)
@@ -39,7 +43,6 @@ public class GhostPatrol : GhostBase
 
             if (distanceToPlayer <= attackRadius)
             {
-                agent.ResetPath();
                 Attack(playerTarget);
             }
             else if (distanceToPlayer <= detectRadius)
@@ -85,11 +88,50 @@ public class GhostPatrol : GhostBase
 
     protected override void Attack(Transform targetPlayer)
     {
-        print("Ghost Patrol is attacking the player!");
+        if (!isAttacking && !isCooldown)
+        {
+            StartCoroutine(AttackRoutine());
+        }
     }
 
     #endregion
 
+    #region Attack Routine
+
+    private IEnumerator AttackRoutine()
+    {
+        isAttacking = true;
+        stage = EnumGhostStage.Attacking;
+        agent.ResetPath();
+
+        yield return new WaitForSeconds(attackDelay);
+
+        Vector2 checkPosition;
+        if (hitPoint != null) checkPosition = hitPoint.position;
+        else checkPosition = transform.position;
+
+        Collider2D hitPlayer = Physics2D.OverlapCircle(checkPosition, attackRadius, playerLayer);
+
+        if (hitPlayer != null && hitPlayer.CompareTag("Player"))
+        {
+            if (Player.Instance != null)
+            {
+                Player.Instance.TakeDamage(attackDamage);
+            }
+        }
+
+        isAttacking = false;
+        isCooldown = true;
+        stage = EnumGhostStage.Idle;
+
+        yield return new WaitForSeconds(attackCooldown);
+        isCooldown = false;
+    }
+
+       
+
+
+    #endregion
 
     #region Random Destination
 

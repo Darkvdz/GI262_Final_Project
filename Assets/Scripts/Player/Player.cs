@@ -92,4 +92,26 @@ public class Player : MonoBehaviour
 
     #endregion
 
+    #region Health Management
+
+    public void TakeDamage(float damageAmount)
+    {
+        CurrentHealth -= damageAmount;
+
+        if (CurrentHealth <= 0)
+        {
+            CurrentHealth = 0;
+            Die();
+        }
+    }
+
+    private void Die()
+    {
+        print("Player has died.");
+
+    }
+
+
+    #endregion
+
 }
