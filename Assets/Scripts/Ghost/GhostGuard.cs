@@ -2,9 +2,9 @@ using UnityEngine;
 
 public class GhostGuard : GhostBase
 {
-    [Header("Ghost Guard Settings")]
     private Vector3 idlePosition;
 
+    [Header("Ghost Guard Settings")]
     public float detectRadius = 5f;
     public float attackRadius = 1.5f;
 
