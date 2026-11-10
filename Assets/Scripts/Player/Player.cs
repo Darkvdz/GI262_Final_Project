@@ -27,8 +27,11 @@ public class Player : MonoBehaviour
     [Header("Staus")]
     private bool isHide = false;
 
+    [Header("Component")]
+    public GameObject PlayerOBJ;
 
-    private bool isCrouch => input.CrouchValue;
+
+    public bool isCrouch => input.CrouchValue;
 
     private void Awake()
     {
@@ -49,7 +52,10 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
-        Move();
+        if (!isHide)
+        {
+            Move();
+        }
     }
 
     #region Movement
@@ -78,6 +84,33 @@ public class Player : MonoBehaviour
     {
         return isHide;
     }
+
+    public void HidePlayer() 
+    {
+        PlayerOBJ.SetActive(!isHide);
+    }
+
+    #endregion
+
+    #region Health Management
+
+    public void TakeDamage(float damageAmount)
+    {
+        CurrentHealth -= damageAmount;
+
+        if (CurrentHealth <= 0)
+        {
+            CurrentHealth = 0;
+            Die();
+        }
+    }
+
+    private void Die()
+    {
+        print("Player has died.");
+
+    }
+
 
     #endregion
 
