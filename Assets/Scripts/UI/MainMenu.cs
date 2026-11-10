@@ -3,9 +3,9 @@ using UnityEngine.SceneManagement;
 
 public class MainMenu : MonoBehaviour
 {
-    private void Play()
+    private void PlayButton()
     {
-        SceneManager.LoadScene(0);
+        GameManager.Instance.LoadGameplayScene();
     }
     public void Setting() {}
 }
