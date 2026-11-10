@@ -55,8 +55,11 @@ public class GhostTrap : GhostBase
 
             if (Player.Instance != null)
             {
-                Player.Instance.input.enabled = false;
-                Player.Instance.GetComponent<Rigidbody2D>().linearVelocity = Vector2.zero;
+                //print("Player is trapped by the ghost!");
+
+                Rigidbody2D rb = Player.Instance.GetComponent<Rigidbody2D>();
+                rb.linearVelocity = Vector2.zero;
+                rb.constraints = RigidbodyConstraints2D.FreezeAll;
             }
         }
 
@@ -70,8 +73,8 @@ public class GhostTrap : GhostBase
 
         if (Player.Instance != null)
         {
-            Player.Instance.input.enabled = true;
-            print("Player has escaped the trap!");
+            Rigidbody2D rb = Player.Instance.GetComponent<Rigidbody2D>();
+            rb.constraints = RigidbodyConstraints2D.FreezeRotation;
         }
     }
 
