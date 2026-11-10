@@ -5,7 +5,8 @@ public enum EnumGhostStage
 {
     Idle,
     Patrol,
-    Chasing
+    Chasing,
+    Attacking
 }
 
 public abstract class GhostBase : MonoBehaviour
@@ -17,10 +18,16 @@ public abstract class GhostBase : MonoBehaviour
     [SerializeField] private float walkSpeed;
     [SerializeField] private float runSpeed;
 
+    [Header("Ghost Base Attacking")]
+    public float attackDamage = 10f;
+    public float attackCooldown = 1f;
+    public float attackDelay = 1f;
+    protected bool isAttacking = false;
+    protected bool isCooldown = false;
+
+
     protected EnumGhostStage stage;
     protected NavMeshAgent agent;
-
-    private bool isHiding = false;
 
 
     protected virtual void Start()
@@ -48,7 +55,7 @@ public abstract class GhostBase : MonoBehaviour
 
     private void Movement()
     {
-        if (stage == EnumGhostStage.Idle) return;
+        if (stage == EnumGhostStage.Idle || stage == EnumGhostStage.Attacking) return;
 
         if (stage == EnumGhostStage.Chasing)
         {

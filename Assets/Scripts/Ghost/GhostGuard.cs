@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class GhostGuard : GhostBase
@@ -6,6 +7,10 @@ public class GhostGuard : GhostBase
 
     [Header("Ghost Guard Settings")]
     public float detectRadius = 5f;
+
+    [Header("Hitbox Attacking")]
+    public Transform hitPoint;
+    public LayerMask playerLayer;
     public float attackRadius = 1.5f;
 
     protected override void Start()
@@ -22,6 +27,7 @@ public class GhostGuard : GhostBase
         base.Update(); 
     }
 
+    #region Behavior
     protected override void Behavior()
     {
         if (playerTarget == null) return;
@@ -55,8 +61,47 @@ public class GhostGuard : GhostBase
         }
     }
 
+    #endregion
+
+    #region Attacking
+
     protected override void Attack(Transform targetPlayer)
     {
-        print("Ghost Guard is attacking the player!");
+        if (!isAttacking && !isCooldown)
+        {
+            StartCoroutine(AttackRoutine());
+        }
     }
+
+    private IEnumerator AttackRoutine()
+    {
+        isAttacking = true;
+        stage = EnumGhostStage.Attacking;
+        agent.ResetPath();
+
+        yield return new WaitForSeconds(attackDelay);
+
+        Vector2 checkPosition;
+        if (hitPoint != null) checkPosition = hitPoint.position;
+        else checkPosition = transform.position;
+
+        Collider2D hitPlayer = Physics2D.OverlapCircle(checkPosition, attackRadius, playerLayer);
+
+        if (hitPlayer != null && hitPlayer.CompareTag("Player"))
+        {
+            if (Player.Instance != null)
+            {
+                Player.Instance.TakeDamage(attackDamage);
+            }
+        }
+
+        isAttacking = false;
+        isCooldown = true;
+        stage = EnumGhostStage.Idle;
+
+        yield return new WaitForSeconds(attackCooldown);
+        isCooldown = false;
+    }
+
+    #endregion
 }
