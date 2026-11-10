@@ -6,20 +6,20 @@ public class LoadingScreen : MonoBehaviour
 {
     [SerializeField] private Image loadingImage;
     private Color color;
-    public bool Cansent { get; private set; } = false;
+    public bool CanSent { get; private set; } = false;
 
     private void OnEnable()
     {
         color.a = 0f;
         loadingImage.color = color;
-        Cansent = false;
+        CanSent = false;
     }
 
     private void OnDisable()
     {
         color.a = 0f;
         loadingImage.color = color;
-        Cansent = false;
+        CanSent = false;
     }
 
     private void Start()
@@ -29,23 +29,25 @@ public class LoadingScreen : MonoBehaviour
 
     private IEnumerator FadeInCoroutine()
     {
-        Debug.Log("Loading.");
+        // Debug.Log("Loading.");
         while (loadingImage.color.a < 1f)
         {
-            color.a += 1 * Time.fixedTime;
+            color.a += 1 * Time.deltaTime;
             loadingImage.color = color;
+            yield return null;
         }
-        Cansent = true;
-        yield return null;
+        CanSent = true;
     }
 
     public IEnumerator FadeOutCoroutine()
     {
+        // Debug.Log("Fade out");
         yield return new WaitForSeconds(1f);
-        while (color.a < 1f)
+        while (loadingImage.color.a > 0f)
         {
-            color.a -= 1 * Time.fixedTime;
+            color.a -= 1 * Time.deltaTime;
             loadingImage.color = color;
+            yield return null;
         }
         gameObject.SetActive(false);
     }

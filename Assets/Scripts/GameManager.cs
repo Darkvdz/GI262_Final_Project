@@ -23,6 +23,11 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    private void Start()
+    {
+        StartCoroutine(TestLoadingScene());
+    }
+
     #region LoadScene
 
     [SerializeField] private GameObject loadingScene;
@@ -52,8 +57,36 @@ public class GameManager : MonoBehaviour
     private IEnumerator LoadingSceneAsync(int index)
     {
         loadingScene.SetActive(true);
-        yield return null;
+
+        LoadingScreen loadingScene_ = loadingScene.GetComponent<LoadingScreen>();
+
+        while (!loadingScene_.CanSent)
+        {
+            yield return null;
+        }
+
+        AsyncOperation async = SceneManager.LoadSceneAsync(index);
+        while (!async.isDone)
+        {
+            // Debug.Log(async.progress);
+            yield return null;
+        }
+
+        yield return StartCoroutine(loadingScene_.FadeOutCoroutine());
+
+        while (loadingScene.activeSelf == true)
+        {
+            yield return null;
+        }
+        loadingCoroutine = null;
     }
 
     #endregion
+
+    private IEnumerator TestLoadingScene()
+    {
+        yield return new WaitForSeconds(2f);
+
+        LoadGameplayScene();
+    }
 }
