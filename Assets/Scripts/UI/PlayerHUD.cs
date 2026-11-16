@@ -7,17 +7,17 @@ public class PlayerHUD : MonoBehaviour
     [SerializeField] private Slider staminaSlider;
     [SerializeField] private Slider flashlightSlider;
 
-    private void HealthUpdate(float value)
+    public void HealthUpdate(float value)
     {
         healthSlider.value = value / 100;
     }
 
-    private void StaminaUpdate(float value)
+    public void StaminaUpdate(float value)
     {
         staminaSlider.value = value / 100;
     }
 
-    private void FlashlightBatteryUpdate(float value)
+    public void FlashlightBatteryUpdate(float value)
     {
         float setNewValue = 
         (value <= 75) ? 75 :
