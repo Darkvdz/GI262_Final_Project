@@ -18,6 +18,7 @@ public abstract class FurnitureObject : MonoBehaviour
     private void Awake()
     {
         SpriteRenderer = GetComponent<SpriteRenderer>();
+        on = SpriteRenderer.sprite;
     }
 
     #region OnInteractSetting
@@ -67,6 +68,7 @@ public abstract class FurnitureObject : MonoBehaviour
             SpriteRenderer.sprite = on;
         }
     }
+
 
     #endregion
 
