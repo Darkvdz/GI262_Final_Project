@@ -23,7 +23,8 @@ public class Player : MonoBehaviour
     public float CurrentStamina { get; private set; }
 
     [SerializeField] private float moveSpeed = 5f;
-    [SerializeField] private float runSpeedMultiplier = 1.5f;
+    [SerializeField] private float runSpeedMultiplierWhenRun = 1.5f;
+    [SerializeField] private float runSpeedMultiplierWhenCrouch = 0.5f;
 
     [Header("Staus")]
     private bool isHide = false;
@@ -68,7 +69,11 @@ public class Player : MonoBehaviour
 
         if (input.RunValue)
         {
-            speed_ *= runSpeedMultiplier;
+            speed_ *= runSpeedMultiplierWhenRun;
+        }
+        else if (input.CrouchValue)
+        {
+            speed_ *= runSpeedMultiplierWhenCrouch;
         }
         rb.linearVelocity = input.MoveValue * speed_;
     }
