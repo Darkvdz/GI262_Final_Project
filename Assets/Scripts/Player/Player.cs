@@ -10,7 +10,6 @@ public class Player : MonoBehaviour
     public static Player Instance { get; private set; }
     public InputReader input { get; private set; }
     public FlashLight flashLight { get; private set; }
-    public UIManager UIManager_;
     private PlayerHUD HUD;
 
     private Rigidbody2D rb;
@@ -40,7 +39,7 @@ public class Player : MonoBehaviour
     {
         Instance = this;
 
-        UIManager_ = UIManager.Instance;
+        UIManager UIManager_ = UIManager.Instance;
         if (UIManager_ != null) { HUD = UIManager_.HUD; }
 
         input = GetComponent<InputReader>();
@@ -110,8 +109,7 @@ public class Player : MonoBehaviour
 
     private void Die()
     {
-        print("Player has died.");
-
+        UIManager.Instance.Die();
     }
 
 
