@@ -13,5 +13,7 @@ public class UIManager : MonoBehaviour
             Instance = this;
         }
         else { Destroy(this.gameObject); }
+
+        if (HUD == null) { HUD = FindAnyObjectByType<PlayerHUD>(); }
     }
 }

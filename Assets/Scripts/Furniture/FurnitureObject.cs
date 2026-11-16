@@ -10,6 +10,17 @@ public abstract class FurnitureObject : MonoBehaviour
 
     private bool isInteract = false;
 
+    [Header("Sprite Setting")]
+    [SerializeField] protected Sprite on = null;
+    [SerializeField] protected Sprite off = null;
+    protected SpriteRenderer SpriteRenderer;
+
+    private void Awake()
+    {
+        SpriteRenderer = GetComponent<SpriteRenderer>();
+        on = SpriteRenderer.sprite;
+    }
+
     #region OnInteractSetting
 
     private void OnEnable()
@@ -45,9 +56,21 @@ public abstract class FurnitureObject : MonoBehaviour
         isOnArea = onOff;
     }
 
+    #endregion
+
+
+    #region Change Sprite
+
+    protected void ChangeSprite() 
+    {
+        if (off != null) 
+        {
+            SpriteRenderer.sprite = on;
+        }
+    }
+
 
     #endregion
 
-    
 
 }
