@@ -4,6 +4,6 @@ public class CheckPoint : FurnitureObject
 {
     protected override void Active(Player player)
     {
-        base.Active(player);
+        GameManager.Instance.SaveCheckPoint(gameObject.transform);
     }
 }

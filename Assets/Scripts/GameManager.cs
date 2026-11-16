@@ -5,6 +5,8 @@ using UnityEngine.SceneManagement;
 public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
+    
+    private Transform lastCheckPoint;
 
     private void Awake()
     {
@@ -23,10 +25,6 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    private void Start()
-    {
-        StartCoroutine(TestLoadingScene());
-    }
 
     #region LoadScene
 
@@ -83,10 +81,12 @@ public class GameManager : MonoBehaviour
 
     #endregion
 
-    private IEnumerator TestLoadingScene()
-    {
-        yield return new WaitForSeconds(2f);
+    #region CheckPoint
 
-        LoadGameplayScene();
+    public void SaveCheckPoint(Transform checkPoint_)
+    {
+        lastCheckPoint = checkPoint_;
     }
+
+    #endregion
 }
