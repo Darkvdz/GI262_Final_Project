@@ -13,7 +13,7 @@ public abstract class GhostBase : MonoBehaviour
 {
     [Header("Ghost Base Settings")]
     //public Transform target;
-    public Transform playerTarget;
+    protected Transform playerTarget;
 
     [SerializeField] private float walkSpeed;
     [SerializeField] private float runSpeed;
@@ -40,6 +40,19 @@ public abstract class GhostBase : MonoBehaviour
         agent.speed = walkSpeed;
 
         stage = EnumGhostStage.Idle;
+
+        if (Player.Instance != null)
+        {
+            playerTarget = Player.Instance.transform;
+        }
+        else
+        {
+            GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
+            if (playerObj != null)
+            {
+                playerTarget = playerObj.transform;
+            }
+        }
 
     }
 

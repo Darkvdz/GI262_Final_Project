@@ -80,5 +80,10 @@ public class GhostTrap : GhostBase
         }
     }
 
+    private void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireSphere(transform.position, trapRadius);
+    }
 
 }
