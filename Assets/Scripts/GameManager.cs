@@ -93,4 +93,13 @@ public class GameManager : MonoBehaviour
     }
 
     #endregion
+
+    #region Item Manager
+
+    public StorageObject currentStorage;
+
+
+
+    #endregion
+
 }

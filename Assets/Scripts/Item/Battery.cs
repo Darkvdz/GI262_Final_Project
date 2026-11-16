@@ -1,24 +1,30 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 
-public class Battery : ItemBase
+public class Battery : ItemBase, IPointerClickHandler
 {
     [SerializeField] private float energyAmount = 25f;
+
+    public void OnPointerClick(PointerEventData eventData)
+    {
+        Use();
+    }
 
     public override void Use()
     {
         if (FlashLight.Instance != null)
         {
+            if (GameManager.Instance.currentStorage != null)
+            {
+                GameManager.Instance.currentStorage.haveBattery = false;
+            }
+            else
+            {
+                throw new System.NotImplementedException("error Can't found currentStorage on Battery | Battery.cs");
+            }
+
             FlashLight.Instance.RefillBattery(energyAmount);
-            Destroy(gameObject);
-        }
-    }
-
-
-    private void OnTriggerEnter2D(Collider2D other)
-    {
-        if (other.CompareTag("Player"))
-        {
-            Use();
+            this.gameObject.SetActive(false);
         }
     }
 
