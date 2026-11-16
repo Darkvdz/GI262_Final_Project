@@ -41,6 +41,8 @@ public class GhostPatrol : GhostBase
         {
             float distanceToPlayer = Vector2.Distance(transform.position, playerTarget.position);
 
+            bool isHidden = Player.Instance.GetPlayerHide();
+
             if (distanceToPlayer <= attackRadius)
             {
                 Attack(playerTarget);
@@ -50,7 +52,7 @@ public class GhostPatrol : GhostBase
                 stage = EnumGhostStage.Chasing;
                 // print(stage);
             }
-            else if (distanceToPlayer > detectRadius && stage == EnumGhostStage.Chasing)
+            else if ((distanceToPlayer > detectRadius || isHidden) && stage == EnumGhostStage.Chasing)
             {
                 stage = EnumGhostStage.Patrol;
                 isWaiting = false;

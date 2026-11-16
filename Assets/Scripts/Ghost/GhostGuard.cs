@@ -34,7 +34,9 @@ public class GhostGuard : GhostBase
 
         float distanceToPlayer = Vector2.Distance(transform.position, playerTarget.position);
 
-        if (distanceToPlayer <= attackRadius)
+        bool isHidden = Player.Instance.GetPlayerHide();
+
+        if (distanceToPlayer <= attackRadius && !isHidden)
         {
             agent.ResetPath();
             Attack(playerTarget);

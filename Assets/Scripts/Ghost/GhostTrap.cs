@@ -36,6 +36,8 @@ public class GhostTrap : GhostBase
     {
         if (isTrapping || isCooldown || playerTarget == null) return;
 
+        if (Player.Instance.GetPlayerHide()) return;
+
         float distanceToPlayer = Vector3.Distance(transform.position, playerTarget.position);
 
         if (distanceToPlayer <= trapRadius)
