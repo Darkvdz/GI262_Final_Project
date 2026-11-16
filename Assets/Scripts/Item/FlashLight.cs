@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering.Universal;
+using static UnityEngine.Rendering.DebugUI;
 
 public class FlashLight : MonoBehaviour
 {
@@ -102,6 +103,9 @@ public class FlashLight : MonoBehaviour
                 if (spotLight != null) spotLight.enabled = false;
             }
         }
+
+        UIManager.Instance.HUD.FlashlightBatteryUpdate(currentbattery);
+
     }
 
     public void TogglePower()
@@ -126,4 +130,8 @@ public class FlashLight : MonoBehaviour
         }
     }
     #endregion
+
+
+
+
 }

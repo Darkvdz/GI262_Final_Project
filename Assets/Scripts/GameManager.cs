@@ -86,7 +86,20 @@ public class GameManager : MonoBehaviour
     public void SaveCheckPoint(Transform checkPoint_)
     {
         lastCheckPoint = checkPoint_;
+
+#if UNITY_EDITOR
+        Debug.Log($"Save! (Last Check Point: {checkPoint_})");
+#endif
     }
 
     #endregion
+
+    #region Item Manager
+
+    public StorageObject currentStorage;
+
+
+
+    #endregion
+
 }
