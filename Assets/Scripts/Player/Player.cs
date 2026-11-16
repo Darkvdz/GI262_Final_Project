@@ -32,6 +32,7 @@ public class Player : MonoBehaviour
 
 
     public bool isCrouch => input.CrouchValue;
+    public bool isRun => input.RunValue;
 
     private void Awake()
     {
