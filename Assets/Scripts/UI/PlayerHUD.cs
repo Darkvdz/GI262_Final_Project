@@ -39,10 +39,11 @@ public class PlayerHUD : MonoBehaviour
     public void FlashlightBatteryUpdate(float value)
     {
         float setNewValue = 
-        (value <= 75) ? 75 :
-        (value <= 50) ? 50 :
-        (value <= 25) ? 25 :
-        (value <= 0) ? 0 : 100;
+        (value >= 75) ? 100 :
+        (value >= 50) ? 75 :
+        (value >= 25) ? 50 :
+        (value > 0) ? 25 : 0;
+        
 
         flashlightSlider.value = setNewValue / 100;
     }
