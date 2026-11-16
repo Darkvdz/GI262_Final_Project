@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D))]
@@ -13,6 +14,7 @@ public class Player : MonoBehaviour
     private PlayerHUD HUD;
 
     private Rigidbody2D rb;
+
 
     [Header("Settings")]
     [SerializeField] private float maxHealth = 100f;
@@ -113,5 +115,6 @@ public class Player : MonoBehaviour
 
 
     #endregion
+
 
 }
