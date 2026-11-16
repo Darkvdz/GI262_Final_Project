@@ -20,6 +20,12 @@ public class PlayerHUD : MonoBehaviour
         crouchIcon.color = originalColor;
     }
 
+    private void Update()
+    {
+        Running();
+        Crouching();
+    }
+
     public void HealthUpdate(float value)
     {
         healthSlider.value = value / 100;
@@ -55,7 +61,7 @@ public class PlayerHUD : MonoBehaviour
 
     public void Crouching()
     {
-        if (Player.Instance.isCrouch)
+        if (Player.Instance.isCrouch && !Player.Instance.isRun)
         {
             crouchIcon.color = colorWhenDoAction;
         }

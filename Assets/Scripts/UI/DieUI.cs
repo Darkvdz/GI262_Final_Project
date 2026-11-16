@@ -4,7 +4,8 @@ public class DieUI : MonoBehaviour
 {
     public void ReturnToMainmenu()
     {
-        
+        GameManager.Instance.LoadMainMenuScene();
+        gameObject.SetActive(false);
     }
 
     public void Retry()

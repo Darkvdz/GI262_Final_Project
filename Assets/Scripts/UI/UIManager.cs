@@ -24,6 +24,6 @@ public class UIManager : MonoBehaviour
 
     public void Die()
     {
-        dieUI.enabled = true;
+        dieUI.gameObject.SetActive(true);
     }
 }
