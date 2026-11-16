@@ -450,7 +450,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 414342479606720312}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 8695581893249525182}
+        m_TargetAssemblyTypeName: DieUI, Assembly-CSharp
+        m_MethodName: Retry
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &8268470417049739545
 GameObject:
   m_ObjectHideFlags: 0
@@ -571,7 +583,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 366894969994519018}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 8695581893249525182}
+        m_TargetAssemblyTypeName: DieUI, Assembly-CSharp
+        m_MethodName: ReturnToMainmenu
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &8708944162013373842
 GameObject:
   m_ObjectHideFlags: 0
