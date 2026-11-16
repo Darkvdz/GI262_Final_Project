@@ -417,7 +417,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1005,9 +1005,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0fbc8de53293b4f43944035ca5c3884f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHUD
+  originalColor: {r: 0, g: 0, b: 0, a: 0}
+  colorWhenDoAction: {r: 0, g: 0, b: 0, a: 0}
   healthSlider: {fileID: 634910523391146559}
   staminaSlider: {fileID: 3019904598157799894}
   flashlightSlider: {fileID: 3256806296748295537}
+  runIcon: {fileID: 1687819385530419150}
+  crouchIcon: {fileID: 4156820585527933483}
 --- !u!1 &7852715026225904097
 GameObject:
   m_ObjectHideFlags: 0
@@ -1230,7 +1234,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1

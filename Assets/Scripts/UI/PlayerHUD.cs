@@ -3,9 +3,22 @@ using UnityEngine.UI;
 
 public class PlayerHUD : MonoBehaviour
 {
+    [Header("Settings")]
+    [SerializeField] private Color originalColor;
+    [SerializeField] private Color colorWhenDoAction;
+
+    [Header("Assign")]
     [SerializeField] private Slider healthSlider;
     [SerializeField] private Slider staminaSlider;
     [SerializeField] private Slider flashlightSlider;
+    [SerializeField] private Image runIcon;
+    [SerializeField] private Image crouchIcon;
+
+    private void OnValidate()
+    {
+        runIcon.color = originalColor;
+        crouchIcon.color = originalColor;
+    }
 
     public void HealthUpdate(float value)
     {
@@ -26,5 +39,29 @@ public class PlayerHUD : MonoBehaviour
         (value <= 0) ? 0 : 100;
 
         flashlightSlider.value = setNewValue / 100;
+    }
+
+    public void Running()
+    {
+        if (Player.Instance.isRun)
+        {
+            runIcon.color = colorWhenDoAction;
+        }
+        else
+        {
+            runIcon.color = originalColor;
+        }
+    }
+
+    public void Crouching()
+    {
+        if (Player.Instance.isCrouch)
+        {
+            crouchIcon.color = colorWhenDoAction;
+        }
+        else
+        {
+            crouchIcon.color = originalColor;
+        }
     }
 }
