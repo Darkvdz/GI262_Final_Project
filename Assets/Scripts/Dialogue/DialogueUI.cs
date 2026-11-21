@@ -12,33 +12,30 @@ public class DialogueUI : MonoBehaviour
     public Transform choiceContainer;
     public Button choiceButtonPrefab;
     public GameObject closeButtonDialogue;
-    private DialogueSequen InteractNpcSequen;
 
+    private DialogueNode currentNode;
     private List<Button> activeButtons = new List<Button>();
 
-    public void Setup(DialogueSequen sequen)
+    private void Start()
     {
-        InteractNpcSequen = sequen;
-        DialogueNode currentNode = InteractNpcSequen.tree.rootNode;
-        ShowDialogue(currentNode);
+        currentNode = DialogueNode.LoadConversations();
 
         dialoguePanel.SetActive(true);
-        gameObject.SetActive(true);
         closeButtonDialogue.SetActive(false);
+        ShowDialogue(currentNode);
     }
+
     private void Update()
     {
-        if (!dialoguePanel.activeSelf || InteractNpcSequen == null) return;
+        if (!dialoguePanel.activeSelf || currentNode == null) return;
 
-        if (Keyboard.current != null && (Keyboard.current.enterKey.wasPressedThisFrame))
-        { 
-            var node = InteractNpcSequen.currentNode;
-
-            if (node.nexts.Count == 1)
+        if (Keyboard.current != null && Keyboard.current.enterKey.wasPressedThisFrame)
+        {
+            if (currentNode.nexts.Count == 1)
             {
-                InteractNpcSequen.SelectChoice(0);
+                OnChoiceSelected(0);
             }
-            else if (node.nexts.Count == 0 && closeButtonDialogue.activeSelf)
+            else if (currentNode.nexts.Count == 0 && closeButtonDialogue.activeSelf)
             {
                 HideDialogue();
             }
@@ -47,7 +44,7 @@ public class DialogueUI : MonoBehaviour
 
     public void ShowDialogue(DialogueNode node)
     {
-        InteractNpcSequen.currentNode = node;
+        currentNode = node;
         npcText.text = node.text;
         ClearChoices();
 
@@ -57,8 +54,7 @@ public class DialogueUI : MonoBehaviour
         {
             for (int i = 0; i < choices.Count; i++)
             {
-                string choiceText = choices[i];
-                CreateChoiceButton(choiceText, i);
+                CreateChoiceButton(choices[i], i);
             }
         }
     }
@@ -82,12 +78,22 @@ public class DialogueUI : MonoBehaviour
 
     private void OnChoiceSelected(int index)
     {
-        InteractNpcSequen.SelectChoice(index);
+        DialogueNode nextNode = currentNode.GetNextNode(index);
+
+        if (nextNode != null)
+        {
+            ShowDialogue(nextNode);
+
+            if (currentNode.nexts.Count == 0)
+            {
+                ShowCloseButtonDialog();
+            }
+        }
     }
 
     public void ShowCloseButtonDialog()
     {
-        closeButtonDialogue.gameObject.SetActive(true);
+        closeButtonDialogue.SetActive(true);
     }
 
     public void HideDialogue()
