@@ -166,8 +166,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa4f20e1c74550e438cf7e32f5ad0c0d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GhostGuard
-  playerTarget: {fileID: 0}
   walkSpeed: 2
   runSpeed: 4
-  detectRadius: 5
+  attackDamage: 10
+  attackCooldown: 1
+  attackDelay: 1
+  detectRadius: 3
+  hitPoint: {fileID: 0}
   attackRadius: 1.5
