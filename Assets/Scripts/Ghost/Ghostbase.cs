@@ -12,7 +12,6 @@ public enum EnumGhostStage
 public abstract class GhostBase : MonoBehaviour
 {
     [Header("Ghost Base Settings")]
-    //public Transform target;
     protected Transform playerTarget;
 
     [SerializeField] private float walkSpeed;

@@ -4,11 +4,9 @@ public class GhostTrap : GhostBase
 {
     [Header("Ghost Trap Settings")]
     [SerializeField] private float trapRadius = 2f;
-    //[SerializeField] private float timeToDie = 5f;
     [SerializeField] private float trapCooldown = 3f;
 
     private bool isTrapping = false;
-    private bool isCooldown = false;
     private float cooldownTimer = 0f;
 
     protected override void Start()

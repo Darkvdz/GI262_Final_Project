@@ -10,7 +10,6 @@ public class GhostGuard : GhostBase
 
     [Header("Hitbox Attacking")]
     public Transform hitPoint;
-    public LayerMask playerLayer;
     public float attackRadius = 1.5f;
 
     protected override void Start()
@@ -20,11 +19,6 @@ public class GhostGuard : GhostBase
 
         stage = EnumGhostStage.Patrol;
         agent.SetDestination(idlePosition);
-    }
-
-    protected override void Update()
-    {
-        base.Update(); 
     }
 
     #region Behavior
@@ -83,15 +77,12 @@ public class GhostGuard : GhostBase
 
         yield return new WaitForSeconds(attackDelay);
 
-        Vector2 checkPosition;
-        if (hitPoint != null) checkPosition = hitPoint.position;
-        else checkPosition = transform.position;
-
-        Collider2D hitPlayer = Physics2D.OverlapCircle(checkPosition, attackRadius, playerLayer);
-
-        if (hitPlayer != null && hitPlayer.CompareTag("Player"))
+        if (playerTarget != null && Player.Instance != null)
         {
-            if (Player.Instance != null)
+            Vector2 checkPosition = (hitPoint != null) ? hitPoint.position : transform.position;
+            float distanceToPlayer = Vector2.Distance(checkPosition, playerTarget.position);
+
+            if (distanceToPlayer <= attackRadius && !Player.Instance.GetPlayerHide())
             {
                 Player.Instance.TakeDamage(attackDamage);
             }
@@ -103,6 +94,16 @@ public class GhostGuard : GhostBase
 
         yield return new WaitForSeconds(attackCooldown);
         isCooldown = false;
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawWireSphere(transform.position, detectRadius);
+
+        Gizmos.color = Color.red;
+        Vector3 checkPos = (hitPoint != null) ? hitPoint.position : transform.position;
+        Gizmos.DrawWireSphere(checkPos, attackRadius);
     }
 
     #endregion
