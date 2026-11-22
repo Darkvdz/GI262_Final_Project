@@ -12,4 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5a1e9537d7616480f8c28d6d9fcf679f, type: 3}
   m_Name: AudioData
   m_EditorClassIdentifier: Assembly-CSharp::AudioData
+  BackGroundMusicList: []
+  UIList: []
+  PlayerList: []
+  SFXList: []
+  MonsterList: []
   AudioList: []
+  GlobalVolume: 0.5

@@ -11,6 +11,7 @@ public class Player : MonoBehaviour
     public InputReader input { get; private set; }
     public FlashLight flashLight { get; private set; }
     private PlayerHUD HUD;
+    private PlayerAnimation anim;
 
     private Rigidbody2D rb;
 
@@ -42,6 +43,8 @@ public class Player : MonoBehaviour
 
         UIManager UIManager_ = UIManager.Instance;
         if (UIManager_ != null) { HUD = UIManager_.HUD; }
+
+        anim = GetComponent<PlayerAnimation>();
 
         input = GetComponent<InputReader>();
         flashLight = GetComponent<FlashLight>();
