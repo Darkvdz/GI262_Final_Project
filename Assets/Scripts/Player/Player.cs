@@ -30,6 +30,7 @@ public class Player : MonoBehaviour
 
     [Header("Staus")]
     private bool isHide = false;
+    public bool canMove = true;
 
     [Header("Component")]
     public GameObject PlayerOBJ;
@@ -59,9 +60,13 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
-        if (!isHide)
+        if (canMove)
         {
             Move();
+        }
+        else 
+        {
+            rb.linearVelocity = Vector3.zero;
         }
     }
 

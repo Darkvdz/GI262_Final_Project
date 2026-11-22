@@ -17,6 +17,8 @@ public class StorageObject : FurnitureObject
             GameManager.Instance.currentStorage = this;
             spawnItem();
             isOpen = true;
+            Player.Instance.canMove = false;
+
         }
         else
         {
@@ -24,6 +26,7 @@ public class StorageObject : FurnitureObject
             despawnItem();
             UIManager.Instance.StorageUI.SetActive(false);
             isOpen = false;
+            Player.Instance.canMove = true;
         }
     }
 
