@@ -129,12 +129,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37625aefccbfa224382d8dc00b327020, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GhostPatrol
-  playerTarget: {fileID: 0}
   walkSpeed: 2
   runSpeed: 4
+  attackDamage: 10
+  attackCooldown: 1
+  attackDelay: 1
   patrolRadius: 5
   waitDuration: 0.5
-  detectRadius: 7
+  detectRadius: 3
+  hitPoint: {fileID: 0}
   attackRadius: 1.5
 --- !u!70 &8303473085526462608
 CapsuleCollider2D:

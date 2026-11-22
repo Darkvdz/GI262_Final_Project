@@ -9,9 +9,7 @@ public class EventTrap : MonoBehaviour
 
     [Header("Event Settings")]
     public int requiredPresses = 5;
-    public float damagePerSecond = 1f;
     public float damageDelay = 3f;
-    public float currentDelayTimer = 0f;
 
     private int currentPresses = 0;
     private bool isTrapped = false;
@@ -78,8 +76,12 @@ public class EventTrap : MonoBehaviour
 
         while (isTrapped)
         {
-            // Apply damage here
-            yield return null;
+            if (Player.Instance != null && currentTrap != null)
+            {
+                Player.Instance.TakeDamage(currentTrap.attackDamage);
+            }
+
+            yield return new WaitForSeconds(1f);
         }
     }
 
