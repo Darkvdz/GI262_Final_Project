@@ -10,8 +10,6 @@ public class HideObject : FurnitureObject
     [SerializeField] private Transform outPosition;
     [SerializeField] private float lerpSpeed = 0.1f;
 
-    public GameObject block;
-
 
     private Collider2D collider;
     private bool isPlayerUse = false;
@@ -67,6 +65,7 @@ public class HideObject : FurnitureObject
             Player.Instance.SetPlayerHide(true);
             Player.Instance.HidePlayer();
             isPlayerUse = true;
+            Player.Instance.canMove = false;
 
             if (GetComponent<ShowLight>() != null)
             {
@@ -79,6 +78,7 @@ public class HideObject : FurnitureObject
             Player.Instance.SetPlayerHide(false);
             Player.Instance.HidePlayer();
             isPlayerUse = false;
+            Player.Instance.canMove = true;
 
             if (GetComponent<ShowLight>() != null)
             {
@@ -102,9 +102,8 @@ public class HideObject : FurnitureObject
 
         if (Player.Instance.isCrouch)
         {
-            //collider.isTrigger = true;
-            block.SetActive(false);
-            print(block.activeSelf);
+            collider.isTrigger = true;
+            //block.SetActive(false);
         }
         else
         {
@@ -116,13 +115,13 @@ public class HideObject : FurnitureObject
                 Player.Instance.SetPlayerHide(false);
                 isPlayerUse = false;
 
-                //collider.isTrigger = false;
-                block.SetActive(true);
+                collider.isTrigger = false;
+                //block.SetActive(true);
             }
             else if (!IsPlayerOverlapping())
             {
-                //collider.isTrigger = false;
-                block.SetActive(true);
+                collider.isTrigger = false;
+                //block.SetActive(true);
             }
         }
     }
@@ -162,13 +161,13 @@ public class HideObject : FurnitureObject
 
             if (!Player.Instance.isCrouch)
             {
-                //collider.isTrigger = false;
-                block.SetActive(true);
+                collider.isTrigger = false;
+                //block.SetActive(true);
 
                 isSetColor = false;
                 Color spColor = spriteRenderer.color;
                 spColor.a = 1;
-                print("exit");
+                //print("exit");
             }
         }
     }
@@ -179,19 +178,6 @@ public class HideObject : FurnitureObject
         return playerCol != null && collider.IsTouching(playerCol);
     }
 
-
-    #endregion
-
-    #region Tranfrom Anim
-
-    //private IEnumerator MoveOut() 
-    //{
-    //    while (Vector3.Distance(Player.Instance.gameObject.transform.position, outPosition.position) > 0.01f)
-    //    {
-    //        transform.position = Vector3.Lerp(Player.Instance.gameObject.transform.position, outPosition.position, lerpSpeed * Time.deltaTime);
-    //        yield return null;
-    //    }
-    //}
 
     #endregion
 }
