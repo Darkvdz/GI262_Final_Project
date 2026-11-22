@@ -4,6 +4,7 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D))]
 [RequireComponent(typeof(InputReader))]
 [RequireComponent(typeof(FlashLight))]
+[RequireComponent(typeof(PlayerAnimation))]
 
 public class Player : MonoBehaviour
 {

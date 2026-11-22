@@ -355,6 +355,7 @@ GameObject:
   - component: {fileID: 7727459150678905029}
   - component: {fileID: 4326193241509304797}
   - component: {fileID: 9043062069927970456}
+  - component: {fileID: 3529185617640848321}
   m_Layer: 6
   m_Name: Player
   m_TagString: Untagged
@@ -454,6 +455,17 @@ MonoBehaviour:
   runSpeedMultiplierWhenCrouch: 0.5
   canMove: 1
   PlayerOBJ: {fileID: 2804426102525600479}
+--- !u!114 &3529185617640848321
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4975534543189508497}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 588d4b0d64b224dff98ad5204aefa83f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimation
 --- !u!1 &7283105571915046181
 GameObject:
   m_ObjectHideFlags: 0
