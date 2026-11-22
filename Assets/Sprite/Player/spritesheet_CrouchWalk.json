@@ -1,0 +1,136 @@
+{
+    "frames": {
+        "1.PNG": {
+            "frame": {
+                "x": 1,
+                "y": 1,
+                "w": 3000,
+                "h": 3000
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 3000,
+                "h": 3000
+            },
+            "sourceSize": {
+                "w": 3000,
+                "h": 3000
+            }
+        },
+        "2.PNG": {
+            "frame": {
+                "x": 3003,
+                "y": 1,
+                "w": 3000,
+                "h": 3000
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 3000,
+                "h": 3000
+            },
+            "sourceSize": {
+                "w": 3000,
+                "h": 3000
+            }
+        },
+        "3.PNG": {
+            "frame": {
+                "x": 1,
+                "y": 3003,
+                "w": 3000,
+                "h": 3000
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 3000,
+                "h": 3000
+            },
+            "sourceSize": {
+                "w": 3000,
+                "h": 3000
+            }
+        },
+        "4.PNG": {
+            "frame": {
+                "x": 3003,
+                "y": 3003,
+                "w": 3000,
+                "h": 3000
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 3000,
+                "h": 3000
+            },
+            "sourceSize": {
+                "w": 3000,
+                "h": 3000
+            }
+        },
+        "5.PNG": {
+            "frame": {
+                "x": 6005,
+                "y": 1,
+                "w": 3000,
+                "h": 3000
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 3000,
+                "h": 3000
+            },
+            "sourceSize": {
+                "w": 3000,
+                "h": 3000
+            }
+        },
+        "6.PNG": {
+            "frame": {
+                "x": 6005,
+                "y": 3003,
+                "w": 3000,
+                "h": 3000
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 3000,
+                "h": 3000
+            },
+            "sourceSize": {
+                "w": 3000,
+                "h": 3000
+            }
+        }
+    },
+    "meta": {
+        "app": "https://www.codeandweb.com/texturepacker",
+        "version": "1.0",
+        "image": "spritesheet.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 9006,
+            "h": 6004
+        },
+        "scale": "1",
+        "comment": "Created with TexturePacker Online (free version)\nhttps://www.codeandweb.com/texturepacker-online\n\nTexturePacker desktop offers better support for Pixi and Phaser with sprite trimming, better packing algorithms, hardware texture compression, and PNG optimization.\nTry TexturePacker desktop: https://www.codeandweb.com/texturepacker"
+    }
+}
