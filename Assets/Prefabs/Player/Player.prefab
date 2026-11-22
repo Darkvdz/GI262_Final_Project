@@ -467,6 +467,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 588d4b0d64b224dff98ad5204aefa83f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimation
+  animator: {fileID: 4095279066148605073}
 --- !u!1 &7283105571915046181
 GameObject:
   m_ObjectHideFlags: 0
@@ -547,7 +548,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 10
+  m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2622741462206141062, guid: 1288ad107a51b45e59f78a70d4851af6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
