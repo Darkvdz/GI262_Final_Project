@@ -10,11 +10,17 @@ public class HideObject : FurnitureObject
     [SerializeField] private Transform outPosition;
     [SerializeField] private float lerpSpeed = 0.1f;
 
+    public GameObject block;
+
 
     private Collider2D collider;
     private bool isPlayerUse = false;
     private bool isPlayerInuse = false;
 
+    [Header("Color Setting")]
+    public Color alphaOnUse;
+    private SpriteRenderer spriteRenderer;
+    private bool isSetColor = false;
 
 
     //private bool isActive = false;
@@ -23,6 +29,7 @@ public class HideObject : FurnitureObject
     private void Awake()
     {
         collider = GetComponent<Collider2D>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
 
@@ -90,21 +97,32 @@ public class HideObject : FurnitureObject
 
     private void Update()
     {
-        if (isCrouchUse) 
+        if (!isCrouchUse) return;
+
+
+        if (Player.Instance.isCrouch)
         {
-            if (Player.Instance.isCrouch)
+            //collider.isTrigger = true;
+            block.SetActive(false);
+            print(block.activeSelf);
+        }
+        else
+        {
+
+            if (isPlayerUse)
             {
-                collider.isTrigger = true;
+                Player.Instance.gameObject.transform.position = outPosition.position;
+
+                Player.Instance.SetPlayerHide(false);
+                isPlayerUse = false;
+
+                //collider.isTrigger = false;
+                block.SetActive(true);
             }
-            else 
+            else if (!IsPlayerOverlapping())
             {
-                if (isPlayerUse)
-                {
-                    Player.Instance.gameObject.transform.position = outPosition.position;
-                    isPlayerUse = false;
-                    collider.isTrigger = false;
-                    //StartCoroutine(MoveOut());
-                }
+                //collider.isTrigger = false;
+                block.SetActive(true);
             }
         }
     }
@@ -119,6 +137,16 @@ public class HideObject : FurnitureObject
                 {
                     Player.Instance.SetPlayerHide(true);
                     isPlayerUse = true;
+
+                    if (!isSetColor) 
+                    {
+                        isSetColor = true;
+                        Color spColor = spriteRenderer.color;
+                        spColor.a = alphaOnUse.a;
+
+                        print(spColor.a);
+                    }
+
                 }
             }
         }
@@ -127,14 +155,28 @@ public class HideObject : FurnitureObject
 
     private void OnTriggerExit2D(Collider2D collision)
     {
-        if (collision.gameObject.CompareTag("Player"))
+        if (collision.gameObject.CompareTag("Player") && isCrouchUse)
         {
-            if (isCrouchUse)
+            Player.Instance.SetPlayerHide(false);
+            isPlayerUse = false;
+
+            if (!Player.Instance.isCrouch)
             {
-                Player.Instance.SetPlayerHide(false);
-                isPlayerUse = false;
+                //collider.isTrigger = false;
+                block.SetActive(true);
+
+                isSetColor = false;
+                Color spColor = spriteRenderer.color;
+                spColor.a = 1;
+                print("exit");
             }
         }
+    }
+
+    private bool IsPlayerOverlapping()
+    {
+        Collider2D playerCol = Player.Instance.GetComponent<Collider2D>();
+        return playerCol != null && collider.IsTouching(playerCol);
     }
 
 
