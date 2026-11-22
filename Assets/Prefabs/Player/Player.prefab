@@ -456,6 +456,7 @@ MonoBehaviour:
   canMove: 1
   PlayerOBJ: {fileID: 2804426102525600479}
 --- !u!114 &3529185617640848321
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
