@@ -88,7 +88,7 @@ public class FlashLight : MonoBehaviour
 
     #region Battery Management
 
-    private void DrainBattery()
+    public void DrainBattery()
     {
         if (isOn && currentbattery > 0f)
         {
