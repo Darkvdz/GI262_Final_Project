@@ -104,7 +104,6 @@ public class Player : MonoBehaviour
     public void TakeDamage(float damageAmount)
     {
         CurrentHealth -= damageAmount;
-        print("Current HP: " + CurrentHealth);
 
         if (CurrentHealth <= 0)
         {
