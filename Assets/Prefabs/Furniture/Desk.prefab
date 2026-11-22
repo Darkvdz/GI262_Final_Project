@@ -30,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 4.78, y: 9.56, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.3658171, y: 0.3658171, z: 0.3658171}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 527578368470990705}
@@ -85,8 +85,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 0, b: 0.94288695, a: 1}
+  m_Sprite: {fileID: -7006072801687905685, guid: cca22eb9db50b46a68f357d341cb49bc, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -142,17 +142,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.013845444, y: -0.005661726}
+  m_Offset: {x: -0.087748766, y: 0.37617546}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    pivot: {x: 0.50706613, y: 0.07017195}
+    oldSize: {x: 2.93, y: 6.31}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.0468435, y: 1.0203843}
+  m_Size: {x: 2.722004, y: 1.7840587}
   m_EdgeRadius: 0
 --- !u!114 &6008649756377462660
 MonoBehaviour:
@@ -180,12 +180,24 @@ PrefabInstance:
     m_TransformParent: {fileID: 7541570319079747311}
     m_Modifications:
     - target: {fileID: 3500032757802485018, guid: 7d806026c5aa23c408e51288c3e039cc, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.6441307
+      objectReference: {fileID: 0}
+    - target: {fileID: 3500032757802485018, guid: 7d806026c5aa23c408e51288c3e039cc, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.5608315
+      objectReference: {fileID: 0}
+    - target: {fileID: 3500032757802485018, guid: 7d806026c5aa23c408e51288c3e039cc, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.8061
+      objectReference: {fileID: 0}
+    - target: {fileID: 3500032757802485018, guid: 7d806026c5aa23c408e51288c3e039cc, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.011
+      value: -0.03
       objectReference: {fileID: 0}
     - target: {fileID: 3500032757802485018, guid: 7d806026c5aa23c408e51288c3e039cc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.867
+      value: -1
       objectReference: {fileID: 0}
     - target: {fileID: 3500032757802485018, guid: 7d806026c5aa23c408e51288c3e039cc, type: 3}
       propertyPath: m_LocalPosition.z

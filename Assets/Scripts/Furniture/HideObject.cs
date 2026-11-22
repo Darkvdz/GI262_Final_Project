@@ -97,6 +97,9 @@ public class HideObject : FurnitureObject
 
     private void Update()
     {
+        Color spColor = spriteRenderer.color;
+        print(spColor.a)
+            ;
         if (!isCrouchUse) return;
 
 
@@ -143,7 +146,7 @@ public class HideObject : FurnitureObject
                         Color spColor = spriteRenderer.color;
                         spColor.a = alphaOnUse.a;
 
-                        print(spColor.a);
+                        //print(spColor.a);
                     }
 
                 }

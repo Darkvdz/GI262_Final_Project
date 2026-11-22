@@ -43,15 +43,19 @@ public class DialogueNode
         DialogueNode result2 = new DialogueNode("You choose choice 2");
         DialogueNode result3 = new DialogueNode("You choose choice 3");
         DialogueNode result4 = new DialogueNode("You choose choice 4");
+        DialogueNode result5 = new DialogueNode("You choose choice 5");
 
         d1.AddNext(d2, "Next");
         d2.AddNext(d3, "Next");
         d3.AddNext(d4, "Next");
 
+        result1.AddNext(d4, "Next");
+
         d4.AddNext(result1, "Choice 1");
         d4.AddNext(result2, "Choice 2");
         d4.AddNext(result3, "Choice 3");
         d4.AddNext(result4, "Choice 4");
+        d4.AddNext(result5, "Choice 5");
 
         return d1; //--> RootNode
     }
