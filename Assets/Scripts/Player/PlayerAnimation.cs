@@ -24,24 +24,37 @@ public class PlayerAnimation : MonoBehaviour
         Flip();
 
         animator.SetBool("isCrouch", Player.Instance.isCrouch);
-        animator.SetFloat("moveValue", Player.Instance.input.MoveValue.x + Player.Instance.input.MoveValue.y);
+
+        if (Player.Instance.input.MoveValue.x != 0 || Player.Instance.input.MoveValue.y != 0)
+        {
+            animator.SetInteger("moveValue", 1);
+        }
+        else
+        {
+            animator.SetInteger("moveValue", 0);
+        }
     }
 
     private void Flip()
     {
         float moveX = Player.Instance.input.MoveValue.x;
+
+        print(moveX);
         if (moveX > 0)
         {
             sprite.flipX = true;
             animator.SetBool("isSide", true);
+            animator.SetInteger("moveX", 1);
         }
         else if (moveX < 0)
         {
             sprite.flipX = false;
             animator.SetBool("isSide", true);
+            animator.SetInteger("moveX", 1);
         }
         else
         {
+            animator.SetInteger("moveX", 0);
             animator.SetBool("isSide", false);
         }
     }

@@ -4231,6 +4231,11 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!212 &1594171166 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8841037761995197081, guid: 71054742b06303d43ade02d0d8386bcb, type: 3}
+  m_PrefabInstance: {fileID: 2099250472}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1614815178
 GameObject:
   m_ObjectHideFlags: 0
@@ -5245,6 +5250,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3529185617640848321, guid: 71054742b06303d43ade02d0d8386bcb, type: 3}
+      propertyPath: sprite
+      value: 
+      objectReference: {fileID: 1594171166}
     - target: {fileID: 4975534543189508497, guid: 71054742b06303d43ade02d0d8386bcb, type: 3}
       propertyPath: m_Name
       value: Player
