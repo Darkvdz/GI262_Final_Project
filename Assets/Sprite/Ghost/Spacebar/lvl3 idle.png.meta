@@ -1,0 +1,2548 @@
+fileFormatVersion: 2
+guid: 07fd6e78301475949bc14b160c91b391
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8416393037762596051
+    second: lvl3 idle_0
+  - first:
+      213: 2561814367313034863
+    second: lvl3 idle_1
+  - first:
+      213: -4051273176776528122
+    second: lvl3 idle_2
+  - first:
+      213: 124321354267360956
+    second: lvl3 idle_3
+  - first:
+      213: 2862882548357912464
+    second: lvl3 idle_4
+  - first:
+      213: 1177269463770235137
+    second: lvl3 idle_5
+  - first:
+      213: 2032212468100086749
+    second: lvl3 idle_6
+  - first:
+      213: 9038780030456182273
+    second: lvl3 idle_7
+  - first:
+      213: 532318764369865483
+    second: lvl3 idle_8
+  - first:
+      213: -4381939285763138911
+    second: lvl3 idle_9
+  - first:
+      213: 4555580752626092444
+    second: lvl3 idle_10
+  - first:
+      213: 5713840078236293985
+    second: lvl3 idle_11
+  - first:
+      213: 1982344670633253667
+    second: lvl3 idle_12
+  - first:
+      213: -4781684217877396984
+    second: lvl3 idle_13
+  - first:
+      213: 6679603777396979027
+    second: lvl3 idle_14
+  - first:
+      213: -5651352028810785786
+    second: lvl3 idle_15
+  - first:
+      213: -350255024639475158
+    second: lvl3 idle_16
+  - first:
+      213: 8551274282957724683
+    second: lvl3 idle_17
+  - first:
+      213: 8489987599056462248
+    second: lvl3 idle_18
+  - first:
+      213: -4299579592158242823
+    second: lvl3 idle_19
+  - first:
+      213: 3639133532785563755
+    second: lvl3 idle_20
+  - first:
+      213: -4181313222824668576
+    second: lvl3 idle_21
+  - first:
+      213: -2239469366670274725
+    second: lvl3 idle_22
+  - first:
+      213: -5598288355448092075
+    second: lvl3 idle_23
+  - first:
+      213: -7145529510277507076
+    second: lvl3 idle_24
+  - first:
+      213: -8004156839928425976
+    second: lvl3 idle_25
+  - first:
+      213: -4781938351533194582
+    second: lvl3 idle_26
+  - first:
+      213: -7799698170032524763
+    second: lvl3 idle_27
+  - first:
+      213: 2884617395102640977
+    second: lvl3 idle_28
+  - first:
+      213: -6192406329849587602
+    second: lvl3 idle_29
+  - first:
+      213: -4665635459265302342
+    second: lvl3 idle_30
+  - first:
+      213: -4266376553054316604
+    second: lvl3 idle_31
+  - first:
+      213: -1252637097335809256
+    second: lvl3 idle_32
+  - first:
+      213: 5369340293712044872
+    second: lvl3 idle_33
+  - first:
+      213: 4834017808350517516
+    second: lvl3 idle_34
+  - first:
+      213: 8196721124843842018
+    second: lvl3 idle_35
+  - first:
+      213: -4517176433983858555
+    second: lvl3 idle_36
+  - first:
+      213: 7690634974832034300
+    second: lvl3 idle_37
+  - first:
+      213: 7824846114867810147
+    second: lvl3 idle_38
+  - first:
+      213: 6050221744099475653
+    second: lvl3 idle_39
+  - first:
+      213: 315335426621946079
+    second: lvl3 idle_40
+  - first:
+      213: 3188741324523791036
+    second: lvl3 idle_41
+  - first:
+      213: 375246875460486141
+    second: lvl3 idle_42
+  - first:
+      213: 1137482119868174675
+    second: lvl3 idle_43
+  - first:
+      213: 6341544303167969447
+    second: lvl3 idle_44
+  - first:
+      213: 7417523930180681938
+    second: lvl3 idle_45
+  - first:
+      213: 2623835676187035674
+    second: lvl3 idle_46
+  - first:
+      213: 2856331977416328835
+    second: lvl3 idle_47
+  - first:
+      213: 7685631855848138095
+    second: lvl3 idle_48
+  - first:
+      213: -3115435498062240722
+    second: lvl3 idle_49
+  - first:
+      213: -1252514139161741042
+    second: lvl3 idle_50
+  - first:
+      213: 3078796274197779505
+    second: lvl3 idle_51
+  - first:
+      213: 697924272562485956
+    second: lvl3 idle_52
+  - first:
+      213: 8995749693981776027
+    second: lvl3 idle_53
+  - first:
+      213: -5010820914039763774
+    second: lvl3 idle_54
+  - first:
+      213: -5918599186904540279
+    second: lvl3 idle_55
+  - first:
+      213: 1384330056298076871
+    second: lvl3 idle_56
+  - first:
+      213: 2724388695725080160
+    second: lvl3 idle_57
+  - first:
+      213: 8217486464234430499
+    second: lvl3 idle_58
+  - first:
+      213: -9069290102891550618
+    second: lvl3 idle_59
+  - first:
+      213: 7185793319175639308
+    second: lvl3 idle_60
+  - first:
+      213: 7223239492143328102
+    second: lvl3 idle_61
+  - first:
+      213: 552119702257770082
+    second: lvl3 idle_62
+  - first:
+      213: 6096786839699289784
+    second: lvl3 idle_63
+  - first:
+      213: -4649504351622416918
+    second: lvl3 idle_64
+  - first:
+      213: 6288741619179658147
+    second: lvl3 idle_65
+  - first:
+      213: 3340200431287931668
+    second: lvl3 idle_66
+  - first:
+      213: -7640596236627457966
+    second: lvl3 idle_67
+  - first:
+      213: -7612321658885815969
+    second: lvl3 idle_68
+  - first:
+      213: 7711726247882109125
+    second: lvl3 idle_69
+  - first:
+      213: -749911811216623779
+    second: lvl3 idle_70
+  - first:
+      213: 5616580648295051987
+    second: lvl3 idle_71
+  - first:
+      213: 8833611752112404238
+    second: lvl3 idle_72
+  - first:
+      213: 3348404434975340000
+    second: lvl3 idle_73
+  - first:
+      213: 3963186104853779817
+    second: lvl3 idle_74
+  - first:
+      213: 8682788035056962639
+    second: lvl3 idle_75
+  - first:
+      213: -4764067536798857573
+    second: lvl3 idle_76
+  - first:
+      213: -3147072733629761355
+    second: lvl3 idle_77
+  - first:
+      213: 2408094251783609667
+    second: lvl3 idle_78
+  - first:
+      213: 8478960598833939260
+    second: lvl3 idle_79
+  - first:
+      213: 7606127068936705856
+    second: lvl3 idle_80
+  - first:
+      213: 7123916020100422478
+    second: lvl3 idle_81
+  - first:
+      213: -8690118283821545770
+    second: lvl3 idle_82
+  - first:
+      213: 4636867544732845821
+    second: lvl3 idle_83
+  - first:
+      213: -2052903523833360442
+    second: lvl3 idle_84
+  - first:
+      213: 5074360371298836474
+    second: lvl3 idle_85
+  - first:
+      213: 2172650940948234125
+    second: lvl3 idle_86
+  - first:
+      213: -5340927056148386207
+    second: lvl3 idle_87
+  - first:
+      213: 1790236453519848662
+    second: lvl3 idle_88
+  - first:
+      213: -5572705430427591181
+    second: lvl3 idle_89
+  - first:
+      213: -8552821907181704838
+    second: lvl3 idle_90
+  - first:
+      213: -1356547683310456250
+    second: lvl3 idle_91
+  - first:
+      213: -6371607697311939476
+    second: lvl3 idle_92
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lvl3 idle_0
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1216
+        width: 73
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc09e930e80dc470800000000000000
+      internalID: 8416393037762596051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_1
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1241
+        width: 59
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e7f2018946d8320800000000000000
+      internalID: 2561814367313034863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_2
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1238
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60faa22a28cf6c7c0800000000000000
+      internalID: -4051273176776528122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_3
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1216
+        width: 73
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbef91fec9da9b100800000000000000
+      internalID: 124321354267360956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_4
+      rect:
+        serializedVersion: 2
+        x: 1571
+        y: 1241
+        width: 59
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097d98072800bb720800000000000000
+      internalID: 2862882548357912464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_5
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 1238
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10180f00750865010800000000000000
+      internalID: 1177269463770235137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_6
+      rect:
+        serializedVersion: 2
+        x: 2746
+        y: 1216
+        width: 73
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbb93df87ed33c10800000000000000
+      internalID: 2032212468100086749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_7
+      rect:
+        serializedVersion: 2
+        x: 2851
+        y: 1241
+        width: 59
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1063c365c82307d70800000000000000
+      internalID: 9038780030456182273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_8
+      rect:
+        serializedVersion: 2
+        x: 3494
+        y: 1238
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b6a89881d236700800000000000000
+      internalID: 532318764369865483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_9
+      rect:
+        serializedVersion: 2
+        x: 3997
+        y: 1252
+        width: 88
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa52c4af693033c0800000000000000
+      internalID: -4381939285763138911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_10
+      rect:
+        serializedVersion: 2
+        x: 4121
+        y: 1272
+        width: 56
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9982e9de8ca83f30800000000000000
+      internalID: 4555580752626092444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_11
+      rect:
+        serializedVersion: 2
+        x: 4787
+        y: 1289
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b1aa62743ab4f40800000000000000
+      internalID: 5713840078236293985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_12
+      rect:
+        serializedVersion: 2
+        x: 4876
+        y: 1252
+        width: 87
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32bdb7b99f3b28b10800000000000000
+      internalID: 1982344670633253667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_13
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1153
+        width: 54
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802835dc98b04adb0800000000000000
+      internalID: -4781684217877396984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_14
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1184
+        width: 150
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355ba18de38b2bc50800000000000000
+      internalID: 6679603777396979027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_15
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1184
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ccc0e954d5291b0800000000000000
+      internalID: -5651352028810785786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_16
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 1199
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22819b29e4a32bf0800000000000000
+      internalID: -350255024639475158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_17
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 1147
+        width: 55
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cd0ac57aa3ca670800000000000000
+      internalID: 8551274282957724683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_18
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 1153
+        width: 54
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a16b3d4dbe72d570800000000000000
+      internalID: 8489987599056462248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_19
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1184
+        width: 150
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f793ed1423d454c0800000000000000
+      internalID: -4299579592158242823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_20
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 1184
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6855e7caacc08230800000000000000
+      internalID: 3639133532785563755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_21
+      rect:
+        serializedVersion: 2
+        x: 2295
+        y: 1199
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06254e207cdf8f5c0800000000000000
+      internalID: -4181313222824668576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_22
+      rect:
+        serializedVersion: 2
+        x: 2375
+        y: 1147
+        width: 55
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fcf3ae97ecbe0e0800000000000000
+      internalID: -2239469366670274725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_23
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 1153
+        width: 54
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a8f47d662ee42b0800000000000000
+      internalID: -5598288355448092075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_24
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 1184
+        width: 150
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf796dfd4caf5dc90800000000000000
+      internalID: -7145529510277507076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_25
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 1184
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8029d8d03c58be090800000000000000
+      internalID: -8004156839928425976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_26
+      rect:
+        serializedVersion: 2
+        x: 3575
+        y: 1199
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa20c03b76423adb0800000000000000
+      internalID: -4781938351533194582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_27
+      rect:
+        serializedVersion: 2
+        x: 3655
+        y: 1147
+        width: 55
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52272f3c6d7e1c390800000000000000
+      internalID: -7799698170032524763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_28
+      rect:
+        serializedVersion: 2
+        x: 3936
+        y: 1172
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b610ccc38380820800000000000000
+      internalID: 2884617395102640977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_29
+      rect:
+        serializedVersion: 2
+        x: 4520
+        y: 1180
+        width: 152
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e685f647047201aa0800000000000000
+      internalID: -6192406329849587602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_30
+      rect:
+        serializedVersion: 2
+        x: 4965
+        y: 1176
+        width: 51
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab07607f445504fb0800000000000000
+      internalID: -4665635459265302342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_31
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 843
+        width: 143
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c754251129cac4c0800000000000000
+      internalID: -4266376553054316604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_32
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 873
+        width: 1054
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b92dc523dbd9ee0800000000000000
+      internalID: -1252637097335809256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_33
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 843
+        width: 143
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843e5e49c8ab38a40800000000000000
+      internalID: 5369340293712044872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_34
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 873
+        width: 1054
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0915a0c591e51340800000000000000
+      internalID: 4834017808350517516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_35
+      rect:
+        serializedVersion: 2
+        x: 2635
+        y: 843
+        width: 143
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9e1495f6a90c170800000000000000
+      internalID: 8196721124843842018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_36
+      rect:
+        serializedVersion: 2
+        x: 2673
+        y: 873
+        width: 1054
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58850a067f3cf41c0800000000000000
+      internalID: -4517176433983858555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_37
+      rect:
+        serializedVersion: 2
+        x: 3915
+        y: 842
+        width: 151
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf10f0c43cf9aba60800000000000000
+      internalID: 7690634974832034300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_38
+      rect:
+        serializedVersion: 2
+        x: 3949
+        y: 872
+        width: 1062
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f8aca6510779c60800000000000000
+      internalID: 7824846114867810147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_39
+      rect:
+        serializedVersion: 2
+        x: 4750
+        y: 863
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0c46dee94b6f350800000000000000
+      internalID: 6050221744099475653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_40
+      rect:
+        serializedVersion: 2
+        x: 4770
+        y: 831
+        width: 137
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8b5e856eb406400800000000000000
+      internalID: 315335426621946079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_41
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 844
+        width: 46
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb269d8075fa04c20800000000000000
+      internalID: 3188741324523791036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_42
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 822
+        width: 114
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3c5ea8b05253500800000000000000
+      internalID: 375246875460486141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_43
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 842
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351d91d16f529cf00800000000000000
+      internalID: 1137482119868174675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_44
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 840
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a89abdd1f0b10850800000000000000
+      internalID: 6341544303167969447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_45
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 827
+        width: 140
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0016bf6b650f660800000000000000
+      internalID: 7417523930180681938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_46
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 844
+        width: 46
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18002455acb96420800000000000000
+      internalID: 2623835676187035674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_47
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 822
+        width: 114
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3864d7acccab3a720800000000000000
+      internalID: 2856331977416328835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_48
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 842
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f652142e379d8aa60800000000000000
+      internalID: 7685631855848138095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_49
+      rect:
+        serializedVersion: 2
+        x: 2265
+        y: 840
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24ab59bbefb3c4d0800000000000000
+      internalID: -3115435498062240722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_50
+      rect:
+        serializedVersion: 2
+        x: 2292
+        y: 827
+        width: 140
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e093c1bc60d2e9ee0800000000000000
+      internalID: -1252514139161741042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_51
+      rect:
+        serializedVersion: 2
+        x: 2793
+        y: 844
+        width: 46
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134da5336e41aba20800000000000000
+      internalID: 3078796274197779505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_52
+      rect:
+        serializedVersion: 2
+        x: 3029
+        y: 822
+        width: 114
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cab53a9d668fa900800000000000000
+      internalID: 697924272562485956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_53
+      rect:
+        serializedVersion: 2
+        x: 3187
+        y: 842
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98dc166fa257dc70800000000000000
+      internalID: 8995749693981776027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_54
+      rect:
+        serializedVersion: 2
+        x: 3545
+        y: 840
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cccf895decf57ab0800000000000000
+      internalID: -5010820914039763774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_55
+      rect:
+        serializedVersion: 2
+        x: 3572
+        y: 827
+        width: 140
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b93a8c569ecdda0800000000000000
+      internalID: -5918599186904540279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_56
+      rect:
+        serializedVersion: 2
+        x: 4110
+        y: 844
+        width: 51
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca1b890ad0263310800000000000000
+      internalID: 1384330056298076871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_57
+      rect:
+        serializedVersion: 2
+        x: 4382
+        y: 824
+        width: 120
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e78c69519fec520800000000000000
+      internalID: 2724388695725080160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_58
+      rect:
+        serializedVersion: 2
+        x: 4501
+        y: 847
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320264fa6606a0270800000000000000
+      internalID: 8217486464234430499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_59
+      rect:
+        serializedVersion: 2
+        x: 4546
+        y: 847
+        width: 34
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668ee2cd3b8632280800000000000000
+      internalID: -9069290102891550618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_60
+      rect:
+        serializedVersion: 2
+        x: 4744
+        y: 844
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01d6daa3f019b360800000000000000
+      internalID: 7185793319175639308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_61
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 532
+        width: 88
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ba6c83c0a1e3460800000000000000
+      internalID: 7223239492143328102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_62
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 552
+        width: 56
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e9196a1f589a700800000000000000
+      internalID: 552119702257770082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_63
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 569
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b67d8b14532c9450800000000000000
+      internalID: 6096786839699289784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_64
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 532
+        width: 87
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5b9e32d64a97fb0800000000000000
+      internalID: -4649504351622416918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_65
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 532
+        width: 88
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab1b67fe29164750800000000000000
+      internalID: 6288741619179658147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_66
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 552
+        width: 56
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41316895896ca5e20800000000000000
+      internalID: 3340200431287931668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_67
+      rect:
+        serializedVersion: 2
+        x: 2227
+        y: 569
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25842a3543627f590800000000000000
+      internalID: -7640596236627457966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_68
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 532
+        width: 87
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51491678c99b5690800000000000000
+      internalID: -7612321658885815969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_69
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 452
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0b11af92e850b60800000000000000
+      internalID: 7711726247882109125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_70
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 152
+        width: 1062
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57309f4e27c795f0800000000000000
+      internalID: -749911811216623779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_71
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 460
+        width: 152
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2b5f9775a12fd40800000000000000
+      internalID: 5616580648295051987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_72
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 456
+        width: 51
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e073068061b479a70800000000000000
+      internalID: 8833611752112404238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_73
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 452
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e53c0fc71ce77e20800000000000000
+      internalID: 3348404434975340000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_74
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 152
+        width: 1062
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965d296b3c0100730800000000000000
+      internalID: 3963186104853779817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_75
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 460
+        width: 152
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c0599e6b57f7870800000000000000
+      internalID: 8682788035056962639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_76
+      rect:
+        serializedVersion: 2
+        x: 2405
+        y: 456
+        width: 51
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96422ff0d1a2edb0800000000000000
+      internalID: -4764067536798857573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_77
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 122
+        width: 151
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b83eadc50a5354d0800000000000000
+      internalID: -3147072733629761355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_78
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 124
+        width: 51
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34dd83f96f44b6120800000000000000
+      internalID: 2408094251783609667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_79
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 143
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33c70ebdb15ba570800000000000000
+      internalID: 8478960598833939260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_80
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 111
+        width: 137
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047947c25446e8960800000000000000
+      internalID: 7606127068936705856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_81
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 122
+        width: 151
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4bdccb40eb3dd260800000000000000
+      internalID: 7123916020100422478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_82
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 124
+        width: 51
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d680bc867f766780800000000000000
+      internalID: -8690118283821545770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_83
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 143
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6c65af676795040800000000000000
+      internalID: 4636867544732845821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_84
+      rect:
+        serializedVersion: 2
+        x: 2210
+        y: 111
+        width: 137
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfc3cf2f1f9283e0800000000000000
+      internalID: -2052903523833360442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_85
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 104
+        width: 120
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff16916fdfbb6640800000000000000
+      internalID: 5074360371298836474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_86
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 127
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f3324058ec62e10800000000000000
+      internalID: 2172650940948234125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_87
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 127
+        width: 34
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ea00fc32731e5b0800000000000000
+      internalID: -5340927056148386207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_88
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 124
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d47104c19238d810800000000000000
+      internalID: 1790236453519848662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_89
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 104
+        width: 120
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd197dbfe5c9a2b0800000000000000
+      internalID: -5572705430427591181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_90
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 127
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79614b4ac54e4980800000000000000
+      internalID: -8552821907181704838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_91
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 127
+        width: 34
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642b66fb1139c2de0800000000000000
+      internalID: -1356547683310456250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 idle_92
+      rect:
+        serializedVersion: 2
+        x: 2184
+        y: 124
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64c399be808397a0800000000000000
+      internalID: -6371607697311939476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lvl3 idle_0: 8416393037762596051
+      lvl3 idle_1: 2561814367313034863
+      lvl3 idle_10: 4555580752626092444
+      lvl3 idle_11: 5713840078236293985
+      lvl3 idle_12: 1982344670633253667
+      lvl3 idle_13: -4781684217877396984
+      lvl3 idle_14: 6679603777396979027
+      lvl3 idle_15: -5651352028810785786
+      lvl3 idle_16: -350255024639475158
+      lvl3 idle_17: 8551274282957724683
+      lvl3 idle_18: 8489987599056462248
+      lvl3 idle_19: -4299579592158242823
+      lvl3 idle_2: -4051273176776528122
+      lvl3 idle_20: 3639133532785563755
+      lvl3 idle_21: -4181313222824668576
+      lvl3 idle_22: -2239469366670274725
+      lvl3 idle_23: -5598288355448092075
+      lvl3 idle_24: -7145529510277507076
+      lvl3 idle_25: -8004156839928425976
+      lvl3 idle_26: -4781938351533194582
+      lvl3 idle_27: -7799698170032524763
+      lvl3 idle_28: 2884617395102640977
+      lvl3 idle_29: -6192406329849587602
+      lvl3 idle_3: 124321354267360956
+      lvl3 idle_30: -4665635459265302342
+      lvl3 idle_31: -4266376553054316604
+      lvl3 idle_32: -1252637097335809256
+      lvl3 idle_33: 5369340293712044872
+      lvl3 idle_34: 4834017808350517516
+      lvl3 idle_35: 8196721124843842018
+      lvl3 idle_36: -4517176433983858555
+      lvl3 idle_37: 7690634974832034300
+      lvl3 idle_38: 7824846114867810147
+      lvl3 idle_39: 6050221744099475653
+      lvl3 idle_4: 2862882548357912464
+      lvl3 idle_40: 315335426621946079
+      lvl3 idle_41: 3188741324523791036
+      lvl3 idle_42: 375246875460486141
+      lvl3 idle_43: 1137482119868174675
+      lvl3 idle_44: 6341544303167969447
+      lvl3 idle_45: 7417523930180681938
+      lvl3 idle_46: 2623835676187035674
+      lvl3 idle_47: 2856331977416328835
+      lvl3 idle_48: 7685631855848138095
+      lvl3 idle_49: -3115435498062240722
+      lvl3 idle_5: 1177269463770235137
+      lvl3 idle_50: -1252514139161741042
+      lvl3 idle_51: 3078796274197779505
+      lvl3 idle_52: 697924272562485956
+      lvl3 idle_53: 8995749693981776027
+      lvl3 idle_54: -5010820914039763774
+      lvl3 idle_55: -5918599186904540279
+      lvl3 idle_56: 1384330056298076871
+      lvl3 idle_57: 2724388695725080160
+      lvl3 idle_58: 8217486464234430499
+      lvl3 idle_59: -9069290102891550618
+      lvl3 idle_6: 2032212468100086749
+      lvl3 idle_60: 7185793319175639308
+      lvl3 idle_61: 7223239492143328102
+      lvl3 idle_62: 552119702257770082
+      lvl3 idle_63: 6096786839699289784
+      lvl3 idle_64: -4649504351622416918
+      lvl3 idle_65: 6288741619179658147
+      lvl3 idle_66: 3340200431287931668
+      lvl3 idle_67: -7640596236627457966
+      lvl3 idle_68: -7612321658885815969
+      lvl3 idle_69: 7711726247882109125
+      lvl3 idle_7: 9038780030456182273
+      lvl3 idle_70: -749911811216623779
+      lvl3 idle_71: 5616580648295051987
+      lvl3 idle_72: 8833611752112404238
+      lvl3 idle_73: 3348404434975340000
+      lvl3 idle_74: 3963186104853779817
+      lvl3 idle_75: 8682788035056962639
+      lvl3 idle_76: -4764067536798857573
+      lvl3 idle_77: -3147072733629761355
+      lvl3 idle_78: 2408094251783609667
+      lvl3 idle_79: 8478960598833939260
+      lvl3 idle_8: 532318764369865483
+      lvl3 idle_80: 7606127068936705856
+      lvl3 idle_81: 7123916020100422478
+      lvl3 idle_82: -8690118283821545770
+      lvl3 idle_83: 4636867544732845821
+      lvl3 idle_84: -2052903523833360442
+      lvl3 idle_85: 5074360371298836474
+      lvl3 idle_86: 2172650940948234125
+      lvl3 idle_87: -5340927056148386207
+      lvl3 idle_88: 1790236453519848662
+      lvl3 idle_89: -5572705430427591181
+      lvl3 idle_9: -4381939285763138911
+      lvl3 idle_90: -8552821907181704838
+      lvl3 idle_91: -1356547683310456250
+      lvl3 idle_92: -6371607697311939476
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

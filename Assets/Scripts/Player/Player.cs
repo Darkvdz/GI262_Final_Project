@@ -113,10 +113,11 @@ public class Player : MonoBehaviour
     public void TakeDamage(float damageAmount)
     {
         CurrentHealth -= damageAmount;
-
+        print(CurrentHealth);
         if (CurrentHealth <= 0)
         {
             CurrentHealth = 0;
+            print("player die");
             Die();
         }
     }

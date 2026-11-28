@@ -1,0 +1,565 @@
+fileFormatVersion: 2
+guid: 153c3193d81e2334382c4849414f0d15
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6782031901843916251
+    second: GhostPatrol_0
+  - first:
+      213: 3049018984708409437
+    second: GhostPatrol_1
+  - first:
+      213: 2639769061734969822
+    second: GhostPatrol_2
+  - first:
+      213: -4951869951632842582
+    second: GhostPatrol_3
+  - first:
+      213: -4160829334862038090
+    second: GhostPatrol_4
+  - first:
+      213: 3627680265810793750
+    second: GhostPatrol_5
+  - first:
+      213: 7980318390151521206
+    second: GhostPatrol_6
+  - first:
+      213: 7152305743342868502
+    second: GhostPatrol_7
+  - first:
+      213: -7263327122875217865
+    second: GhostPatrol_8
+  - first:
+      213: -8365252917629925563
+    second: GhostPatrol_9
+  - first:
+      213: 2111028721316616578
+    second: GhostPatrol_10
+  - first:
+      213: -4143425038506360316
+    second: GhostPatrol_11
+  - first:
+      213: -842595714917977969
+    second: GhostPatrol_12
+  - first:
+      213: 194922999911396913
+    second: GhostPatrol_13
+  - first:
+      213: 6749437154467051918
+    second: GhostPatrol_14
+  - first:
+      213: 3004562200321214707
+    second: GhostPatrol_15
+  - first:
+      213: 4488974088377596690
+    second: GhostPatrol_16
+  - first:
+      213: 108606103121189911
+    second: GhostPatrol_17
+  - first:
+      213: -5580209607441153807
+    second: GhostPatrol_18
+  - first:
+      213: -5769962875094943794
+    second: GhostPatrol_19
+  - first:
+      213: 4218246936708812801
+    second: GhostPatrol_20
+  - first:
+      213: 7113356980922031863
+    second: GhostPatrol_21
+  - first:
+      213: -1349738830907654337
+    second: GhostPatrol_22
+  - first:
+      213: 7579599074483725116
+    second: GhostPatrol_23
+  - first:
+      213: 5847400802487707551
+    second: GhostPatrol_24
+  - first:
+      213: 2526251097060097560
+    second: GhostPatrol_25
+  - first:
+      213: 1498697907286143432
+    second: GhostPatrol_26
+  - first:
+      213: 410410476147349730
+    second: GhostPatrol_27
+  - first:
+      213: -3941961207398941070
+    second: GhostPatrol_28
+  - first:
+      213: -4693174607380923115
+    second: GhostPatrol_29
+  - first:
+      213: -2315274676522249280
+    second: GhostPatrol_30
+  - first:
+      213: -8204418288794923141
+    second: GhostPatrol_31
+  - first:
+      213: 7229867449756245789
+    second: GhostPatrol_32
+  - first:
+      213: 1823443871693753767
+    second: GhostPatrol_33
+  - first:
+      213: -3625361654352331750
+    second: GhostPatrol_34
+  - first:
+      213: -2418053653866307376
+    second: GhostPatrol_35
+  - first:
+      213: -4864772724616767356
+    second: GhostPatrol_36
+  - first:
+      213: -4708527504248208452
+    second: GhostPatrol_37
+  - first:
+      213: -4294951452622033581
+    second: GhostPatrol_38
+  - first:
+      213: -968996385371501505
+    second: GhostPatrol_39
+  - first:
+      213: 7239175015227331651
+    second: GhostPatrol_40
+  - first:
+      213: -6881518007740323308
+    second: GhostPatrol_41
+  - first:
+      213: -4804392638323139629
+    second: GhostPatrol_42
+  - first:
+      213: -8361415084331837249
+    second: GhostPatrol_43
+  - first:
+      213: 6884980318725041425
+    second: GhostPatrol_44
+  - first:
+      213: 1565622511329705407
+    second: GhostPatrol_45
+  - first:
+      213: 7156402231388537467
+    second: GhostPatrol_46
+  - first:
+      213: -2397137954734884680
+    second: GhostPatrol_47
+  - first:
+      213: 5728215524016005043
+    second: GhostPatrol_48
+  - first:
+      213: -3627757118142624019
+    second: GhostPatrol_49
+  - first:
+      213: -7604890508740319923
+    second: GhostPatrol_50
+  - first:
+      213: 2163551882607607534
+    second: GhostPatrol_51
+  - first:
+      213: 793924188001427506
+    second: GhostPatrol_52
+  - first:
+      213: 7670470594627180546
+    second: GhostPatrol_53
+  - first:
+      213: 6399173112276442641
+    second: GhostPatrol_54
+  - first:
+      213: -9189381328707640107
+    second: GhostPatrol_55
+  - first:
+      213: -3302505955828267840
+    second: GhostPatrol_56
+  - first:
+      213: 3114445310149897362
+    second: GhostPatrol_57
+  - first:
+      213: 2031068532302754587
+    second: GhostPatrol_58
+  - first:
+      213: -108417918942408115
+    second: GhostPatrol_59
+  - first:
+      213: -4842431998048114194
+    second: GhostPatrol_60
+  - first:
+      213: 3307124229210967921
+    second: GhostPatrol_61
+  - first:
+      213: 5058457537577594704
+    second: GhostPatrol_62
+  - first:
+      213: -6314705161993745921
+    second: GhostPatrol_63
+  - first:
+      213: -7706854590709672620
+    second: GhostPatrol_64
+  - first:
+      213: 7569472275751220029
+    second: GhostPatrol_65
+  - first:
+      213: -3607047753941400873
+    second: GhostPatrol_66
+  - first:
+      213: -5667644262455476280
+    second: GhostPatrol_67
+  - first:
+      213: 4023290860981492940
+    second: GhostPatrol_68
+  - first:
+      213: 1029191858235013438
+    second: GhostPatrol_69
+  - first:
+      213: 8055300144044148610
+    second: GhostPatrol_70
+  - first:
+      213: 6392947726703687495
+    second: GhostPatrol_71
+  - first:
+      213: -6085296727394097305
+    second: GhostPatrol_72
+  - first:
+      213: 5110986746571540131
+    second: GhostPatrol_73
+  - first:
+      213: -6059367356708956980
+    second: GhostPatrol_74
+  - first:
+      213: 6830200477066107911
+    second: GhostPatrol_75
+  - first:
+      213: -8422683788020906456
+    second: GhostPatrol_76
+  - first:
+      213: -2621503397355597317
+    second: GhostPatrol_77
+  - first:
+      213: 97631109633073183
+    second: GhostPatrol_78
+  - first:
+      213: 1125216878360404152
+    second: GhostPatrol_79
+  - first:
+      213: -1072224380054673103
+    second: GhostPatrol_80
+  - first:
+      213: 6655148065311116730
+    second: GhostPatrol_81
+  - first:
+      213: 1996322938291517654
+    second: GhostPatrol_82
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GhostPatrol_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3000
+        width: 3000
+        height: 3000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52af9330be161e1a0800000000000000
+      internalID: -6782031901843916251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GhostPatrol_1
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 3000
+        width: 3000
+        height: 3000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfc8f12708279014693a1ead1e3189b4
+      internalID: 3049018984708409437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GhostPatrol_2
+      rect:
+        serializedVersion: 2
+        x: 6000
+        y: 3000
+        width: 3000
+        height: 3000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c40353d798f0204294d6dba97e4f845
+      internalID: 2639769061734969822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GhostPatrol_3
+      rect:
+        serializedVersion: 2
+        x: 9000
+        y: 3000
+        width: 3000
+        height: 3000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6daa1135cb3b394ab53f06ad957933f
+      internalID: -4951869951632842582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GhostPatrol_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 3000
+        height: 3000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2d35fca0ddf5ae4aa6de33a41ac6b74
+      internalID: -4160829334862038090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GhostPatrol_5
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 0
+        width: 3000
+        height: 3000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eae40cf7f06237499e69b2616778fa5
+      internalID: 3627680265810793750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GhostPatrol_6
+      rect:
+        serializedVersion: 2
+        x: 6000
+        y: 0
+        width: 3000
+        height: 3000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5506ec148c5d5743a850028df00b89f
+      internalID: 7980318390151521206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GhostPatrol_7
+      rect:
+        serializedVersion: 2
+        x: 9000
+        y: 0
+        width: 3000
+        height: 3000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0a9a3d008bf7d54f987b83aa2ef6b91
+      internalID: 7152305743342868502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f4f4a7231e3b0e7429421a7b3ba7a691
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":3000.0,"y":3000.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      GhostPatrol_0: -6782031901843916251
+      GhostPatrol_1: 3049018984708409437
+      GhostPatrol_2: 2639769061734969822
+      GhostPatrol_3: -4951869951632842582
+      GhostPatrol_4: -4160829334862038090
+      GhostPatrol_5: 3627680265810793750
+      GhostPatrol_6: 7980318390151521206
+      GhostPatrol_7: 7152305743342868502
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
