@@ -1403,10 +1403,10 @@ MonoBehaviour:
   playOnStart: 1
   showPortraitsOnStart: 1
   dialogueLines:
-  - speaker: 0
+  - speaker: 1
     text: d1
     choices: []
-  - speaker: 0
+  - speaker: 2
     text: d2
     choices: []
   - speaker: 0
