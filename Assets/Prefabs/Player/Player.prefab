@@ -26,7 +26,7 @@ Transform:
   m_GameObject: {fileID: 2793791942954398582}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.73166347, w: 0.6816661}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 8.3, z: 0}
   m_LocalScale: {x: 12.5, y: 12.5, z: 12.500001}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -131,7 +131,7 @@ Transform:
   m_GameObject: {fileID: 3119693767633957877}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 8.300001, z: 0}
   m_LocalScale: {x: 12.500001, y: 12.500001, z: 12.500001}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -364,7 +364,7 @@ Transform:
   m_GameObject: {fileID: 7283105571915046181}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.6, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.0528, y: 0.0528, z: 0.0528}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -430,7 +430,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
   m_BlendShapeWeights: []
 --- !u!95 &4095279066148605073
 Animator:
@@ -488,6 +488,6 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.6112547, y: -6.4684677}
-  m_Size: {x: 8.119399, y: 11.008671}
+  m_Offset: {x: -0.23721746, y: 4.2803082}
+  m_Size: {x: 7.3713245, y: 8.773965}
   m_Direction: 0

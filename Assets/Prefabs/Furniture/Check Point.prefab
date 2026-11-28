@@ -60,7 +60,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.13026, y: 0.13026, z: 0.13026}
+  m_LocalScale: {x: 0.1507013, y: 0.1507013, z: 0.1507013}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 787235684290895761}
@@ -151,10 +151,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6f381fa5a964af34497d1576691bc4a3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckPoint
-  isLock: 0
   on: {fileID: 0}
   off: {fileID: 0}
-  isSwapSpriteAble: 0
   checkPoint: {fileID: 6634276823168414609}
 --- !u!1001 &4214893784844458635
 PrefabInstance:
@@ -166,15 +164,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3500032757802485018, guid: 7d806026c5aa23c408e51288c3e039cc, type: 3}
       propertyPath: m_LocalScale.x
-      value: 8.8548
+      value: 11.9094
       objectReference: {fileID: 0}
     - target: {fileID: 3500032757802485018, guid: 7d806026c5aa23c408e51288c3e039cc, type: 3}
       propertyPath: m_LocalScale.y
-      value: 8.8548
+      value: 11.671212
       objectReference: {fileID: 0}
     - target: {fileID: 3500032757802485018, guid: 7d806026c5aa23c408e51288c3e039cc, type: 3}
       propertyPath: m_LocalScale.z
-      value: 2.9516
+      value: 3.9698
       objectReference: {fileID: 0}
     - target: {fileID: 3500032757802485018, guid: 7d806026c5aa23c408e51288c3e039cc, type: 3}
       propertyPath: m_LocalPosition.x
@@ -182,7 +180,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3500032757802485018, guid: 7d806026c5aa23c408e51288c3e039cc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -10.9
+      value: -12.58
       objectReference: {fileID: 0}
     - target: {fileID: 3500032757802485018, guid: 7d806026c5aa23c408e51288c3e039cc, type: 3}
       propertyPath: m_LocalPosition.z
