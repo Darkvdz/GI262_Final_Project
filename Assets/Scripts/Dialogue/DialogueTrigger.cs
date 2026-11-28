@@ -6,10 +6,9 @@ public class DialogueTrigger : MonoBehaviour
 {
     [Header("Interact Settings")]
     public float interactRadius = 2f;
-    public bool showPortraits = true;
 
-    [Header("Dialogue Content")]
-    public List<DialogueLineData> dialogueLines = new List<DialogueLineData>();
+    [Header("Dialogue Data")]
+    public DialogueData dialogueData;
 
     private void Update()
     {
@@ -26,9 +25,9 @@ public class DialogueTrigger : MonoBehaviour
 
     public void TriggerDialogue()
     {
-        if (DialogueUI.Instance != null)
+        if (DialogueUI.Instance != null && dialogueData != null)
         {
-            DialogueUI.Instance.StartDialogue(dialogueLines, showPortraits);
+            DialogueUI.Instance.StartDialogue(dialogueData);
         }
     }
 

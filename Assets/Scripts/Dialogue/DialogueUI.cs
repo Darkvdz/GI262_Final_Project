@@ -29,8 +29,7 @@ public class DialogueUI : MonoBehaviour
 
     [Header("Start Game Dialogue")]
     public bool playOnStart = true;
-    public bool showPortraitsOnStart = true;
-    public List<DialogueLineData> dialogueLines = new List<DialogueLineData>();
+    public DialogueData startDialogueData;
 
     private DialogueNode currentNode;
     private List<Button> activeButtons = new List<Button>();
@@ -47,9 +46,9 @@ public class DialogueUI : MonoBehaviour
 
     private void Start()
     {
-        if (playOnStart && dialogueLines != null && dialogueLines.Count > 0)
+        if (playOnStart && startDialogueData != null && startDialogueData.dialogueLines.Count > 0)
         {
-            StartDialogue(dialogueLines, showPortraitsOnStart);
+            StartDialogue(startDialogueData);
         }
         else
         {
@@ -160,15 +159,17 @@ public class DialogueUI : MonoBehaviour
         ClearChoices();
     }
 
-    public void StartDialogue(List<DialogueLineData> lines, bool showPortraits = true)
+    public void StartDialogue(DialogueData data)
     {
-        isShowingPortraits = showPortraits;
+        if (data == null || data.dialogueLines == null || data.dialogueLines.Count == 0) return;
+
+        isShowingPortraits = data.showPortraits;
         if (portraitContainer != null)
         {
-            portraitContainer.SetActive(showPortraits);
+            portraitContainer.SetActive(data.showPortraits);
         }
 
-        currentNode = DialogueNode.LoadConversations(lines);
+        currentNode = DialogueNode.LoadConversations(data.dialogueLines);
         dialoguePanel.SetActive(true);
         ShowDialogue(currentNode);
     }
