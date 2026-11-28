@@ -23,11 +23,7 @@ public class PlayerAnimation : MonoBehaviour
     {
         Flip();
 
-
-        bool crouch = Player.Instance.isCrouch || Player.Instance.forceCrouch;
-        //print($"Crouch : {crouch}");
-
-        animator.SetBool("isCrouch", crouch);
+        animator.SetBool("isCrouch", Player.Instance.isCrouch);
 
         if (Player.Instance.input.MoveValue.x != 0 || Player.Instance.input.MoveValue.y != 0)
         {
@@ -43,7 +39,7 @@ public class PlayerAnimation : MonoBehaviour
     {
         float moveX = Player.Instance.input.MoveValue.x;
 
-        //print(moveX);
+        print(moveX);
         if (moveX > 0)
         {
             sprite.flipX = true;
