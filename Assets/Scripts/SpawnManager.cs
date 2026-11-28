@@ -22,10 +22,12 @@ public class SpawnManager : MonoBehaviour
 {
     public static SpawnManager instance;
 
-    [Header("Level Data")]
+    [Header("key data | !!! not insert anything in key")]
     [SerializeField] List<GameObject> KeyLists;
     private Queue<GameObject> Keys;
 
+
+    [Header("level data |")]
     [SerializeField] private List<ObstacleDic> ObstacleData;
 
     [SerializeField] private List<StorageDic> StorageData;
@@ -90,7 +92,7 @@ public class SpawnManager : MonoBehaviour
         List<StorageObject> allStorage = ReturnTotalStorages();
 
         int batterySpawnCount = Mathf.RoundToInt(allStorage.Count * ratio);
-        print(batterySpawnCount);
+        //print(batterySpawnCount);
 
         for (int i = 0; i < batterySpawnCount; i++) 
         {
