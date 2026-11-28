@@ -97,130 +97,88 @@ public class HideObject : FurnitureObject
 
     private void Update()
     {
+        Color spColor = spriteRenderer.color;
+        // print(spColor.a)
+            ;
         if (!isCrouchUse) return;
 
-        bool isOverlapping = IsPlayerOverlapping();
 
-        if (isOverlapping)
+        if (Player.Instance.isCrouch)
         {
-            if (Player.Instance.isCrouch)
-            {
-                collider.isTrigger = true;
+            collider.isTrigger = true;
+            //block.SetActive(false);
+        }
+        else
+        {
 
-                if (!isPlayerUse)
+            if (isPlayerUse)
+            {
+                Player.Instance.gameObject.transform.position = outPosition.position;
+
+                Player.Instance.SetPlayerHide(false);
+                isPlayerUse = false;
+
+                collider.isTrigger = false;
+                //block.SetActive(true);
+            }
+            else if (!IsPlayerOverlapping())
+            {
+                collider.isTrigger = false;
+                //block.SetActive(true);
+            }
+        }
+    }
+
+    private void OnTriggerStay2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            if (isCrouchUse)
+            {
+                if (Player.Instance.isCrouch)
                 {
                     Player.Instance.SetPlayerHide(true);
-                    Player.Instance.forceCrouch = true; 
                     isPlayerUse = true;
-                    SetObjectAlpha(alphaOnUse.a);
+
+                    if (!isSetColor) 
+                    {
+                        isSetColor = true;
+                        Color spColor = spriteRenderer.color;
+                        spColor.a = alphaOnUse.a;
+
+                        //print(spColor.a);
+                    }
+
                 }
             }
         }
+    }
 
-        else
+
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player") && isCrouchUse)
         {
-            if (isPlayerUse)
-            {
-                ExitCrouchHide(false);
-            }
+            Player.Instance.SetPlayerHide(false);
+            isPlayerUse = false;
 
             if (!Player.Instance.isCrouch)
             {
                 collider.isTrigger = false;
+                //block.SetActive(true);
+
+                isSetColor = false;
+                Color spColor = spriteRenderer.color;
+                spColor.a = 1;
+                //print("exit");
             }
         }
-    }
-
-    //private void OnTriggerStay2D(Collider2D collision)
-    //{
-    //    if (collision.gameObject.CompareTag("Player"))
-    //    {
-    //        if (isCrouchUse)
-    //        {
-    //            if (Player.Instance.isCrouch)
-    //            {
-    //                Player.Instance.SetPlayerHide(true);
-    //                isPlayerUse = true;
-
-    //                if (!isSetColor) 
-    //                {
-    //                    isSetColor = true;
-    //                    //Color spColor = spriteRenderer.color;
-    //                    //spColor.a = alphaOnUse.a;
-    //                    //spriteRenderer.color = spColor;
-
-    //                    //print(spColor.a);
-    //                }
-
-    //            }
-    //        }
-    //    }
-    //}
-
-
-    //private void OnTriggerExit2D(Collider2D collision)
-    //{
-    //    if (collision.gameObject.CompareTag("Player") && isCrouchUse)
-    //    {
-    //        Player.Instance.SetPlayerHide(false);
-    //        isPlayerUse = false;
-
-    //        if (!Player.Instance.isCrouch)
-    //        {
-    //            collider.isTrigger = false;
-    //            //block.SetActive(true);
-
-    //            isSetColor = false;
-    //            //Color spColor = spriteRenderer.color;
-    //            //spColor.a = 1;
-    //            //spriteRenderer.color = spColor;
-    //            //print("exit");
-    //        }
-    //    }
-    //}
-
-    private void ExitCrouchHide(bool disableTrigger)
-    {
-        Player.Instance.SetPlayerHide(false);
-        Player.Instance.forceCrouch = false; 
-        isPlayerUse = false;
-        SetObjectAlpha(1f);
-
-        if (disableTrigger)
-        {
-            collider.isTrigger = false;
-        }
-    }
-
-    private void SetObjectAlpha(float alpha)
-    {
-        print(alpha);
-        if (spriteRenderer == null) return;
-        Color spColor = spriteRenderer.color;
-        spColor.a = alpha;
-        spriteRenderer.color = spColor;
-        isSetColor = (alpha < 1f);
     }
 
     private bool IsPlayerOverlapping()
     {
-        if (Player.Instance == null || collider == null) return false;
-
-        Collider2D[] playerColliders = Player.Instance.GetComponentsInChildren<Collider2D>();
-
-        foreach (Collider2D col in playerColliders)
-        {
-            
-            if (!col.enabled) continue;
-
-            
-            if (collider.IsTouching(col))
-            {
-                return true;
-            }
-        }
-
-        return false;
+        Collider2D playerCol = Player.Instance.GetComponent<Collider2D>();
+        return playerCol != null && collider.IsTouching(playerCol);
     }
 
 

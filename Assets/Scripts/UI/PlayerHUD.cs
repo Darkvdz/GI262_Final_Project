@@ -62,7 +62,7 @@ public class PlayerHUD : MonoBehaviour
 
     public void Crouching()
     {
-        if ((Player.Instance.isCrouch || Player.Instance.forceCrouch) && !Player.Instance.isRun)
+        if (Player.Instance.isCrouch && !Player.Instance.isRun)
         {
             crouchIcon.color = colorWhenDoAction;
         }
