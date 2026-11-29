@@ -20,7 +20,6 @@ public class DialogueUI : MonoBehaviour
     public TextMeshProUGUI npcText;
     public Transform choiceContainer;
     public Button choiceButtonPrefab;
-    public GameObject closeButtonDialogue;
 
     [Header("Character Portraits")]
     public GameObject portraitContainer;
@@ -53,7 +52,6 @@ public class DialogueUI : MonoBehaviour
         else
         {
             dialoguePanel.SetActive(false);
-            closeButtonDialogue.SetActive(false);
         }
     }
 
@@ -61,13 +59,16 @@ public class DialogueUI : MonoBehaviour
     {
         if (!dialoguePanel.activeSelf || currentNode == null) return;
 
-        if (Keyboard.current != null && Keyboard.current.enterKey.wasPressedThisFrame)
+        bool enterPressed = Keyboard.current != null &&
+            (Keyboard.current.enterKey.wasPressedThisFrame || Keyboard.current.numpadEnterKey.wasPressedThisFrame);
+
+        if (enterPressed)
         {
             if (currentNode.nexts.Count == 1)
             {
                 OnChoiceSelected(0);
             }
-            else if (currentNode.nexts.Count == 0 && closeButtonDialogue.activeSelf)
+            else if (currentNode.nexts.Count == 0)
             {
                 HideDialogue();
             }
@@ -80,25 +81,16 @@ public class DialogueUI : MonoBehaviour
         npcText.text = node.text;
         ClearChoices();
 
-        UpdatePortraits(node.speaker); 
+        UpdatePortraits(node.speaker);
 
         var choices = new List<string>(node.nexts.Keys);
 
         if (choices.Count > 1)
         {
-            closeButtonDialogue.SetActive(false);
             for (int i = 0; i < choices.Count; i++)
             {
                 CreateChoiceButton(choices[i], i);
             }
-        }
-        else if (choices.Count == 0)
-        {
-            ShowCloseButtonDialog();
-        }
-        else
-        {
-            closeButtonDialogue.SetActive(false);
         }
     }
 
@@ -140,17 +132,7 @@ public class DialogueUI : MonoBehaviour
         if (nextNode != null)
         {
             ShowDialogue(nextNode);
-
-            if (currentNode.nexts.Count == 0)
-            {
-                ShowCloseButtonDialog();
-            }
         }
-    }
-
-    public void ShowCloseButtonDialog()
-    {
-        closeButtonDialogue.SetActive(true);
     }
 
     public void HideDialogue()
