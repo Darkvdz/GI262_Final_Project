@@ -410,10 +410,10 @@ TextureImporter:
       name: GhostGuard_0
       rect:
         serializedVersion: 2
-        x: 371
-        y: 4860
-        width: 1855
-        height: 1143
+        x: 0
+        y: 2984
+        width: 2997
+        height: 3019
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -432,10 +432,10 @@ TextureImporter:
       name: GhostGuard_1
       rect:
         serializedVersion: 2
-        x: 3847
-        y: 4811
-        width: 2068
-        height: 1192
+        x: 3006
+        y: 3002
+        width: 2997
+        height: 3001
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -454,10 +454,10 @@ TextureImporter:
       name: GhostGuard_2
       rect:
         serializedVersion: 2
-        x: 765
-        y: 3000
-        width: 2120
-        height: 1268
+        x: 0
+        y: 0
+        width: 5953
+        height: 2947
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -468,72 +468,6 @@ TextureImporter:
       bones: []
       spriteID: 7bb8917d2f069224ba585aa100946c5a
       internalID: 759250528766298479
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: GhostGuard_3
-      rect:
-        serializedVersion: 2
-        x: 3121
-        y: 2997
-        width: 2058
-        height: 1353
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 57911ac1eed74ff498a8b6a573afd935
-      internalID: -1347283500084609657
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: GhostGuard_4
-      rect:
-        serializedVersion: 2
-        x: 263
-        y: 1766
-        width: 2112
-        height: 1235
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 78b008074dc7e70438e0d6432dd27625
-      internalID: 6972941846667157024
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: GhostGuard_5
-      rect:
-        serializedVersion: 2
-        x: 2753
-        y: 0
-        width: 2591
-        height: 1515
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 5f4bae3bd098908448eca6f82cf4da0d
-      internalID: 1696119525516011569
       vertices: []
       indices: 
       edges: []

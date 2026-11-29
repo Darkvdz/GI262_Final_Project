@@ -1242,7 +1242,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7692244746033683692, guid: d6878ef65a78f624a9070b7196626e34, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4338,7 +4338,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1290035165313289999, guid: bb9e5a599ad095e42a46c2d18ab0c4a3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.28
+      value: 1.44
       objectReference: {fileID: 0}
     - target: {fileID: 1290035165313289999, guid: bb9e5a599ad095e42a46c2d18ab0c4a3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4375,6 +4375,10 @@ PrefabInstance:
     - target: {fileID: 4423183175602116380, guid: bb9e5a599ad095e42a46c2d18ab0c4a3, type: 3}
       propertyPath: m_Name
       value: GhostGuard
+      objectReference: {fileID: 0}
+    - target: {fileID: 4423183175602116380, guid: bb9e5a599ad095e42a46c2d18ab0c4a3, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4990,7 +4994,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3485021859470289056, guid: 3da24c27ce2befa4a95d521e639f80a3, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5305958831506060375, guid: 3da24c27ce2befa4a95d521e639f80a3, type: 3}
       propertyPath: m_LocalPosition.x
