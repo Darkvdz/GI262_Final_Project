@@ -94,7 +94,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
   m_BlendShapeWeights: []
 --- !u!114 &6638525123951448653
 MonoBehaviour:
@@ -145,7 +145,7 @@ BoxCollider2D:
   m_Offset: {x: -0.087748766, y: 0.37617546}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.50706613, y: 0.07017195}
+    pivot: {x: 0.5, y: 0}
     oldSize: {x: 2.93, y: 6.31}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5

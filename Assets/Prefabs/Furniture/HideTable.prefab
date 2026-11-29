@@ -57,7 +57,6 @@ MonoBehaviour:
   isCrouchUse: 1
   outPosition: {fileID: 8178038554989183864}
   lerpSpeed: 0.1
-  block: {fileID: 0}
   alphaOnUse: {r: 0, g: 0, b: 0, a: 0.3764706}
 --- !u!212 &267762222211041565
 SpriteRenderer:
@@ -117,7 +116,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
   m_BlendShapeWeights: []
 --- !u!114 &6638525123951448653
 MonoBehaviour:
