@@ -3,12 +3,15 @@ using UnityEngine;
 public class Door : FurnitureObject
 {
 
-    [SerializeField] private bool isLock = false;
+    //[SerializeField] private bool isLock = false;
     private Collider2D Collider2D;
 
 
     private void Awake()
     {
+        SpriteRenderer = GetComponent<SpriteRenderer>();
+        off = SpriteRenderer.sprite;
+
         Collider2D = GetComponent<Collider2D>();
     }
 
@@ -18,6 +21,18 @@ public class Door : FurnitureObject
         {
             Collider2D.enabled = false;
             ChangeSprite();
+
+            // comment this after add pic
+
+            //print(SpriteRenderer);
+
+            if (SpriteRenderer != null)
+            {
+                Color color = SpriteRenderer.color;
+                color.a = 0.25f;
+                SpriteRenderer.color = color;
+            }
+
         }
         else 
         {

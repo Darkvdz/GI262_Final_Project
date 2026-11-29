@@ -5,20 +5,19 @@ using UnityEngine.InputSystem;
 
 public abstract class FurnitureObject : MonoBehaviour
 {
-    protected bool isLock = false;
+    [SerializeField] protected bool isLock = false;
     protected bool isOnArea = false;
-
-    private bool isInteract = false;
 
     [Header("Sprite Setting")]
     [SerializeField] protected Sprite on = null;
     [SerializeField] protected Sprite off = null;
+    public bool isSwapSpriteAble = false;
     protected SpriteRenderer SpriteRenderer;
 
     private void Awake()
     {
         SpriteRenderer = GetComponent<SpriteRenderer>();
-        on = SpriteRenderer.sprite;
+        off = SpriteRenderer.sprite;
     }
 
     #region OnInteractSetting
@@ -63,9 +62,15 @@ public abstract class FurnitureObject : MonoBehaviour
 
     protected void ChangeSprite() 
     {
-        if (off != null) 
+        
+        if (on != null) 
         {
             SpriteRenderer.sprite = on;
+            print("work");
+        }
+        else if (off != null && isSwapSpriteAble) 
+        {
+            SpriteRenderer.sprite = off;
         }
     }
 

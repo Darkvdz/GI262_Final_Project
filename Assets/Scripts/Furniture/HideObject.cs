@@ -8,12 +8,12 @@ public class HideObject : FurnitureObject
     [Header("Setting Type")]
     [SerializeField] private bool isCrouchUse = false; // for 
     [SerializeField] private Transform outPosition;
-    [SerializeField] private float lerpSpeed = 0.1f;
+    //[SerializeField] private float lerpSpeed = 0.1f;
 
 
     private Collider2D collider;
     private bool isPlayerUse = false;
-    private bool isPlayerInuse = false;
+    //private bool isPlayerInuse = false;
 
     [Header("Color Setting")]
     public Color alphaOnUse;

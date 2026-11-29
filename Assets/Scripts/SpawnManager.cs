@@ -90,7 +90,7 @@ public class SpawnManager : MonoBehaviour
         List<StorageObject> allStorage = ReturnTotalStorages();
 
         int batterySpawnCount = Mathf.RoundToInt(allStorage.Count * ratio);
-        print(batterySpawnCount);
+        //print(batterySpawnCount);
 
         for (int i = 0; i < batterySpawnCount; i++) 
         {
