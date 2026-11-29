@@ -36,6 +36,7 @@ public class Player : MonoBehaviour
     public GameObject PlayerOBJ;
 
 
+    public bool forceCrouch;
     public bool isCrouch => input.CrouchValue;
     public bool isRun => input.RunValue;
 
@@ -60,6 +61,8 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
+        print($"hide : {isHide}");
+
         if (canMove)
         {
             Move();
@@ -76,11 +79,11 @@ public class Player : MonoBehaviour
     {
         float speed_ = moveSpeed;
 
-        if (input.RunValue)
+        if (input.RunValue && !forceCrouch)
         {
             speed_ *= runSpeedMultiplierWhenRun;
         }
-        else if (input.CrouchValue)
+        else if (input.CrouchValue || forceCrouch)
         {
             speed_ *= runSpeedMultiplierWhenCrouch;
         }
@@ -113,10 +116,11 @@ public class Player : MonoBehaviour
     public void TakeDamage(float damageAmount)
     {
         CurrentHealth -= damageAmount;
-
+        print(CurrentHealth);
         if (CurrentHealth <= 0)
         {
             CurrentHealth = 0;
+            print("player die");
             Die();
         }
     }

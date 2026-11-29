@@ -16,15 +16,13 @@ public class GhostGuard : GhostBase
     {
         base.Start();
         idlePosition = transform.position;
-
-        stage = EnumGhostStage.Patrol;
-        agent.SetDestination(idlePosition);
+        stage = EnumGhostStage.Idle;
     }
 
     #region Behavior
     protected override void Behavior()
     {
-        if (playerTarget == null) return;
+        if (playerTarget == null || agent == null || !agent.isOnNavMesh) return;
 
         float distanceToPlayer = Vector2.Distance(transform.position, playerTarget.position);
 

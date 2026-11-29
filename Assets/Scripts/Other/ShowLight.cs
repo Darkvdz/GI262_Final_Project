@@ -10,7 +10,7 @@ public class ShowLight : MonoBehaviour
     public bool canRotate = false;
 
     private Camera mainCam;
-    private bool isOn = true;
+    //private bool isOn = true;
 
     [SerializeField] private float maxAngleLimit = 45f;
     private float initialAngle;

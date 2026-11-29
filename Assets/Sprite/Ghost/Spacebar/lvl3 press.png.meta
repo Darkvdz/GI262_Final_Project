@@ -1,0 +1,1924 @@
+fileFormatVersion: 2
+guid: c9b4618a3963fb9458cff428aed003c2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6932152700007925429
+    second: lvl3 press_0
+  - first:
+      213: -6288712459505041556
+    second: lvl3 press_1
+  - first:
+      213: -9085167331319187758
+    second: lvl3 press_2
+  - first:
+      213: -2383648930299114450
+    second: lvl3 press_3
+  - first:
+      213: -2184631499439051631
+    second: lvl3 press_4
+  - first:
+      213: -9007134629042208678
+    second: lvl3 press_5
+  - first:
+      213: -555412617688002251
+    second: lvl3 press_6
+  - first:
+      213: -5805959619762151110
+    second: lvl3 press_7
+  - first:
+      213: -2337214337930754768
+    second: lvl3 press_8
+  - first:
+      213: 9152411890649340641
+    second: lvl3 press_9
+  - first:
+      213: 1336524809757243771
+    second: lvl3 press_10
+  - first:
+      213: -3516816399246869824
+    second: lvl3 press_11
+  - first:
+      213: -8915407868718132252
+    second: lvl3 press_12
+  - first:
+      213: -8220902740291571425
+    second: lvl3 press_13
+  - first:
+      213: 4906093212767482321
+    second: lvl3 press_14
+  - first:
+      213: -2825662471693665646
+    second: lvl3 press_15
+  - first:
+      213: -1357468735317439782
+    second: lvl3 press_16
+  - first:
+      213: -5439054423089395238
+    second: lvl3 press_17
+  - first:
+      213: -1332249088369527931
+    second: lvl3 press_18
+  - first:
+      213: -3905279685097334545
+    second: lvl3 press_19
+  - first:
+      213: -658314466463907398
+    second: lvl3 press_20
+  - first:
+      213: -6285321176811714235
+    second: lvl3 press_21
+  - first:
+      213: -1840846445223331757
+    second: lvl3 press_22
+  - first:
+      213: 1327659534823425477
+    second: lvl3 press_23
+  - first:
+      213: 5447727798069253397
+    second: lvl3 press_24
+  - first:
+      213: 3997575347692555375
+    second: lvl3 press_25
+  - first:
+      213: 1164708666589080648
+    second: lvl3 press_26
+  - first:
+      213: -1678532372480004374
+    second: lvl3 press_27
+  - first:
+      213: 6617194494881540219
+    second: lvl3 press_28
+  - first:
+      213: -653560798833795492
+    second: lvl3 press_29
+  - first:
+      213: -101461230420065578
+    second: lvl3 press_30
+  - first:
+      213: -626999479908419464
+    second: lvl3 press_31
+  - first:
+      213: -4025382361514932639
+    second: lvl3 press_32
+  - first:
+      213: -5040966512043216128
+    second: lvl3 press_33
+  - first:
+      213: 8833197526492899111
+    second: lvl3 press_34
+  - first:
+      213: -3648618716778222193
+    second: lvl3 press_35
+  - first:
+      213: 389022956985535542
+    second: lvl3 press_36
+  - first:
+      213: 7702132371396644809
+    second: lvl3 press_37
+  - first:
+      213: -1970239430009708957
+    second: lvl3 press_38
+  - first:
+      213: -4953501203394537177
+    second: lvl3 press_39
+  - first:
+      213: -1343705190786755979
+    second: lvl3 press_40
+  - first:
+      213: 4901573947358705680
+    second: lvl3 press_41
+  - first:
+      213: -123933500889639254
+    second: lvl3 press_42
+  - first:
+      213: -9222500598100285018
+    second: lvl3 press_43
+  - first:
+      213: -6379815511017772151
+    second: lvl3 press_44
+  - first:
+      213: -8357316641482892002
+    second: lvl3 press_45
+  - first:
+      213: -4212331029414110257
+    second: lvl3 press_46
+  - first:
+      213: 1955996042044803468
+    second: lvl3 press_47
+  - first:
+      213: 7211453351589338951
+    second: lvl3 press_48
+  - first:
+      213: 791583068631038911
+    second: lvl3 press_49
+  - first:
+      213: 6061333060718070325
+    second: lvl3 press_50
+  - first:
+      213: 6892847788672735391
+    second: lvl3 press_51
+  - first:
+      213: 6684350629096608344
+    second: lvl3 press_52
+  - first:
+      213: -229682545223516674
+    second: lvl3 press_53
+  - first:
+      213: -7939568362918133906
+    second: lvl3 press_54
+  - first:
+      213: -1664384282897516213
+    second: lvl3 press_55
+  - first:
+      213: 2398968774059323193
+    second: lvl3 press_56
+  - first:
+      213: -6110544052176585292
+    second: lvl3 press_57
+  - first:
+      213: -7093420157238534973
+    second: lvl3 press_58
+  - first:
+      213: 4292371199057241952
+    second: lvl3 press_59
+  - first:
+      213: -7610443564575864950
+    second: lvl3 press_60
+  - first:
+      213: -4653488632768461056
+    second: lvl3 press_61
+  - first:
+      213: -4838339005105037601
+    second: lvl3 press_62
+  - first:
+      213: -5459346922260712689
+    second: lvl3 press_63
+  - first:
+      213: -1335660176582616240
+    second: lvl3 press_64
+  - first:
+      213: 1791855864127931449
+    second: lvl3 press_65
+  - first:
+      213: 2062802337437332514
+    second: lvl3 press_66
+  - first:
+      213: 694910828201981455
+    second: lvl3 press_67
+  - first:
+      213: -8466715022039296670
+    second: lvl3 press_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lvl3 press_0
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1143
+        width: 73
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6ccbc0724f33060800000000000000
+      internalID: 6932152700007925429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_1
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1171
+        width: 59
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ff0ac46510ab8a0800000000000000
+      internalID: -6288712459505041556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_2
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1164
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d67cbb82700be180800000000000000
+      internalID: -9085167331319187758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_3
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 1126
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c08405de39beed0800000000000000
+      internalID: -2383648930299114450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_4
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1143
+        width: 73
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c6ec6d931aea1e0800000000000000
+      internalID: -2184631499439051631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_5
+      rect:
+        serializedVersion: 2
+        x: 1571
+        y: 1171
+        width: 59
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50c1d7d6ca300380800000000000000
+      internalID: -9007134629042208678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_6
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 1164
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531dfeaba27ca48f0800000000000000
+      internalID: -555412617688002251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_7
+      rect:
+        serializedVersion: 2
+        x: 2295
+        y: 1126
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31a0d3bc761d6fa0800000000000000
+      internalID: -5805959619762151110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_8
+      rect:
+        serializedVersion: 2
+        x: 2746
+        y: 1143
+        width: 73
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03500b751fb809fd0800000000000000
+      internalID: -2337214337930754768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_9
+      rect:
+        serializedVersion: 2
+        x: 2851
+        y: 1171
+        width: 59
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea173c7f16e30f70800000000000000
+      internalID: 9152411890649340641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_10
+      rect:
+        serializedVersion: 2
+        x: 3494
+        y: 1164
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79b317bb3a4c8210800000000000000
+      internalID: 1336524809757243771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_11
+      rect:
+        serializedVersion: 2
+        x: 3575
+        y: 1126
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca3f962e12c13fc0800000000000000
+      internalID: -3516816399246869824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_12
+      rect:
+        serializedVersion: 2
+        x: 3992
+        y: 1184
+        width: 87
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3555d77cb164480800000000000000
+      internalID: -8915407868718132252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_13
+      rect:
+        serializedVersion: 2
+        x: 4113
+        y: 1207
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11b2ef838c79ed80800000000000000
+      internalID: -8220902740291571425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_14
+      rect:
+        serializedVersion: 2
+        x: 4791
+        y: 1194
+        width: 52
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1f5fd88c1f51440800000000000000
+      internalID: 4906093212767482321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_15
+      rect:
+        serializedVersion: 2
+        x: 4874
+        y: 1166
+        width: 88
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29afb87f3fa39c8d0800000000000000
+      internalID: -2825662471693665646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_16
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1080
+        width: 54
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada84bd906d492de0800000000000000
+      internalID: -1357468735317439782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_17
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1116
+        width: 151
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad94dbdc1d89484b0800000000000000
+      internalID: -5439054423089395238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_18
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1116
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583756f3386e28de0800000000000000
+      internalID: -1332249088369527931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_19
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 1073
+        width: 55
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8593541d8adc9c0800000000000000
+      internalID: -3905279685097334545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_20
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 1080
+        width: 54
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab10beb0b723dd6f0800000000000000
+      internalID: -658314466463907398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_21
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1116
+        width: 151
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549c5e4d0bd06c8a0800000000000000
+      internalID: -6285321176811714235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_22
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 1116
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3583c6a49eff376e0800000000000000
+      internalID: -1840846445223331757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_23
+      rect:
+        serializedVersion: 2
+        x: 2375
+        y: 1073
+        width: 55
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c58fcb005bcc6210800000000000000
+      internalID: 1327659534823425477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_24
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 1080
+        width: 54
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51550fca1973a9b40800000000000000
+      internalID: 5447727798069253397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_25
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 1116
+        width: 151
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cc212499d3a7730800000000000000
+      internalID: 3997575347692555375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_26
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 1116
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c6cd28c50e92010800000000000000
+      internalID: 1164708666589080648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_27
+      rect:
+        serializedVersion: 2
+        x: 3655
+        y: 1073
+        width: 55
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeee55253b7a4b8e0800000000000000
+      internalID: -1678532372480004374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_28
+      rect:
+        serializedVersion: 2
+        x: 3938
+        y: 1110
+        width: 59
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78a51d655ff4db50800000000000000
+      internalID: 6617194494881540219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_29
+      rect:
+        serializedVersion: 2
+        x: 3977
+        y: 837
+        width: 1006
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e146a8ae51ee6f0800000000000000
+      internalID: -653560798833795492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_30
+      rect:
+        serializedVersion: 2
+        x: 4959
+        y: 1095
+        width: 54
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2865a6c89879ef0800000000000000
+      internalID: -101461230420065578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_31
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 937
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87834b58b437c47f0800000000000000
+      internalID: -626999479908419464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_32
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 842
+        width: 135
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16687c0d118f228c0800000000000000
+      internalID: -4025382361514932639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_33
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 845
+        width: 1006
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003360d5aa3ea0ab0800000000000000
+      internalID: -5040966512043216128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_34
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 937
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727e77d9952d59a70800000000000000
+      internalID: 8833197526492899111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_35
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 842
+        width: 135
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8da799bb908d5dc0800000000000000
+      internalID: -3648618716778222193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_36
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 845
+        width: 1006
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c48987156166500800000000000000
+      internalID: 389022956985535542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_37
+      rect:
+        serializedVersion: 2
+        x: 2659
+        y: 937
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf422a859873ea60800000000000000
+      internalID: 7702132371396644809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_38
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 842
+        width: 135
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e9dcb5dad48a4e0800000000000000
+      internalID: -1970239430009708957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_39
+      rect:
+        serializedVersion: 2
+        x: 2697
+        y: 845
+        width: 1006
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729d23976e0a14bb0800000000000000
+      internalID: -4953501203394537177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_40
+      rect:
+        serializedVersion: 2
+        x: 3949
+        y: 846
+        width: 149
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5729e4c8f333a5de0800000000000000
+      internalID: -1343705190786755979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_41
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 843
+        width: 45
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018ff941983e50440800000000000000
+      internalID: 4901573947358705680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_42
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 822
+        width: 108
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6d3b73323b74ef0800000000000000
+      internalID: -123933500889639254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_43
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 842
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9a765a198130080800000000000000
+      internalID: -9222500598100285018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_44
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 843
+        width: 45
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b224d28975677a0800000000000000
+      internalID: -6379815511017772151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_45
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 822
+        width: 108
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d93f42bc8d40c80800000000000000
+      internalID: -8357316641482892002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_46
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 842
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb9a632f3bca85c0800000000000000
+      internalID: -4212331029414110257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_47
+      rect:
+        serializedVersion: 2
+        x: 2823
+        y: 843
+        width: 45
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8986247908152b10800000000000000
+      internalID: 1955996042044803468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_48
+      rect:
+        serializedVersion: 2
+        x: 3035
+        y: 822
+        width: 108
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f58c78d9a341460800000000000000
+      internalID: 7211453351589338951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_49
+      rect:
+        serializedVersion: 2
+        x: 3187
+        y: 842
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb77ff5b944cfa00800000000000000
+      internalID: 791583068631038911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_50
+      rect:
+        serializedVersion: 2
+        x: 4342
+        y: 828
+        width: 120
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a8e6ded4e2e1450800000000000000
+      internalID: 6061333060718070325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_51
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 464
+        width: 87
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98dcae3b8058af50800000000000000
+      internalID: 6892847788672735391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_52
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 487
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85256716b7593cc50800000000000000
+      internalID: 6684350629096608344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_53
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 474
+        width: 52
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd38d821f000dcf0800000000000000
+      internalID: -229682545223516674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_54
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 446
+        width: 88
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fb55ab3acf0d190800000000000000
+      internalID: -7939568362918133906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_55
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 464
+        width: 87
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b497620205be6e8e0800000000000000
+      internalID: -1664384282897516213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_56
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 487
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f6f05c369da4120800000000000000
+      internalID: 2398968774059323193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_57
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 474
+        width: 52
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd73a14f8cf23ba0800000000000000
+      internalID: -6110544052176585292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_58
+      rect:
+        serializedVersion: 2
+        x: 2314
+        y: 446
+        width: 88
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc933513fb1f8d90800000000000000
+      internalID: -7093420157238534973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_59
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 390
+        width: 59
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067ace31dd0919b30800000000000000
+      internalID: 4292371199057241952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_60
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 117
+        width: 1006
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a874c4e56e5426690800000000000000
+      internalID: -7610443564575864950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_61
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 375
+        width: 54
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00784856ebc7b6fb0800000000000000
+      internalID: -4653488632768461056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_62
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 390
+        width: 59
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde1cc93f44cadcb0800000000000000
+      internalID: -4838339005105037601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_63
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 117
+        width: 1006
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03370926e08c34b0800000000000000
+      internalID: -5459346922260712689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_64
+      rect:
+        serializedVersion: 2
+        x: 2399
+        y: 375
+        width: 54
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b58226528c67de0800000000000000
+      internalID: -1335660176582616240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_65
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 126
+        width: 149
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934cb0e2a63fdd810800000000000000
+      internalID: 1791855864127931449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_66
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 108
+        width: 120
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2243cc4fbcb80ac10800000000000000
+      internalID: 2062802337437332514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_67
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 126
+        width: 149
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f063d8967b1d4a900800000000000000
+      internalID: 694910828201981455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl3 press_68
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 108
+        width: 120
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26552e8cb8f208a80800000000000000
+      internalID: -8466715022039296670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lvl3 press_0: 6932152700007925429
+      lvl3 press_1: -6288712459505041556
+      lvl3 press_10: 1336524809757243771
+      lvl3 press_11: -3516816399246869824
+      lvl3 press_12: -8915407868718132252
+      lvl3 press_13: -8220902740291571425
+      lvl3 press_14: 4906093212767482321
+      lvl3 press_15: -2825662471693665646
+      lvl3 press_16: -1357468735317439782
+      lvl3 press_17: -5439054423089395238
+      lvl3 press_18: -1332249088369527931
+      lvl3 press_19: -3905279685097334545
+      lvl3 press_2: -9085167331319187758
+      lvl3 press_20: -658314466463907398
+      lvl3 press_21: -6285321176811714235
+      lvl3 press_22: -1840846445223331757
+      lvl3 press_23: 1327659534823425477
+      lvl3 press_24: 5447727798069253397
+      lvl3 press_25: 3997575347692555375
+      lvl3 press_26: 1164708666589080648
+      lvl3 press_27: -1678532372480004374
+      lvl3 press_28: 6617194494881540219
+      lvl3 press_29: -653560798833795492
+      lvl3 press_3: -2383648930299114450
+      lvl3 press_30: -101461230420065578
+      lvl3 press_31: -626999479908419464
+      lvl3 press_32: -4025382361514932639
+      lvl3 press_33: -5040966512043216128
+      lvl3 press_34: 8833197526492899111
+      lvl3 press_35: -3648618716778222193
+      lvl3 press_36: 389022956985535542
+      lvl3 press_37: 7702132371396644809
+      lvl3 press_38: -1970239430009708957
+      lvl3 press_39: -4953501203394537177
+      lvl3 press_4: -2184631499439051631
+      lvl3 press_40: -1343705190786755979
+      lvl3 press_41: 4901573947358705680
+      lvl3 press_42: -123933500889639254
+      lvl3 press_43: -9222500598100285018
+      lvl3 press_44: -6379815511017772151
+      lvl3 press_45: -8357316641482892002
+      lvl3 press_46: -4212331029414110257
+      lvl3 press_47: 1955996042044803468
+      lvl3 press_48: 7211453351589338951
+      lvl3 press_49: 791583068631038911
+      lvl3 press_5: -9007134629042208678
+      lvl3 press_50: 6061333060718070325
+      lvl3 press_51: 6892847788672735391
+      lvl3 press_52: 6684350629096608344
+      lvl3 press_53: -229682545223516674
+      lvl3 press_54: -7939568362918133906
+      lvl3 press_55: -1664384282897516213
+      lvl3 press_56: 2398968774059323193
+      lvl3 press_57: -6110544052176585292
+      lvl3 press_58: -7093420157238534973
+      lvl3 press_59: 4292371199057241952
+      lvl3 press_6: -555412617688002251
+      lvl3 press_60: -7610443564575864950
+      lvl3 press_61: -4653488632768461056
+      lvl3 press_62: -4838339005105037601
+      lvl3 press_63: -5459346922260712689
+      lvl3 press_64: -1335660176582616240
+      lvl3 press_65: 1791855864127931449
+      lvl3 press_66: 2062802337437332514
+      lvl3 press_67: 694910828201981455
+      lvl3 press_68: -8466715022039296670
+      lvl3 press_7: -5805959619762151110
+      lvl3 press_8: -2337214337930754768
+      lvl3 press_9: 9152411890649340641
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

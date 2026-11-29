@@ -1,0 +1,432 @@
+fileFormatVersion: 2
+guid: c3cb5402aed395e499ae2332cf7323ee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5063423603468562127
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_0"
+  - first:
+      213: -8008400887505456574
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_1"
+  - first:
+      213: -332075442277133577
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_2"
+  - first:
+      213: -3636706520849877686
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_3"
+  - first:
+      213: -106888978720337654
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_4"
+  - first:
+      213: 6266023007501863320
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_5"
+  - first:
+      213: 6235017479126204558
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_6"
+  - first:
+      213: -6241070614635532924
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_7"
+  - first:
+      213: 2315940867218631982
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_8"
+  - first:
+      213: 155123764765068448
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_9"
+  - first:
+      213: -7113351592069984716
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_10"
+  - first:
+      213: 6897519777503394457
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_11"
+  - first:
+      213: -1111708454562942366
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_12"
+  - first:
+      213: -4357645223615933272
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_13"
+  - first:
+      213: 1787937498744707997
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_14"
+  - first:
+      213: -3174809551101853435
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_15"
+  - first:
+      213: -1695133731841020954
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_16"
+  - first:
+      213: 538304239671577956
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_17"
+  - first:
+      213: -335087288348647302
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_18"
+  - first:
+      213: -1659322844109764441
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_19"
+  - first:
+      213: -7509194206267786743
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_20"
+  - first:
+      213: 1357755861873140350
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_21"
+  - first:
+      213: 6484622018956303597
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_22"
+  - first:
+      213: 835426596202959307
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_23"
+  - first:
+      213: -5359153653996709759
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_24"
+  - first:
+      213: 1513838093788236311
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_25"
+  - first:
+      213: -1696413380930153372
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_26"
+  - first:
+      213: -8865443082932731245
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_27"
+  - first:
+      213: -994481764737712033
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_28"
+  - first:
+      213: 6002958940499264962
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_29"
+  - first:
+      213: 5186830244586512376
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_30"
+  - first:
+      213: 8763670588578633273
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_31"
+  - first:
+      213: -6422219720706868962
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_32"
+  - first:
+      213: 5085666650893029337
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_33"
+  - first:
+      213: 5250095069490726289
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_34"
+  - first:
+      213: -185508177222296815
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_35"
+  - first:
+      213: 7889191300261366118
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_36"
+  - first:
+      213: 2556567304240325464
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_37"
+  - first:
+      213: 2536495252013031810
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_38"
+  - first:
+      213: 7179966160114880605
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_39"
+  - first:
+      213: -2154559167527202710
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_40"
+  - first:
+      213: -5555464063246754352
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_41"
+  - first:
+      213: 6939434552307292495
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_42"
+  - first:
+      213: 2394402844312604400
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_43"
+  - first:
+      213: -3251401199393929557
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_44"
+  - first:
+      213: -2315986412764270398
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_45"
+  - first:
+      213: -2812073174236079598
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_46"
+  - first:
+      213: -9710345583685413
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_47"
+  - first:
+      213: 63047078965645482
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_48"
+  - first:
+      213: -1676156425935706041
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_49"
+  - first:
+      213: -3959346026849330914
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_50"
+  - first:
+      213: -5185054374882437730
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_51"
+  - first:
+      213: 6895141819119448445
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_52"
+  - first:
+      213: -1671089210080002170
+    second: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_53"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 1280
+        height: 720
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce6210b0f4e44640800000000000000
+      internalID: 5063423603468562127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_1"
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 720
+        width: 1280
+        height: 720
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2427059b2d17cd090800000000000000
+      internalID: -8008400887505456574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_2"
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 720
+        width: 1280
+        height: 720
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2d078052b346bf0800000000000000
+      internalID: -332075442277133577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_3"
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 720
+        width: 1280
+        height: 720
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a457568ffa2d78dc0800000000000000
+      internalID: -3636706520849877686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_4"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1280
+        height: 720
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0158f84a01448ef0800000000000000
+      internalID: -106888978720337654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_5"
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 1280
+        height: 720
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899c29cf9b265f650800000000000000
+      internalID: 6266023007501863320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3f261376ee8a7da4d8017a9752e99183
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":1280.0,"y":720.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_0": 5063423603468562127
+      "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_1": -8008400887505456574
+      "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_2": -332075442277133577
+      "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_3": -3636706520849877686
+      "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_4": -106888978720337654
+      "broke idle fallDown \u0E2D\u0E22\u0E39\u0E48_5": 6266023007501863320
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

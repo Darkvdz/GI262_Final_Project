@@ -1,21 +1,47 @@
 using UnityEngine;
 using System.Collections.Generic;
+public enum CharacterSpeaker
+{
+    None,       
+    Player,
+    FriendlyGhost
+}
+
+[System.Serializable]
+public struct ChoiceData
+{
+    public string choiceButtonText;
+    public CharacterSpeaker resultSpeaker;
+    [TextArea(2, 5)]
+    public string resultText;
+    public bool canBack;
+}
+
+[System.Serializable]
+public struct DialogueLineData
+{
+    public CharacterSpeaker speaker;
+    [TextArea(2, 5)]
+    public string text;
+    public List<ChoiceData> choices;
+}
 
 public class DialogueNode
 {
     public string text;
+    public CharacterSpeaker speaker;
     public Dictionary<string, DialogueNode> nexts = new Dictionary<string, DialogueNode>();
 
-    public DialogueNode(string text)
+    public DialogueNode(string text, CharacterSpeaker speaker = CharacterSpeaker.None)
     {
         this.text = text;
+        this.speaker = speaker;
         nexts = new Dictionary<string, DialogueNode>();
-
     }
 
     public void AddNext(DialogueNode next, string choiceText)
     {
-        nexts.Add(choiceText, next);
+        nexts[choiceText] = next;
     }
 
     public DialogueNode GetNextNode(int index)
@@ -31,35 +57,56 @@ public class DialogueNode
         return null;
     }
 
-    public static DialogueNode LoadConversations()
+    public static DialogueNode LoadConversations(List<DialogueLineData> lines)
     {
-        DialogueNode d1 = new DialogueNode("Dialogue1");
-        DialogueNode d2 = new DialogueNode("Dialogue2");
-        DialogueNode d3 = new DialogueNode("Dialogue3");
-        DialogueNode d4 = new DialogueNode("Dialogue4");
+        if (lines == null || lines.Count == 0)
+        {
+            return new DialogueNode("Do not have Data");
+        }
 
-        // Dialogue4 Choices Result
-        DialogueNode result1 = new DialogueNode("You choose choice 1");
-        DialogueNode result2 = new DialogueNode("You choose choice 2");
-        DialogueNode result3 = new DialogueNode("You choose choice 3");
-        DialogueNode result4 = new DialogueNode("You choose choice 4");
-        DialogueNode result5 = new DialogueNode("You choose choice 5");
+        List<DialogueNode> nodes = new List<DialogueNode>();
+        for (int i = 0; i < lines.Count; i++)
+        {
+            nodes.Add(new DialogueNode(lines[i].text, lines[i].speaker));
+        }
 
-        d1.AddNext(d2, "Next");
-        d2.AddNext(d3, "Next");
-        d3.AddNext(d4, "Next");
+        for (int i = 0; i < lines.Count; i++)
+        {
+            DialogueNode currentNode = nodes[i];
+            DialogueNode nextLineNode = (i + 1 < lines.Count) ? nodes[i + 1] : null;
 
-        result1.AddNext(d4, "Next");
+            if (lines[i].choices == null || lines[i].choices.Count == 0)
+            {
+                if (nextLineNode != null)
+                {
+                    currentNode.AddNext(nextLineNode, "Next");
+                }
+            }
+            else
+            {
+                foreach (ChoiceData choice in lines[i].choices)
+                {
+                    DialogueNode resultNode = new DialogueNode(choice.resultText, choice.resultSpeaker);
 
-        d4.AddNext(result1, "Choice 1");
-        d4.AddNext(result2, "Choice 2");
-        d4.AddNext(result3, "Choice 3");
-        d4.AddNext(result4, "Choice 4");
-        d4.AddNext(result5, "Choice 5");
+                    if (choice.canBack)
+                    {
+                        resultNode.AddNext(currentNode, "Next");
+                    }
+                    else if (nextLineNode != null)
+                    {
+                        resultNode.AddNext(nextLineNode, "Next");
+                    }
 
-        return d1; //--> RootNode
+                    currentNode.AddNext(resultNode, choice.choiceButtonText);
+                }
+            }
+        }
+
+        return nodes[0];
     }
 
 }
+
+
 
 

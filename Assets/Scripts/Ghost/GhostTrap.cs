@@ -9,6 +9,13 @@ public class GhostTrap : GhostBase
     private bool isTrapping = false;
     private float cooldownTimer = 0f;
 
+    private Animator anim;
+
+    private void Awake()
+    {
+        anim = GetComponentInChildren<Animator>();
+    }
+
     protected override void Start()
     {
         base.Start();
@@ -47,6 +54,8 @@ public class GhostTrap : GhostBase
 
     protected override void Attack(Transform targetPlayer)
     {
+        if (anim != null) anim.SetBool("isCatching", true);
+
         isTrapping = true;
 
         if (EventTrap.Instance != null)
@@ -67,6 +76,9 @@ public class GhostTrap : GhostBase
 
     public void PlayerEscaped()
     {
+
+        if (anim != null) anim.SetBool("isCatching", false);
+
         isTrapping = false;
         isCooldown = true;
         cooldownTimer = trapCooldown;

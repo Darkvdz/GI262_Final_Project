@@ -19,6 +19,8 @@ public class StorageObject : FurnitureObject
             isOpen = true;
             Player.Instance.canMove = false;
 
+            ChangeSprite();
+
         }
         else
         {
@@ -47,9 +49,7 @@ public class StorageObject : FurnitureObject
                 case 3:
                     UIManager.Instance.Key3_UI.SetActive(true);
                     break;
-                default:
-                    throw new System.NotImplementedException("error keyNumber not found | StorageObject.cs");
-                    break;
+                
             }
         }
 
