@@ -411,7 +411,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2982241991622255266}
-  - component: {fileID: 8083805849001992496}
+  - component: {fileID: 2073749801010612219}
   m_Layer: 5
   m_Name: ChoiceContainer
   m_TagString: Untagged
@@ -435,10 +435,10 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -18.6168, y: 270}
-  m_SizeDelta: {x: 1128.1237, y: 179.3}
+  m_AnchoredPosition: {x: 0, y: 425}
+  m_SizeDelta: {x: 697.2, y: 403.2}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &8083805849001992496
+--- !u!114 &2073749801010612219
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -447,9 +447,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 7632815203198239026}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
+  m_Script: {fileID: 11500000, guid: 59f8146938fff824cb5fd77236b75775, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.HorizontalLayoutGroup
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.VerticalLayoutGroup
   m_Padding:
     m_Left: 0
     m_Right: 0

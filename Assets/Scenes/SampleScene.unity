@@ -1172,17 +1172,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d6878ef65a78f624a9070b7196626e34, type: 3}
---- !u!114 &376496004 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5440335982424412389, guid: 7215df137e23a154baa08cd113f6c30f, type: 3}
-  m_PrefabInstance: {fileID: 4410201818524700304}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fbb3193f416f22a45ad4710c81aba810, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DialogueUI
 --- !u!1001 &386861174
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4407,14 +4396,6 @@ PrefabInstance:
       value: DialoguePanel
       objectReference: {fileID: 0}
     - target: {fileID: 2982241991622255266, guid: 8a0890c20e76e284eb7823432fa77f06, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 2982241991622255266, guid: 8a0890c20e76e284eb7823432fa77f06, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 2982241991622255266, guid: 8a0890c20e76e284eb7823432fa77f06, type: 3}
       propertyPath: m_SizeDelta.x
       value: 697.2
       objectReference: {fileID: 0}
@@ -4430,55 +4411,11 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 425
       objectReference: {fileID: 0}
-    - target: {fileID: 3837090796849867408, guid: 8a0890c20e76e284eb7823432fa77f06, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 376496004}
-    - target: {fileID: 8083805849001992496, guid: 8a0890c20e76e284eb7823432fa77f06, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 8083805849001992496, guid: 8a0890c20e76e284eb7823432fa77f06, type: 3}
-    m_RemovedGameObjects:
-    - {fileID: 5748118115215634768, guid: 8a0890c20e76e284eb7823432fa77f06, type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7632815203198239026, guid: 8a0890c20e76e284eb7823432fa77f06, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1036966028721241394}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8a0890c20e76e284eb7823432fa77f06, type: 3}
---- !u!1 &1036966028721241393 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7632815203198239026, guid: 8a0890c20e76e284eb7823432fa77f06, type: 3}
-  m_PrefabInstance: {fileID: 1036966028721241392}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1036966028721241394
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1036966028721241393}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 59f8146938fff824cb5fd77236b75775, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.VerticalLayoutGroup
-  m_Padding:
-    m_Left: 0
-    m_Right: 0
-    m_Top: 0
-    m_Bottom: 0
-  m_ChildAlignment: 4
-  m_Spacing: 5
-  m_ChildForceExpandWidth: 1
-  m_ChildForceExpandHeight: 1
-  m_ChildControlWidth: 1
-  m_ChildControlHeight: 1
-  m_ChildScaleWidth: 0
-  m_ChildScaleHeight: 0
-  m_ReverseArrangement: 0
 --- !u!1001 &4410201818524700304
 PrefabInstance:
   m_ObjectHideFlags: 0
