@@ -48,7 +48,7 @@ public class FlashLight : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
+    void FixedUpdate()
     {
         RotateFlashlight();
         DrainBattery();
