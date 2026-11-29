@@ -42,14 +42,14 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: Floor
-    uniqueID: 2404407809
+  - name: Player
+    uniqueID: 4269330741
     locked: 0
   - name: Object
     uniqueID: 2224519911
     locked: 0
-  - name: Player
-    uniqueID: 4269330741
+  - name: Floor
+    uniqueID: 2404407809
     locked: 0
   m_RenderingLayers:
   - Default
