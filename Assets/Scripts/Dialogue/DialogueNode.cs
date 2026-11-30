@@ -12,7 +12,6 @@ public struct ChoiceData
 {
     public string choiceButtonText;
     public CharacterSpeaker resultSpeaker;
-    public string customSpeakerName;
     [TextArea(2, 5)]
     public string resultText;
     public bool canBack;
@@ -22,7 +21,6 @@ public struct ChoiceData
 public struct DialogueLineData
 {
     public CharacterSpeaker speaker;
-    public string customSpeakerName;
     [TextArea(2, 5)]
     public string text;
     public List<ChoiceData> choices;
@@ -32,14 +30,12 @@ public class DialogueNode
 {
     public string text;
     public CharacterSpeaker speaker;
-    public string speakerName;
     public Dictionary<string, DialogueNode> nexts = new Dictionary<string, DialogueNode>();
 
-    public DialogueNode(string text, CharacterSpeaker speaker = CharacterSpeaker.None, string speakerName = "")
+    public DialogueNode(string text, CharacterSpeaker speaker = CharacterSpeaker.None)
     {
         this.text = text;
         this.speaker = speaker;
-        this.speakerName = speakerName;
         nexts = new Dictionary<string, DialogueNode>();
     }
 
@@ -61,13 +57,6 @@ public class DialogueNode
         return null;
     }
 
-    private static string ResolveSpeakerName(CharacterSpeaker speaker, string customName)
-    {
-        if (!string.IsNullOrEmpty(customName)) return customName;
-        if (speaker == CharacterSpeaker.None) return "";
-        return speaker.ToString();
-    }
-
     public static DialogueNode LoadConversations(List<DialogueLineData> lines)
     {
         if (lines == null || lines.Count == 0)
@@ -78,8 +67,7 @@ public class DialogueNode
         List<DialogueNode> nodes = new List<DialogueNode>();
         for (int i = 0; i < lines.Count; i++)
         {
-            string displayName = ResolveSpeakerName(lines[i].speaker, lines[i].customSpeakerName);
-            nodes.Add(new DialogueNode(lines[i].text, lines[i].speaker, displayName));
+            nodes.Add(new DialogueNode(lines[i].text, lines[i].speaker));
         }
 
         for (int i = 0; i < lines.Count; i++)
@@ -98,8 +86,7 @@ public class DialogueNode
             {
                 foreach (ChoiceData choice in lines[i].choices)
                 {
-                    string resultName = ResolveSpeakerName(choice.resultSpeaker, choice.customSpeakerName);
-                    DialogueNode resultNode = new DialogueNode(choice.resultText, choice.resultSpeaker, resultName);
+                    DialogueNode resultNode = new DialogueNode(choice.resultText, choice.resultSpeaker);
 
                     if (choice.canBack)
                     {
@@ -117,9 +104,8 @@ public class DialogueNode
 
         return nodes[0];
     }
+
 }
-
-
 
 
 

@@ -17,7 +17,6 @@ public class DialogueUI : MonoBehaviour
 
     [Header("UI References")]
     public GameObject dialoguePanel;
-    public TextMeshProUGUI speakerNameText;
     public TextMeshProUGUI npcText;
     public Transform choiceContainer;
     public Button choiceButtonPrefab;
@@ -25,8 +24,7 @@ public class DialogueUI : MonoBehaviour
     [Header("Character Portraits")]
     public GameObject portraitContainer;
     public List<CharacterPortrait> portraits = new List<CharacterPortrait>();
-    public Color activeColor = Color.white;
-    public Color inactiveColor = new Color(0.45f, 0.45f, 0.45f, 1f);
+    [Range(0f, 1f)] public float inactiveAlpha = 0.35f;
 
     [Header("Start Game Dialogue")]
     public bool playOnStart = true;
@@ -81,13 +79,8 @@ public class DialogueUI : MonoBehaviour
     {
         currentNode = node;
         npcText.text = node.text;
-
-        if (speakerNameText != null)
-        {
-            speakerNameText.text = node.speakerName;
-        }
-
         ClearChoices();
+
         UpdatePortraits(node.speaker);
 
         var choices = new List<string>(node.nexts.Keys);
@@ -109,7 +102,9 @@ public class DialogueUI : MonoBehaviour
         {
             if (p.portraitImage == null) continue;
 
-            p.portraitImage.color = (p.character == activeSpeaker) ? activeColor : inactiveColor;
+            Color c = p.portraitImage.color;
+            c.a = (p.character == activeSpeaker) ? 1f : inactiveAlpha;
+            p.portraitImage.color = c;
         }
     }
 
