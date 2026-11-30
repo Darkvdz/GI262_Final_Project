@@ -1,10 +1,11 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
 public class PuzzlePiece : ItemBase, IPointerClickHandler
 {
 
-    public GameObject useToUnlock;
+    public List<GameObject> useToUnlock;
     public bool isEvent = false;
     public bool isPaper = false;
 
@@ -38,16 +39,19 @@ public class PuzzlePiece : ItemBase, IPointerClickHandler
 
     private void unlockDoor() 
     {
-        Door reffDoor = useToUnlock.GetComponent<Door>();
-        if (reffDoor != null)
+        foreach (GameObject go in useToUnlock)
         {
-            reffDoor.unlockDoor();
-            //Destroy(this.gameObject);
-            this.gameObject.SetActive(false);
-        }
-        else 
-        {
-            throw new System.NotImplementedException("error Can't found door script on useToUnlock | PuzzlePiece.cs");
+            Door reffDoor = go.GetComponent<Door>();
+            if (reffDoor != null)
+            {
+                reffDoor.unlockDoor();
+                //Destroy(this.gameObject);
+                this.gameObject.SetActive(false);
+            }
+            else
+            {
+                throw new System.NotImplementedException("error Can't found door script on useToUnlock | PuzzlePiece.cs");
+            }
         }
     }
 
