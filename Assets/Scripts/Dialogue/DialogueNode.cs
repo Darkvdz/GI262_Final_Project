@@ -7,6 +7,12 @@ public enum CharacterSpeaker
     FriendlyGhost
 }
 
+public enum DialogueAction
+{
+    None,
+    Key
+}
+
 [System.Serializable]
 public struct ChoiceData
 {
@@ -16,6 +22,7 @@ public struct ChoiceData
     [TextArea(2, 5)]
     public string resultText;
     public bool canBack;
+    public DialogueAction action;
 }
 
 [System.Serializable]
@@ -33,13 +40,15 @@ public class DialogueNode
     public string text;
     public CharacterSpeaker speaker;
     public string speakerName;
+    public DialogueAction action;
     public Dictionary<string, DialogueNode> nexts = new Dictionary<string, DialogueNode>();
 
-    public DialogueNode(string text, CharacterSpeaker speaker = CharacterSpeaker.None, string speakerName = "")
+    public DialogueNode(string text, CharacterSpeaker speaker = CharacterSpeaker.None, string speakerName = "", DialogueAction action = DialogueAction.None) 
     {
         this.text = text;
         this.speaker = speaker;
         this.speakerName = speakerName;
+        this.action = action;
         nexts = new Dictionary<string, DialogueNode>();
     }
 
@@ -68,6 +77,7 @@ public class DialogueNode
         return speaker.ToString();
     }
 
+    #region Load Conver
     public static DialogueNode LoadConversations(List<DialogueLineData> lines)
     {
         if (lines == null || lines.Count == 0)
@@ -98,8 +108,9 @@ public class DialogueNode
             {
                 foreach (ChoiceData choice in lines[i].choices)
                 {
+ 
                     string resultName = ResolveSpeakerName(choice.resultSpeaker, choice.customSpeakerName);
-                    DialogueNode resultNode = new DialogueNode(choice.resultText, choice.resultSpeaker, resultName);
+                    DialogueNode resultNode = new DialogueNode(choice.resultText, choice.resultSpeaker, resultName, choice.action); 
 
                     if (choice.canBack)
                     {
@@ -117,6 +128,8 @@ public class DialogueNode
 
         return nodes[0];
     }
+
+    #endregion
 }
 
 
