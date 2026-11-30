@@ -25,6 +25,9 @@ public class Player : MonoBehaviour
     public float CurrentStamina { get; private set; }
 
     [SerializeField] private float moveSpeed = 5f;
+    [SerializeField] private float staminaDrain = 10f;
+    [SerializeField] private float staminaAdd = 10f;
+
     [SerializeField] private float runSpeedMultiplierWhenRun = 1.5f;
     [SerializeField] private float runSpeedMultiplierWhenCrouch = 0.5f;
 
@@ -72,6 +75,14 @@ public class Player : MonoBehaviour
         {
             rb.linearVelocity = Vector3.zero;
         }
+
+        if (!input.RunValue)
+        {
+            CurrentStamina = Mathf.Clamp(CurrentStamina + staminaAdd * Time.deltaTime, 0, maxStamina);
+            UIManager.Instance.HUD.StaminaUpdate(CurrentStamina);
+        }
+
+        Debug.Log(CurrentStamina);
     }
 
     #region Movement
@@ -80,9 +91,11 @@ public class Player : MonoBehaviour
     {
         float speed_ = moveSpeed;
 
-        if (input.RunValue && !forceCrouch)
+        if (input.RunValue && !forceCrouch && CurrentStamina - staminaDrain * Time.deltaTime >= 0)
         {
             speed_ *= runSpeedMultiplierWhenRun;
+            CurrentStamina = Mathf.Clamp(CurrentStamina - staminaDrain * Time.deltaTime, 0, maxStamina);
+            UIManager.Instance.HUD.StaminaUpdate(CurrentStamina);
         }
         else if (input.CrouchValue || forceCrouch)
         {
@@ -118,6 +131,7 @@ public class Player : MonoBehaviour
     {
         CurrentHealth -= damageAmount;
         print(CurrentHealth);
+        HUD.HealthUpdate(CurrentHealth);
         if (CurrentHealth <= 0)
         {
             CurrentHealth = 0;

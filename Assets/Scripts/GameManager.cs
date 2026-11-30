@@ -54,6 +54,7 @@ public class GameManager : MonoBehaviour
 
     private IEnumerator LoadingSceneAsync(int index)
     {
+        Time.timeScale = 0f;
         loadingScene.SetActive(true);
 
         LoadingScreen loadingScene_ = loadingScene.GetComponent<LoadingScreen>();
@@ -76,6 +77,7 @@ public class GameManager : MonoBehaviour
         {
             yield return null;
         }
+        Time.timeScale = 1f;
         loadingCoroutine = null;
     }
 

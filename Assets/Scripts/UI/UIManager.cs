@@ -8,6 +8,7 @@ public class UIManager : MonoBehaviour
     public PlayerHUD HUD { get; private set; }
     public DieUI dieUI;
     public GameObject winUI;
+    public GameObject Pause;
 
     [Header("Others UI")]
     public GameObject StorageUI;
@@ -17,6 +18,16 @@ public class UIManager : MonoBehaviour
     public GameObject Paper_UI;
     public GameObject Battery_UI;
     public GameObject Heal_UI;
+
+    private void OnEnable()
+    {
+        Player.Instance.input.PauseEvent += OnPause;
+    }
+
+    private void OnDisable()
+    {
+        Player.Instance.input.PauseEvent -= OnPause;
+    }
 
     private void Awake()
     {
@@ -32,5 +43,17 @@ public class UIManager : MonoBehaviour
     public void Die()
     {
         dieUI.gameObject.SetActive(true);
+    }
+
+    public void OnPause()
+    {
+        if (Pause.activeSelf)
+        {
+            Pause.SetActive(false);
+        }
+        else
+        {
+            Pause.SetActive(true);
+        }
     }
 }

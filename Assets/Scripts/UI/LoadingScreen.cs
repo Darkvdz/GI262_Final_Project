@@ -32,7 +32,7 @@ public class LoadingScreen : MonoBehaviour
         // Debug.Log("Loading.");
         while (loadingImage.color.a < 1f)
         {
-            color.a += 1 * Time.deltaTime;
+            color.a += 1 * Time.unscaledDeltaTime;
             loadingImage.color = color;
             yield return null;
         }
@@ -45,7 +45,7 @@ public class LoadingScreen : MonoBehaviour
         yield return new WaitForSeconds(1f);
         while (loadingImage.color.a > 0f)
         {
-            color.a -= 1 * Time.deltaTime;
+            color.a -= 1 * Time.unscaledDeltaTime;
             loadingImage.color = color;
             yield return null;
         }
