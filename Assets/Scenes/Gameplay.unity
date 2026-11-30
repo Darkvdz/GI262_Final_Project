@@ -135449,9 +135449,41 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1083748471}
     m_Modifications:
+    - target: {fileID: 621869806454900036, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_Color.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 621869806454900036, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 621869806454900036, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 621869806454900036, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2701840223867821826, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2766049986875127969, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_Color.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2766049986875127969, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2766049986875127969, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2766049986875127969, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_Color.r
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2821712566453800114, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
       propertyPath: isEvent
