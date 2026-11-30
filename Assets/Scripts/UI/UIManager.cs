@@ -16,6 +16,7 @@ public class UIManager : MonoBehaviour
     public GameObject Key3_UI;
     public GameObject Paper_UI;
     public GameObject Battery_UI;
+    public GameObject Heal_UI;
 
     private void Awake()
     {

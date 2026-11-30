@@ -18,6 +18,8 @@ public class PuzzlePiece : ItemBase, IPointerClickHandler
         else 
         {
             Player.Instance.haveNumber = true;
+            GameManager.Instance.currentStorage.haveKey = false;
+            this.gameObject.SetActive(false);
         }
 
         if (isEvent)
@@ -31,9 +33,9 @@ public class PuzzlePiece : ItemBase, IPointerClickHandler
         {
             GameManager.Instance.currentStorage.haveKey = false;
         }
-        else if (isPaper) 
+        else if (isPaper || isEvent) 
         {
-            //
+            this.gameObject.SetActive(false);
         }
         else 
         {
