@@ -719,6 +719,18 @@ PrefabInstance:
       propertyPath: SettingsUI
       value: 
       objectReference: {fileID: 5636600718081880644}
+    - target: {fileID: 288826672384364692, guid: e854853f9342148f2aa03749af5b1b73, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 4622202727171328327}
+    - target: {fileID: 288826672384364692, guid: e854853f9342148f2aa03749af5b1b73, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: BackToMainMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 288826672384364692, guid: e854853f9342148f2aa03749af5b1b73, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UIManager, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 1731587224864648805, guid: e854853f9342148f2aa03749af5b1b73, type: 3}
       propertyPath: m_Pivot.x
       value: 0

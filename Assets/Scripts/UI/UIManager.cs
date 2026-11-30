@@ -19,11 +19,6 @@ public class UIManager : MonoBehaviour
     public GameObject Battery_UI;
     public GameObject Heal_UI;
 
-    private void OnEnable()
-    {
-        Player.Instance.input.PauseEvent += OnPause;
-    }
-
     private void OnDisable()
     {
         if (Player.Instance != null && Player.Instance.input != null)
@@ -75,6 +70,15 @@ public class UIManager : MonoBehaviour
             {
                 Time.timeScale = 1f;
             }
+        }
+    }
+
+    public void BackToMainMenu()
+    {
+        Time.timeScale = 1f;
+        if (GameManager.Instance != null)
+        {
+            GameManager.Instance.LoadMainMenuScene();
         }
     }
 }
