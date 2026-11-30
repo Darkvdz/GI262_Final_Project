@@ -7,7 +7,7 @@ public class HideObject : FurnitureObject
 {
     [Header("Setting Type")]
     [SerializeField] private bool isCrouchUse = false; // for 
-    [SerializeField] private Transform outPosition;
+    //[SerializeField] private Transform outPosition;
     //[SerializeField] private float lerpSpeed = 0.1f;
 
 
