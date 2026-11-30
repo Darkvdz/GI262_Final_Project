@@ -58,10 +58,11 @@ public class SpawnManager : MonoBehaviour
     {
         int keyCount = KeyLists.Count;
         List<StorageDic> StorageDataDup = new List<StorageDic>(StorageData);
+        int[] spawnSequence = new int[] { 1, 0, 3 };
 
         for (int i = 0; i < keyCount; i++)
         {
-            if (StorageDataDup == null || StorageDataDup.Count == 0)
+            if (StorageDataDup == null || StorageDataDup.Count == 0 || i+1 > StorageDataDup.Count)
             {
                 return;
             }
@@ -72,7 +73,7 @@ public class SpawnManager : MonoBehaviour
 
             List<StorageObject> storageInLevel = pair.storageList;
             int level = pair.sectionLevel;
-
+            print(level);
             if (storageInLevel == null || storageInLevel.Count == 0)
             {
                 return;
@@ -82,7 +83,7 @@ public class SpawnManager : MonoBehaviour
             StorageObject storage = storageInLevel[randomIndex];
 
             storage.haveKey = true;
-            storage.keyNumber = i + 1;
+            storage.keyNumber = spawnSequence[i];
 
             storageInLevel.RemoveAt(randomIndex);
         }
