@@ -13,25 +13,31 @@ public class CameraFollow : MonoBehaviour
     public float minY;
     public float maxY;
 
+    private float shakeTimer = 0f;
+    private float shakeMagnitude = 0f;
+
     private void Awake()
     {
         instance = this;
     }
 
+    public void Shake(float duration, float magnitude)
+    {
+        shakeTimer = duration;
+        shakeMagnitude = magnitude;
+    }
+
     private void LateUpdate()
     {
-        
         if (player != null)
         {
             float targetX = player.transform.position.x + offset.x;
             float targetY = player.transform.position.y + offset.y;
 
-
-            float currentMinX = minX ;
-            float currentMaxX = maxX ;
-            float currentMinY = minY ;
-            float currentMaxY = maxY ;
-
+            float currentMinX = minX;
+            float currentMaxX = maxX;
+            float currentMinY = minY;
+            float currentMaxY = maxY;
 
             if (currentMinX > currentMaxX)
             {
@@ -49,8 +55,14 @@ public class CameraFollow : MonoBehaviour
             float clampedX = Mathf.Clamp(targetX, currentMinX, currentMaxX);
             float clampedY = Mathf.Clamp(targetY, currentMinY, currentMaxY);
 
-            transform.position = new Vector3(clampedX, clampedY, transform.position.z);
+            Vector2 shakeOffset = Vector2.zero;
+            if (shakeTimer > 0f)
+            {
+                shakeTimer -= Time.deltaTime;
+                shakeOffset = Random.insideUnitCircle * shakeMagnitude;
+            }
+
+            transform.position = new Vector3(clampedX + shakeOffset.x, clampedY + shakeOffset.y, transform.position.z);
         }
     }
-
 }
