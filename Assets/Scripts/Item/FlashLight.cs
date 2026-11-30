@@ -110,6 +110,7 @@ public class FlashLight : MonoBehaviour
 
     public void TogglePower()
     {
+        if (DialogueUI.Instance != null && DialogueUI.Instance.IsDialogueOpen) return;
         if (currentbattery <= 0f) return;
 
         isOn = !isOn;
