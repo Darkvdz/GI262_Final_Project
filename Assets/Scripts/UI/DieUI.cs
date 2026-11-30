@@ -10,7 +10,6 @@ public class DieUI : MonoBehaviour
 
     public void Retry()
     {
-        Debug.Log("Please do this.");
-        throw new System.NotImplementedException();
+        Player.Instance.Respawn();
     }
 }

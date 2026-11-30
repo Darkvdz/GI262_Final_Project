@@ -160,6 +160,19 @@ public class Player : MonoBehaviour
         HUD.HealthUpdate(CurrentHealth);
     }
 
+    public void Respawn()
+    {
+        gameObject.transform.position = GameManager.Instance.lastCheckPoint.position;
+        ResetStats();
+    }
+
+    public void ResetStats()
+    {
+        CurrentHealth = maxHealth;
+        CurrentStamina = maxStamina;
+        flashLight.currentbattery = flashLight.batteryAmount;
+    }
+
 
     #endregion
 
