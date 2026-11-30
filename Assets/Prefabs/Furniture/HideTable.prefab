@@ -52,11 +52,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f005fe085f206714185ede719015acee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HideObject
+  isLock: 0
   on: {fileID: 0}
   off: {fileID: 0}
+  isSwapSpriteAble: 0
   isCrouchUse: 1
   outPosition: {fileID: 8178038554989183864}
-  lerpSpeed: 0.1
   alphaOnUse: {r: 0, g: 0, b: 0, a: 0.3764706}
 --- !u!212 &267762222211041565
 SpriteRenderer:
