@@ -398,23 +398,529 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 
+      name: spritesheet_main_Charecter_Idle_5
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 0
-        height: 0
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 868
+        y: 12291
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5e97eb03825dee720800000000000000
-      internalID: 2877471580529523173
+      spriteID: dfb21728067336c469fc7a719db105b4
+      internalID: -185288690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_6
+      rect:
+        serializedVersion: 2
+        x: 3865
+        y: 12291
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbc9ddf296494c340bc3b3f67a27bb25
+      internalID: 498456743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_7
+      rect:
+        serializedVersion: 2
+        x: 6869
+        y: 12291
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b3706edb57151d4587bc38d347b96b0
+      internalID: -949955068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_8
+      rect:
+        serializedVersion: 2
+        x: 9873
+        y: 12291
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5699ed4b532db6548adaf9702d8d1cc9
+      internalID: -550225426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_9
+      rect:
+        serializedVersion: 2
+        x: 12870
+        y: 12291
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c7933a24fc9c6441af99e83a82e8923
+      internalID: -999801090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_16
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 9287
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e5d1f4028715c14c934c72a24638e86
+      internalID: -375570472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_17
+      rect:
+        serializedVersion: 2
+        x: 3872
+        y: 9287
+        width: 1290
+        height: 2447
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84294b3df9d2dcc4da57a87f0bc34210
+      internalID: 847313950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_18
+      rect:
+        serializedVersion: 2
+        x: 6869
+        y: 9287
+        width: 1290
+        height: 2447
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c0547242a1793842992dca6e8e89e27
+      internalID: -666839412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_19
+      rect:
+        serializedVersion: 2
+        x: 9866
+        y: 9287
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b991c990b586cf0429d1786a6a444cd1
+      internalID: -240746552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_20
+      rect:
+        serializedVersion: 2
+        x: 12870
+        y: 9287
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 210dc5e50a563cc4ca0e4867c24aeaa9
+      internalID: -1853376838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_26
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 6290
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12a70745c65a7c14686835e63514cbac
+      internalID: 2117267228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_27
+      rect:
+        serializedVersion: 2
+        x: 3872
+        y: 6290
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85683f550d3254148b1c6cf95164b70a
+      internalID: -1678890907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_28
+      rect:
+        serializedVersion: 2
+        x: 6869
+        y: 6290
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbc0a50b6fe213b49a4b836ff04aafe8
+      internalID: -640574201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_29
+      rect:
+        serializedVersion: 2
+        x: 9873
+        y: 6290
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c04c1911bb1bb4e478477ccc74c33e61
+      internalID: -1050680949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_30
+      rect:
+        serializedVersion: 2
+        x: 12877
+        y: 6290
+        width: 1289
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2233d5e06d6e494468210aa1dfed7d75
+      internalID: -1417665713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_36
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 3286
+        width: 1297
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2e01c393c2eaae4bafb7a7da80e7c98
+      internalID: -1839256699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_37
+      rect:
+        serializedVersion: 2
+        x: 3862
+        y: 3296
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d7be4395d2d42446980711018bd2d0b
+      internalID: -874585824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_38
+      rect:
+        serializedVersion: 2
+        x: 6869
+        y: 3286
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d929c842c1d969b44b744e5d237183f5
+      internalID: -2127501149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_39
+      rect:
+        serializedVersion: 2
+        x: 9866
+        y: 3286
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 313f51e775fb7a240b6da05044042a58
+      internalID: -1318635884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_40
+      rect:
+        serializedVersion: 2
+        x: 12870
+        y: 3286
+        width: 1290
+        height: 2440
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 378d217e93c3ff04e833373141c56094
+      internalID: -1401636820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_45
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 283
+        width: 1290
+        height: 2446
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6bffff4f9615e944a132726462c5087
+      internalID: -984805738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_46
+      rect:
+        serializedVersion: 2
+        x: 3872
+        y: 283
+        width: 1290
+        height: 2446
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 181a9ce98bcbbd946b37fa995952dbad
+      internalID: 1090557262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_47
+      rect:
+        serializedVersion: 2
+        x: 6876
+        y: 283
+        width: 1290
+        height: 2439
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d90153079729c0149a18710eb66ced12
+      internalID: 1850127486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_main_Charecter_Idle_48
+      rect:
+        serializedVersion: 2
+        x: 9866
+        y: 283
+        width: 1290
+        height: 2439
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a98d3415df7c9064ba29a99f12dcb0be
+      internalID: -759601271
       vertices: []
       indices: 
       edges: []
@@ -423,7 +929,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: f7d086e8928257e49ad6c7180e4926d1
     internalID: 0
     vertices: []
     indices: 
@@ -431,9 +937,59 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      : 2877471580529523173
+      spritesheet_main_Charecter_Idle_0: -2066272176
+      spritesheet_main_Charecter_Idle_1: 2134005245
+      spritesheet_main_Charecter_Idle_10: -313521827
+      spritesheet_main_Charecter_Idle_11: -2142453664
+      spritesheet_main_Charecter_Idle_12: 831235959
+      spritesheet_main_Charecter_Idle_13: 62395581
+      spritesheet_main_Charecter_Idle_14: -77510320
+      spritesheet_main_Charecter_Idle_15: -1255365214
+      spritesheet_main_Charecter_Idle_16: -375570472
+      spritesheet_main_Charecter_Idle_17: 847313950
+      spritesheet_main_Charecter_Idle_18: -666839412
+      spritesheet_main_Charecter_Idle_19: -240746552
+      spritesheet_main_Charecter_Idle_2: 972803835
+      spritesheet_main_Charecter_Idle_20: -1853376838
+      spritesheet_main_Charecter_Idle_21: 14544305
+      spritesheet_main_Charecter_Idle_22: -1085074459
+      spritesheet_main_Charecter_Idle_23: -2725180
+      spritesheet_main_Charecter_Idle_24: 363536971
+      spritesheet_main_Charecter_Idle_25: -853284869
+      spritesheet_main_Charecter_Idle_26: 2117267228
+      spritesheet_main_Charecter_Idle_27: -1678890907
+      spritesheet_main_Charecter_Idle_28: -640574201
+      spritesheet_main_Charecter_Idle_29: -1050680949
+      spritesheet_main_Charecter_Idle_3: 2001900068
+      spritesheet_main_Charecter_Idle_30: -1417665713
+      spritesheet_main_Charecter_Idle_31: 1875460049
+      spritesheet_main_Charecter_Idle_32: -1728916410
+      spritesheet_main_Charecter_Idle_33: 1098369893
+      spritesheet_main_Charecter_Idle_34: 1837573692
+      spritesheet_main_Charecter_Idle_35: -1731438343
+      spritesheet_main_Charecter_Idle_36: -1839256699
+      spritesheet_main_Charecter_Idle_37: -874585824
+      spritesheet_main_Charecter_Idle_38: -2127501149
+      spritesheet_main_Charecter_Idle_39: -1318635884
+      spritesheet_main_Charecter_Idle_4: -2046900829
+      spritesheet_main_Charecter_Idle_40: -1401636820
+      spritesheet_main_Charecter_Idle_41: 1974044344
+      spritesheet_main_Charecter_Idle_42: -1093535909
+      spritesheet_main_Charecter_Idle_43: -1010162035
+      spritesheet_main_Charecter_Idle_44: -1570899637
+      spritesheet_main_Charecter_Idle_45: -984805738
+      spritesheet_main_Charecter_Idle_46: 1090557262
+      spritesheet_main_Charecter_Idle_47: 1850127486
+      spritesheet_main_Charecter_Idle_48: -759601271
+      spritesheet_main_Charecter_Idle_5: -185288690
+      spritesheet_main_Charecter_Idle_6: 498456743
+      spritesheet_main_Charecter_Idle_7: -949955068
+      spritesheet_main_Charecter_Idle_8: -550225426
+      spritesheet_main_Charecter_Idle_9: -999801090
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
