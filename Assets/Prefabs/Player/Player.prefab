@@ -331,7 +331,7 @@ GameObject:
   - component: {fileID: 3529185617640848321}
   m_Layer: 6
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -423,6 +423,8 @@ MonoBehaviour:
   maxHealth: 100
   maxStamina: 100
   moveSpeed: 5.04
+  staminaDrain: 10
+  staminaAdd: 10
   runSpeedMultiplierWhenRun: 1.5
   runSpeedMultiplierWhenCrouch: 0.5
   canMove: 1

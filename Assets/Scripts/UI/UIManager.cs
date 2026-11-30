@@ -26,7 +26,10 @@ public class UIManager : MonoBehaviour
 
     private void OnDisable()
     {
-        Player.Instance.input.PauseEvent -= OnPause;
+        if (Player.Instance != null && Player.Instance.input != null)
+        {
+            Player.Instance.input.PauseEvent -= OnPause;
+        }
     }
 
     private void Awake()
@@ -40,6 +43,15 @@ public class UIManager : MonoBehaviour
         if (HUD == null) { HUD = FindAnyObjectByType<PlayerHUD>(); }
     }
 
+    private void Start()
+    {
+        if (Player.Instance != null && Player.Instance.input != null)
+        {
+            Player.Instance.input.PauseEvent += OnPause;
+        }
+    }
+
+
     public void Die()
     {
         dieUI.gameObject.SetActive(true);
@@ -47,13 +59,22 @@ public class UIManager : MonoBehaviour
 
     public void OnPause()
     {
-        if (Pause.activeSelf)
+        if (Pause == null) return;
+
+        bool isOpening = !Pause.activeSelf;
+        Pause.SetActive(isOpening);
+
+        if (isOpening)
         {
-            Pause.SetActive(false);
+            Time.timeScale = 0f;
         }
         else
         {
-            Pause.SetActive(true);
+            bool isDialogueOpen = DialogueUI.Instance != null && DialogueUI.Instance.IsDialogueOpen;
+            if (!isDialogueOpen)
+            {
+                Time.timeScale = 1f;
+            }
         }
     }
 }
