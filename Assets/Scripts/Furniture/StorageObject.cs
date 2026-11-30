@@ -65,7 +65,7 @@ public class StorageObject : FurnitureObject
 
         if (haveHeal) 
         {
-        
+            UIManager.Instance.Battery_UI.SetActive(true);
         }
 
     }
