@@ -61,7 +61,7 @@ MonoBehaviour:
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
   m_AlphaBlendOnOverlap: 0
-  m_OverlapOperation: 1
+  m_OverlapOperation: 0
   m_NormalMapDistance: 3
   m_NormalMapQuality: 2
   m_UseNormalMap: 0
@@ -426,6 +426,7 @@ MonoBehaviour:
   runSpeedMultiplierWhenRun: 1.5
   runSpeedMultiplierWhenCrouch: 0.5
   canMove: 1
+  haveNumber: 1
   PlayerOBJ: {fileID: 7283105571915046181}
   forceCrouch: 0
 --- !u!114 &3529185617640848321
