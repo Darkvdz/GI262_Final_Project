@@ -57,7 +57,6 @@ MonoBehaviour:
   off: {fileID: 0}
   isSwapSpriteAble: 0
   isCrouchUse: 0
-  outPosition: {fileID: 8178038554989183864}
   alphaOnUse: {r: 0, g: 0, b: 0, a: 0}
 --- !u!212 &267762222211041565
 SpriteRenderer:
