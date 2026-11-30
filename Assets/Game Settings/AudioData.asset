@@ -26,11 +26,29 @@ MonoBehaviour:
   - Name: Paper2
     Type: 0
     AudioClip: {fileID: 8300000, guid: 0e6bd47b6be3244328a45226fcf6fb80, type: 3}
+  - Name: Walk
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 0e6bd47b6be3244328a45226fcf6fb80, type: 3}
   PlayerList: []
   SFXList:
   - Name: PickUp
     Type: 0
     AudioClip: {fileID: 8300000, guid: 2eacadae2121c465fb3e59c6a4dd4438, type: 3}
   MonsterList: []
-  AudioList: []
+  AudioList:
+  - Name: Whisper1
+    Type: 0
+    AudioClip: {fileID: 8300000, guid: da96b73a3b6e246cbb0a4d98b614b8bb, type: 3}
+  - Name: Whisper2
+    Type: 0
+    AudioClip: {fileID: 8300000, guid: b74f39073c5fb4d5182ee08e6d727f4e, type: 3}
+  - Name: Paper1
+    Type: 0
+    AudioClip: {fileID: 8300000, guid: 9f1acdbf5e7c3429687ef10e4f75a9d8, type: 3}
+  - Name: Paper2
+    Type: 0
+    AudioClip: {fileID: 8300000, guid: 0e6bd47b6be3244328a45226fcf6fb80, type: 3}
+  - Name: PickUp
+    Type: 0
+    AudioClip: {fileID: 8300000, guid: 2eacadae2121c465fb3e59c6a4dd4438, type: 3}
   GlobalVolume: 0.5

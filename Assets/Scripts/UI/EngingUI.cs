@@ -2,8 +2,9 @@ using UnityEngine;
 
 public class EngingUI : MonoBehaviour
 {
-    public void ReturnToMainMenu()
+    private void OnEnable()
     {
+        Time.timeScale = 0f;
         GameManager.Instance.LoadMainMenuScene();
     }
 }
