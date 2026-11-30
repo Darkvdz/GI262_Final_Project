@@ -67,7 +67,7 @@ public class SpawnManager : MonoBehaviour
 
             int maxRange = Mathf.Min(i + 1, StorageDataDup.Count);
             int sectionRandom = Random.Range(0, maxRange);
-            var pair = StorageDataDup[sectionRandom];
+            var pair = StorageDataDup[i];
 
             List<StorageObject> storageInLevel = pair.storageList;
             int level = pair.sectionLevel;
