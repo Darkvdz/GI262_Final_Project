@@ -7,19 +7,29 @@ public class AudioManager : MonoBehaviour
     public AudioData data;
 
     private GameObject audioPlayer;
-    private AudioSource backgroundMusicAudio;
-    private AudioSource backUIAudio;
+    public AudioSource backgroundMusicAudio;
+    public AudioSource backUIAudio;
 
 
     private void Awake()
     {
+        audioPlayer = this.gameObject;
         if (Instance == null)
         {
             Instance = this;
-            DontDestroyOnLoad(this);
+            DontDestroyOnLoad(this.gameObject);
         }
         else { Destroy(this.gameObject); }
-        CreateAudioPlayer();
+
+        // CreateAudioPlayer();
+    }
+
+    private void Start()
+    {
+        foreach (AudioFlie audio_ in data.AudioList)
+        {
+            Debug.Log(audio_.Name.Trim().ToLower());
+        }
     }
 
     #region Command
