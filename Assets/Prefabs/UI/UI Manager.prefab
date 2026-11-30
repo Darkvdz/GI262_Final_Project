@@ -808,6 +808,14 @@ PrefabInstance:
       propertyPath: m_UiScaleMode
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2576845261237497902, guid: 1070da5f9612e480eb8a6c59e03eda9a, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 2576845261237497902, guid: 1070da5f9612e480eb8a6c59e03eda9a, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
     - target: {fileID: 3408544604837142196, guid: 1070da5f9612e480eb8a6c59e03eda9a, type: 3}
       propertyPath: m_Pivot.x
       value: 0
