@@ -240,7 +240,7 @@ Transform:
   m_GameObject: {fileID: 4975534543189508497}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.57979, y: 9.36546, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -322,6 +322,7 @@ MonoBehaviour:
   runSpeedMultiplierWhenCrouch: 0.5
   canMove: 1
   PlayerOBJ: {fileID: 7283105571915046181}
+  forceCrouch: 0
 --- !u!114 &3529185617640848321
 MonoBehaviour:
   m_ObjectHideFlags: 0
