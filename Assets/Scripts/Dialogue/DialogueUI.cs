@@ -61,12 +61,14 @@ public class DialogueUI : MonoBehaviour
     {
         if (!dialoguePanel.activeSelf || currentNode == null) return;
 
-        bool nextPressed = Keyboard.current != null &&
-          (Keyboard.current.enterKey.wasPressedThisFrame ||
-           Keyboard.current.numpadEnterKey.wasPressedThisFrame ||
-           Keyboard.current.spaceKey.wasPressedThisFrame);
+        bool enterPressed = Keyboard.current != null &&
+            (Keyboard.current.enterKey.wasPressedThisFrame ||
+             Keyboard.current.numpadEnterKey.wasPressedThisFrame);
 
-        if (nextPressed)
+        bool leftClickPressed = Mouse.current != null &&
+            Mouse.current.leftButton.wasPressedThisFrame;
+
+        if (enterPressed || leftClickPressed)
         {
             if (currentNode.nexts.Count == 1)
             {
