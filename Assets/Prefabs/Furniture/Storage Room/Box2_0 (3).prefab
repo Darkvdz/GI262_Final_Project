@@ -1,0 +1,1406 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3182057707706847771
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4895638523723240715}
+  - component: {fileID: 8681702289346422498}
+  - component: {fileID: 5759910706552455486}
+  - component: {fileID: 2093812856167807511}
+  m_Layer: 0
+  m_Name: Box2_0 (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4895638523723240715
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3182057707706847771}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -5.58, y: 2.23, z: 0}
+  m_LocalScale: {x: 0.30317584, y: 0.30317584, z: 0.30317584}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &8681702289346422498
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3182057707706847771}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: -2070447385
+  m_SortingLayer: 2
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 8573491201283763856, guid: d51793fd5f4e645fa9841abe986ed9fe, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 4.45, y: 6.16}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 1
+  m_BlendShapeWeights: []
+--- !u!114 &5759910706552455486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3182057707706847771}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.ShadowCaster2D
+  m_ShadowGroup: 0
+  m_Priority: 0
+  m_ComponentVersion: 6
+  m_HasRenderer: 1
+  m_UseRendererSilhouette: 1
+  m_CastsShadows: 1
+  m_SelfShadows: 0
+  m_AlphaCutoff: 0.1
+  m_ApplyToSortingLayers: 015a508f
+  m_ShapePath:
+  - {x: -2.2249985, y: -3.08, z: 0}
+  - {x: -2.2249985, y: 3.08, z: 0}
+  - {x: 2.2250004, y: 3.08, z: 0}
+  - {x: 2.2250004, y: -3.08, z: 0}
+  m_ShapePathHash: 0
+  m_InstanceId: 0
+  m_ShadowShape2DComponent: {fileID: 8681702289346422498}
+  m_ShadowShape2DProvider:
+    rid: 7609519437911949495
+  m_ShadowCastingSource: 2
+  m_ShadowMesh:
+    rid: 7609519437911949496
+  m_CastingOption: 1
+  m_PreviousTrimEdge: 0.06
+  m_PreviousEdgeProcessing: 1
+  m_PreviousShadowCastingSource: 2
+  m_PreviousShadowShape2DSource: {fileID: 8681702289346422498}
+  m_SelectionSources:
+    rid: 7609519437911949497
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 7609519437911949495
+      type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data: 
+    - rid: 7609519437911949496
+      type: {class: ShadowMesh2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_Vertices:
+        - position: {x: -1.0579987, y: 0.048553467, z: 0}
+          tangent: {x: -1, y: 0, z: -1.0366974, w: 0.053482056}
+        - position: {x: -1.0366974, y: 0.053482056, z: 0}
+          tangent: {x: -1, y: 0, z: -0.8797455, w: 0.032562256}
+        - position: {x: -0.8797455, y: 0.032562256, z: 0}
+          tangent: {x: -1, y: 0, z: -0.7970276, w: 0.032562256}
+        - position: {x: -0.7970276, y: 0.032562256, z: 0}
+          tangent: {x: -1, y: 0, z: -0.79463196, w: 0.039733887}
+        - position: {x: -0.79463196, y: 0.039733887, z: 0}
+          tangent: {x: -1, y: 0, z: -0.7636261, w: 0.062332153}
+        - position: {x: -0.7636261, y: 0.062332153, z: 0}
+          tangent: {x: -1, y: 0, z: 0.18644714, w: 0.07287598}
+        - position: {x: 0.18644714, y: 0.07287598, z: 0}
+          tangent: {x: -1, y: 0, z: 0.21385193, w: 0.03529358}
+        - position: {x: 0.21385193, y: 0.03529358, z: 0}
+          tangent: {x: -1, y: 0, z: 0.21554565, w: 0.040359497}
+        - position: {x: 0.21554565, y: 0.040359497, z: 0}
+          tangent: {x: -1, y: 0, z: 0.24810791, w: 0.06311035}
+        - position: {x: 0.24810791, y: 0.06311035, z: 0}
+          tangent: {x: -1, y: 0, z: 0.6245117, w: 0.05206299}
+        - position: {x: 0.6245117, y: 0.05206299, z: 0}
+          tangent: {x: -1, y: 0, z: 0.62838745, w: 0.049591064}
+        - position: {x: 0.62838745, y: 0.049591064, z: 0}
+          tangent: {x: -1, y: 0, z: 0.63212585, w: 0.053329468}
+        - position: {x: 0.63212585, y: 0.053329468, z: 0}
+          tangent: {x: -1, y: 0, z: 0.6538696, w: 0.062438965}
+        - position: {x: 0.6538696, y: 0.062438965, z: 0}
+          tangent: {x: -1, y: 0, z: 1.7806549, w: 0.072769165}
+        - position: {x: 1.7806549, y: 0.072769165, z: 0}
+          tangent: {x: -1, y: 0, z: 1.7948608, w: 0.05870056}
+        - position: {x: 1.7948608, y: 0.05870056, z: 0}
+          tangent: {x: -1, y: 0, z: 1.8029175, w: 0.062179565}
+        - position: {x: 1.8029175, y: 0.062179565, z: 0}
+          tangent: {x: -1, y: 0, z: 2.1187134, w: 0.07173157}
+        - position: {x: 2.1187134, y: 0.07173157, z: 0}
+          tangent: {x: -1, y: 0, z: 2.1362, w: 0.10671997}
+        - position: {x: 2.1362, y: 0.10671997, z: 0}
+          tangent: {x: -1, y: 0, z: 2.1362, w: 0.13769531}
+        - position: {x: 2.1362, y: 0.13769531, z: 0}
+          tangent: {x: -1, y: 0, z: 2.125412, w: 0.14848328}
+        - position: {x: 2.125412, y: 0.14848328, z: 0}
+          tangent: {x: -1, y: 0, z: 2.1162872, w: 0.17027283}
+        - position: {x: 2.1162872, y: 0.17027283, z: 0}
+          tangent: {x: -1, y: 0, z: 2.1060486, w: 1.4815826}
+        - position: {x: 2.1060486, y: 1.4815826, z: 0}
+          tangent: {x: -1, y: 0, z: 2.1227264, w: 1.5048981}
+        - position: {x: 2.1227264, y: 1.5048981, z: 0}
+          tangent: {x: -1, y: 0, z: 2.116272, w: 1.515274}
+        - position: {x: 2.116272, y: 1.515274, z: 0}
+          tangent: {x: -1, y: 0, z: 2.106079, w: 3.55719}
+        - position: {x: 2.106079, y: 3.55719, z: 0}
+          tangent: {x: -1, y: 0, z: 2.1362, w: 3.5874634}
+        - position: {x: 2.1362, y: 3.5874634, z: 0}
+          tangent: {x: -1, y: 0, z: 2.1362, w: 3.595459}
+        - position: {x: 2.1362, y: 3.595459, z: 0}
+          tangent: {x: -1, y: 0, z: 2.1346436, w: 3.5962372}
+        - position: {x: 2.1346436, y: 3.5962372, z: 0}
+          tangent: {x: -1, y: 0, z: 2.1168213, w: 3.6239471}
+        - position: {x: 2.1168213, y: 3.6239471, z: 0}
+          tangent: {x: -1, y: 0, z: 2.1074524, w: 3.8863525}
+        - position: {x: 2.1074524, y: 3.8863525, z: 0}
+          tangent: {x: -1, y: 0, z: 1.8544617, w: 3.9134674}
+        - position: {x: 1.8544617, y: 3.9134674, z: 0}
+          tangent: {x: -1, y: 0, z: 1.844162, w: 3.9164886}
+        - position: {x: 1.844162, y: 3.9164886, z: 0}
+          tangent: {x: -1, y: 0, z: 1.7813873, w: 3.947876}
+        - position: {x: 1.7813873, y: 3.947876, z: 0}
+          tangent: {x: -1, y: 0, z: 1.7635193, w: 3.9838562}
+        - position: {x: 1.7635193, y: 3.9838562, z: 0}
+          tangent: {x: -1, y: 0, z: 1.7966461, w: 4.160568}
+        - position: {x: 1.7966461, y: 4.160568, z: 0}
+          tangent: {x: -1, y: 0, z: 1.8062744, w: 4.2761536}
+        - position: {x: 1.8062744, y: 4.2761536, z: 0}
+          tangent: {x: -1, y: 0, z: 1.8151398, w: 4.524536}
+        - position: {x: 1.8151398, y: 4.524536, z: 0}
+          tangent: {x: -1, y: 0, z: 1.77771, w: 4.554474}
+        - position: {x: 1.77771, y: 4.554474, z: 0}
+          tangent: {x: -1, y: 0, z: 1.7658386, w: 4.580017}
+        - position: {x: 1.7658386, y: 4.580017, z: 0}
+          tangent: {x: -1, y: 0, z: 1.7766418, w: 5.000702}
+        - position: {x: 1.7766418, y: 5.000702, z: 0}
+          tangent: {x: -1, y: 0, z: 1.778595, w: 5.003784}
+        - position: {x: 1.778595, y: 5.003784, z: 0}
+          tangent: {x: -1, y: 0, z: 1.7781372, w: 5.0041504}
+        - position: {x: 1.7781372, y: 5.0041504, z: 0}
+          tangent: {x: -1, y: 0, z: 1.7663116, w: 5.028473}
+        - position: {x: 1.7663116, y: 5.028473, z: 0}
+          tangent: {x: -1, y: 0, z: 1.7566528, w: 6.0725555}
+        - position: {x: 1.7566528, y: 6.0725555, z: 0}
+          tangent: {x: -1, y: 0, z: 1.3510284, w: 6.0725555}
+        - position: {x: 1.3510284, y: 6.0725555, z: 0}
+          tangent: {x: -1, y: 0, z: 1.3249207, w: 6.0464325}
+        - position: {x: 1.3249207, y: 6.0464325, z: 0}
+          tangent: {x: -1, y: 0, z: 1.2866821, w: 6.040222}
+        - position: {x: 1.2866821, y: 6.040222, z: 0}
+          tangent: {x: -1, y: 0, z: 1.2220154, w: 6.0725555}
+        - position: {x: 1.2220154, y: 6.0725555, z: 0}
+          tangent: {x: -1, y: 0, z: 0.6494446, w: 6.0725555}
+        - position: {x: 0.6494446, y: 6.0725555, z: 0}
+          tangent: {x: -1, y: 0, z: 0.6470337, w: 6.065323}
+        - position: {x: 0.6470337, y: 6.065323, z: 0}
+          tangent: {x: -1, y: 0, z: 0.61587524, w: 6.042694}
+        - position: {x: 0.61587524, y: 6.042694, z: 0}
+          tangent: {x: -1, y: 0, z: -0.81051636, w: 6.032425}
+        - position: {x: -0.81051636, y: 6.032425, z: 0}
+          tangent: {x: -1, y: 0, z: -0.83706665, w: 6.048706}
+        - position: {x: -0.83706665, y: 6.048706, z: 0}
+          tangent: {x: -1, y: 0, z: -0.85713196, w: 6.0402527}
+        - position: {x: -0.85713196, y: 6.0402527, z: 0}
+          tangent: {x: -1, y: 0, z: -1.0294037, w: 6.0725555}
+        - position: {x: -1.0294037, y: 6.0725555, z: 0}
+          tangent: {x: -1, y: 0, z: -1.1089478, w: 6.0725555}
+        - position: {x: -1.1089478, y: 6.0725555, z: 0}
+          tangent: {x: -1, y: 0, z: -1.1318665, w: 6.0496216}
+        - position: {x: -1.1318665, y: 6.0496216, z: 0}
+          tangent: {x: -1, y: 0, z: -1.1602478, w: 6.040848}
+        - position: {x: -1.1602478, y: 6.040848, z: 0}
+          tangent: {x: -1, y: 0, z: -1.3294067, w: 6.0725555}
+        - position: {x: -1.3294067, y: 6.0725555, z: 0}
+          tangent: {x: -1, y: 0, z: -1.4089508, w: 6.0725555}
+        - position: {x: -1.4089508, y: 6.0725555, z: 0}
+          tangent: {x: -1, y: 0, z: -1.4294281, w: 6.052063}
+        - position: {x: -1.4294281, y: 6.052063, z: 0}
+          tangent: {x: -1, y: 0, z: -1.4503326, w: 6.042984}
+        - position: {x: -1.4503326, y: 6.042984, z: 0}
+          tangent: {x: -1, y: 0, z: -1.752243, w: 6.0325623}
+        - position: {x: -1.752243, y: 6.0325623, z: 0}
+          tangent: {x: -1, y: 0, z: -1.7532806, w: 6.032547}
+        - position: {x: -1.7532806, y: 6.032547, z: 0}
+          tangent: {x: -1, y: 0, z: -1.7836151, w: 6.032547}
+        - position: {x: -1.7836151, y: 6.032547, z: 0}
+          tangent: {x: -1, y: 0, z: -1.8089447, w: 5.971039}
+        - position: {x: -1.8089447, y: 5.971039, z: 0}
+          tangent: {x: -1, y: 0, z: -1.7832336, w: 5.9673767}
+        - position: {x: -1.7832336, y: 5.9673767, z: 0}
+          tangent: {x: -1, y: 0, z: -1.7557068, w: 5.9087067}
+        - position: {x: -1.7557068, y: 5.9087067, z: 0}
+          tangent: {x: -1, y: 0, z: -1.8342896, w: 5.7809906}
+        - position: {x: -1.8342896, y: 5.7809906, z: 0}
+          tangent: {x: -1, y: 0, z: -1.7964935, w: 5.712967}
+        - position: {x: -1.7964935, y: 5.712967, z: 0}
+          tangent: {x: -1, y: 0, z: -1.7929688, w: 5.6932983}
+        - position: {x: -1.7929688, y: 5.6932983, z: 0}
+          tangent: {x: -1, y: 0, z: -1.8092194, w: 5.587723}
+        - position: {x: -1.8092194, y: 5.587723, z: 0}
+          tangent: {x: -1, y: 0, z: -1.7715912, w: 5.5576324}
+        - position: {x: -1.7715912, y: 5.5576324, z: 0}
+          tangent: {x: -1, y: 0, z: -1.76091, w: 5.521469}
+        - position: {x: -1.76091, y: 5.521469, z: 0}
+          tangent: {x: -1, y: 0, z: -1.8143005, w: 5.361328}
+        - position: {x: -1.8143005, y: 5.361328, z: 0}
+          tangent: {x: -1, y: 0, z: -1.8214722, w: 5.2250214}
+        - position: {x: -1.8214722, y: 5.2250214, z: 0}
+          tangent: {x: -1, y: 0, z: -1.7788391, w: 5.2108154}
+        - position: {x: -1.7788391, y: 5.2108154, z: 0}
+          tangent: {x: -1, y: 0, z: -1.7578735, w: 5.1602173}
+        - position: {x: -1.7578735, y: 5.1602173, z: 0}
+          tangent: {x: -1, y: 0, z: -1.8144073, w: 5.0471344}
+        - position: {x: -1.8144073, y: 5.0471344, z: 0}
+          tangent: {x: -1, y: 0, z: -1.8218842, w: 4.8751526}
+        - position: {x: -1.8218842, y: 4.8751526, z: 0}
+          tangent: {x: -1, y: 0, z: -1.7850037, w: 4.862854}
+        - position: {x: -1.7850037, y: 4.862854, z: 0}
+          tangent: {x: -1, y: 0, z: -1.762146, w: 4.8279114}
+        - position: {x: -1.762146, y: 4.8279114, z: 0}
+          tangent: {x: -1, y: 0, z: -1.7846527, w: 4.580368}
+        - position: {x: -1.7846527, y: 4.580368, z: 0}
+          tangent: {x: -1, y: 0, z: -1.7888641, w: 4.5674744}
+        - position: {x: -1.7888641, y: 4.5674744, z: 0}
+          tangent: {x: -1, y: 0, z: -1.813797, w: 4.5259247}
+        - position: {x: -1.813797, y: 4.5259247, z: 0}
+          tangent: {x: -1, y: 0, z: -1.813797, w: 4.523178}
+        - position: {x: -1.813797, y: 4.523178, z: 0}
+          tangent: {x: -1, y: 0, z: -1.7752075, w: 4.5077515}
+        - position: {x: -1.7752075, y: 4.5077515, z: 0}
+          tangent: {x: -1, y: 0, z: -1.7580261, w: 4.4537506}
+        - position: {x: -1.7580261, y: 4.4537506, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1051483, w: 3.917282}
+        - position: {x: -2.1051483, y: 3.917282, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1091309, w: 3.9123535}
+        - position: {x: -2.1091309, y: 3.9123535, z: 0}
+          tangent: {x: -1, y: 0, z: -2.151352, w: 3.8701477}
+        - position: {x: -2.151352, y: 3.8701477, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1537933, w: 3.8628082}
+        - position: {x: -2.1537933, y: 3.8628082, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1537933, w: 3.563263}
+        - position: {x: -2.1537933, y: 3.563263, z: 0}
+          tangent: {x: -1, y: 0, z: -2.174652, w: 3.5469818}
+        - position: {x: -2.174652, y: 3.5469818, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1639404, w: 3.5322266}
+        - position: {x: -2.1639404, y: 3.5322266, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1536102, w: 2.1480103}
+        - position: {x: -2.1536102, y: 2.1480103, z: 0}
+          tangent: {x: -1, y: 0, z: -2.167694, w: 2.1338196}
+        - position: {x: -2.167694, y: 2.1338196, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1634064, w: 2.12294}
+        - position: {x: -2.1634064, y: 2.12294, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1743927, w: 1.8040161}
+        - position: {x: -2.1743927, y: 1.8040161, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1767426, w: 1.800354}
+        - position: {x: -2.1767426, y: 1.800354, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1696625, w: 1.7932587}
+        - position: {x: -2.1696625, y: 1.7932587, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1615753, w: 1.7611542}
+        - position: {x: -2.1615753, y: 1.7611542, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1938019, w: 1.6537476}
+        - position: {x: -2.1938019, y: 1.6537476, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1938019, w: 1.6173859}
+        - position: {x: -2.1938019, y: 1.6173859, z: 0}
+          tangent: {x: -1, y: 0, z: -2.173111, w: 1.5967102}
+        - position: {x: -2.173111, y: 1.5967102, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1640015, w: 1.57518}
+        - position: {x: -2.1640015, y: 1.57518, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1533966, w: 0.90838623}
+        - position: {x: -2.1533966, y: 0.90838623, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1744537, w: 0.8869934}
+        - position: {x: -2.1744537, y: 0.8869934, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1606903, w: 0.8636017}
+        - position: {x: -2.1606903, y: 0.8636017, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1938019, w: 0.6869354}
+        - position: {x: -2.1938019, y: 0.6869354, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1938019, w: 0.61738586}
+        - position: {x: -2.1938019, y: 0.61738586, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1731415, w: 0.5967407}
+        - position: {x: -2.1731415, y: 0.5967407, z: 0}
+          tangent: {x: -1, y: 0, z: -2.164032, w: 0.5753174}
+        - position: {x: -2.164032, y: 0.5753174, z: 0}
+          tangent: {x: -1, y: 0, z: -2.154068, w: 0.04727173}
+        - position: {x: -2.154068, y: 0.04727173, z: 0}
+          tangent: {x: -1, y: 0, z: -2.1467133, w: 0.032562256}
+        - position: {x: -2.1467133, y: 0.032562256, z: 0}
+          tangent: {x: -1, y: 0, z: -1.0819702, w: 0.032562256}
+        - position: {x: -1.0819702, y: 0.032562256, z: 0}
+          tangent: {x: -1, y: 0, z: -1.0579987, w: 0.048553467}
+        - position: {x: -1.0579987, y: 0.048553467, z: 0}
+          tangent: {x: 0, y: 0, z: -1.0366974, w: 0.053482056}
+        - position: {x: -1.0366974, y: 0.053482056, z: 0}
+          tangent: {x: 0, y: 0, z: -1.0579987, w: 0.048553467}
+        - position: {x: -1.0579987, y: 0.048553467, z: 0}
+          tangent: {x: 1, y: 0, z: -1.0366974, w: 0.053482056}
+        - position: {x: -1.0579987, y: 0.048553467, z: 0}
+          tangent: {x: 3, y: 0, z: -1.0366974, w: 0.053482056}
+        - position: {x: -1.0366974, y: 0.053482056, z: 0}
+          tangent: {x: 0, y: 0, z: -0.8797455, w: 0.032562256}
+        - position: {x: -0.8797455, y: 0.032562256, z: 0}
+          tangent: {x: 0, y: 0, z: -1.0366974, w: 0.053482056}
+        - position: {x: -1.0366974, y: 0.053482056, z: 0}
+          tangent: {x: 1, y: 0, z: -0.8797455, w: 0.032562256}
+        - position: {x: -1.0366974, y: 0.053482056, z: 0}
+          tangent: {x: 3, y: 0, z: -0.8797455, w: 0.032562256}
+        - position: {x: -0.8797455, y: 0.032562256, z: 0}
+          tangent: {x: 0, y: 0, z: -0.7970276, w: 0.032562256}
+        - position: {x: -0.7970276, y: 0.032562256, z: 0}
+          tangent: {x: 0, y: 0, z: -0.8797455, w: 0.032562256}
+        - position: {x: -0.8797455, y: 0.032562256, z: 0}
+          tangent: {x: 1, y: 0, z: -0.7970276, w: 0.032562256}
+        - position: {x: -0.8797455, y: 0.032562256, z: 0}
+          tangent: {x: 3, y: 0, z: -0.7970276, w: 0.032562256}
+        - position: {x: -0.7970276, y: 0.032562256, z: 0}
+          tangent: {x: 0, y: 0, z: -0.79463196, w: 0.039733887}
+        - position: {x: -0.79463196, y: 0.039733887, z: 0}
+          tangent: {x: 0, y: 0, z: -0.7970276, w: 0.032562256}
+        - position: {x: -0.7970276, y: 0.032562256, z: 0}
+          tangent: {x: 1, y: 0, z: -0.79463196, w: 0.039733887}
+        - position: {x: -0.7970276, y: 0.032562256, z: 0}
+          tangent: {x: 3, y: 0, z: -0.79463196, w: 0.039733887}
+        - position: {x: -0.79463196, y: 0.039733887, z: 0}
+          tangent: {x: 0, y: 0, z: -0.7636261, w: 0.062332153}
+        - position: {x: -0.7636261, y: 0.062332153, z: 0}
+          tangent: {x: 0, y: 0, z: -0.79463196, w: 0.039733887}
+        - position: {x: -0.79463196, y: 0.039733887, z: 0}
+          tangent: {x: 1, y: 0, z: -0.7636261, w: 0.062332153}
+        - position: {x: -0.79463196, y: 0.039733887, z: 0}
+          tangent: {x: 3, y: 0, z: -0.7636261, w: 0.062332153}
+        - position: {x: -0.7636261, y: 0.062332153, z: 0}
+          tangent: {x: 0, y: 0, z: 0.18644714, w: 0.07287598}
+        - position: {x: 0.18644714, y: 0.07287598, z: 0}
+          tangent: {x: 0, y: 0, z: -0.7636261, w: 0.062332153}
+        - position: {x: -0.7636261, y: 0.062332153, z: 0}
+          tangent: {x: 1, y: 0, z: 0.18644714, w: 0.07287598}
+        - position: {x: -0.7636261, y: 0.062332153, z: 0}
+          tangent: {x: 3, y: 0, z: 0.18644714, w: 0.07287598}
+        - position: {x: 0.18644714, y: 0.07287598, z: 0}
+          tangent: {x: 0, y: 0, z: 0.21385193, w: 0.03529358}
+        - position: {x: 0.21385193, y: 0.03529358, z: 0}
+          tangent: {x: 0, y: 0, z: 0.18644714, w: 0.07287598}
+        - position: {x: 0.18644714, y: 0.07287598, z: 0}
+          tangent: {x: 1, y: 0, z: 0.21385193, w: 0.03529358}
+        - position: {x: 0.18644714, y: 0.07287598, z: 0}
+          tangent: {x: 3, y: 0, z: 0.21385193, w: 0.03529358}
+        - position: {x: 0.21385193, y: 0.03529358, z: 0}
+          tangent: {x: 0, y: 0, z: 0.21554565, w: 0.040359497}
+        - position: {x: 0.21554565, y: 0.040359497, z: 0}
+          tangent: {x: 0, y: 0, z: 0.21385193, w: 0.03529358}
+        - position: {x: 0.21385193, y: 0.03529358, z: 0}
+          tangent: {x: 1, y: 0, z: 0.21554565, w: 0.040359497}
+        - position: {x: 0.21385193, y: 0.03529358, z: 0}
+          tangent: {x: 3, y: 0, z: 0.21554565, w: 0.040359497}
+        - position: {x: 0.21554565, y: 0.040359497, z: 0}
+          tangent: {x: 0, y: 0, z: 0.24810791, w: 0.06311035}
+        - position: {x: 0.24810791, y: 0.06311035, z: 0}
+          tangent: {x: 0, y: 0, z: 0.21554565, w: 0.040359497}
+        - position: {x: 0.21554565, y: 0.040359497, z: 0}
+          tangent: {x: 1, y: 0, z: 0.24810791, w: 0.06311035}
+        - position: {x: 0.21554565, y: 0.040359497, z: 0}
+          tangent: {x: 3, y: 0, z: 0.24810791, w: 0.06311035}
+        - position: {x: 0.24810791, y: 0.06311035, z: 0}
+          tangent: {x: 0, y: 0, z: 0.6245117, w: 0.05206299}
+        - position: {x: 0.6245117, y: 0.05206299, z: 0}
+          tangent: {x: 0, y: 0, z: 0.24810791, w: 0.06311035}
+        - position: {x: 0.24810791, y: 0.06311035, z: 0}
+          tangent: {x: 1, y: 0, z: 0.6245117, w: 0.05206299}
+        - position: {x: 0.24810791, y: 0.06311035, z: 0}
+          tangent: {x: 3, y: 0, z: 0.6245117, w: 0.05206299}
+        - position: {x: 0.6245117, y: 0.05206299, z: 0}
+          tangent: {x: 0, y: 0, z: 0.62838745, w: 0.049591064}
+        - position: {x: 0.62838745, y: 0.049591064, z: 0}
+          tangent: {x: 0, y: 0, z: 0.6245117, w: 0.05206299}
+        - position: {x: 0.6245117, y: 0.05206299, z: 0}
+          tangent: {x: 1, y: 0, z: 0.62838745, w: 0.049591064}
+        - position: {x: 0.6245117, y: 0.05206299, z: 0}
+          tangent: {x: 3, y: 0, z: 0.62838745, w: 0.049591064}
+        - position: {x: 0.62838745, y: 0.049591064, z: 0}
+          tangent: {x: 0, y: 0, z: 0.63212585, w: 0.053329468}
+        - position: {x: 0.63212585, y: 0.053329468, z: 0}
+          tangent: {x: 0, y: 0, z: 0.62838745, w: 0.049591064}
+        - position: {x: 0.62838745, y: 0.049591064, z: 0}
+          tangent: {x: 1, y: 0, z: 0.63212585, w: 0.053329468}
+        - position: {x: 0.62838745, y: 0.049591064, z: 0}
+          tangent: {x: 3, y: 0, z: 0.63212585, w: 0.053329468}
+        - position: {x: 0.63212585, y: 0.053329468, z: 0}
+          tangent: {x: 0, y: 0, z: 0.6538696, w: 0.062438965}
+        - position: {x: 0.6538696, y: 0.062438965, z: 0}
+          tangent: {x: 0, y: 0, z: 0.63212585, w: 0.053329468}
+        - position: {x: 0.63212585, y: 0.053329468, z: 0}
+          tangent: {x: 1, y: 0, z: 0.6538696, w: 0.062438965}
+        - position: {x: 0.63212585, y: 0.053329468, z: 0}
+          tangent: {x: 3, y: 0, z: 0.6538696, w: 0.062438965}
+        - position: {x: 0.6538696, y: 0.062438965, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7806549, w: 0.072769165}
+        - position: {x: 1.7806549, y: 0.072769165, z: 0}
+          tangent: {x: 0, y: 0, z: 0.6538696, w: 0.062438965}
+        - position: {x: 0.6538696, y: 0.062438965, z: 0}
+          tangent: {x: 1, y: 0, z: 1.7806549, w: 0.072769165}
+        - position: {x: 0.6538696, y: 0.062438965, z: 0}
+          tangent: {x: 3, y: 0, z: 1.7806549, w: 0.072769165}
+        - position: {x: 1.7806549, y: 0.072769165, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7948608, w: 0.05870056}
+        - position: {x: 1.7948608, y: 0.05870056, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7806549, w: 0.072769165}
+        - position: {x: 1.7806549, y: 0.072769165, z: 0}
+          tangent: {x: 1, y: 0, z: 1.7948608, w: 0.05870056}
+        - position: {x: 1.7806549, y: 0.072769165, z: 0}
+          tangent: {x: 3, y: 0, z: 1.7948608, w: 0.05870056}
+        - position: {x: 1.7948608, y: 0.05870056, z: 0}
+          tangent: {x: 0, y: 0, z: 1.8029175, w: 0.062179565}
+        - position: {x: 1.8029175, y: 0.062179565, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7948608, w: 0.05870056}
+        - position: {x: 1.7948608, y: 0.05870056, z: 0}
+          tangent: {x: 1, y: 0, z: 1.8029175, w: 0.062179565}
+        - position: {x: 1.7948608, y: 0.05870056, z: 0}
+          tangent: {x: 3, y: 0, z: 1.8029175, w: 0.062179565}
+        - position: {x: 1.8029175, y: 0.062179565, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1187134, w: 0.07173157}
+        - position: {x: 2.1187134, y: 0.07173157, z: 0}
+          tangent: {x: 0, y: 0, z: 1.8029175, w: 0.062179565}
+        - position: {x: 1.8029175, y: 0.062179565, z: 0}
+          tangent: {x: 1, y: 0, z: 2.1187134, w: 0.07173157}
+        - position: {x: 1.8029175, y: 0.062179565, z: 0}
+          tangent: {x: 3, y: 0, z: 2.1187134, w: 0.07173157}
+        - position: {x: 2.1187134, y: 0.07173157, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1362, w: 0.10671997}
+        - position: {x: 2.1362, y: 0.10671997, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1187134, w: 0.07173157}
+        - position: {x: 2.1187134, y: 0.07173157, z: 0}
+          tangent: {x: 1, y: 0, z: 2.1362, w: 0.10671997}
+        - position: {x: 2.1187134, y: 0.07173157, z: 0}
+          tangent: {x: 3, y: 0, z: 2.1362, w: 0.10671997}
+        - position: {x: 2.1362, y: 0.10671997, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1362, w: 0.13769531}
+        - position: {x: 2.1362, y: 0.13769531, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1362, w: 0.10671997}
+        - position: {x: 2.1362, y: 0.10671997, z: 0}
+          tangent: {x: 1, y: 0, z: 2.1362, w: 0.13769531}
+        - position: {x: 2.1362, y: 0.10671997, z: 0}
+          tangent: {x: 3, y: 0, z: 2.1362, w: 0.13769531}
+        - position: {x: 2.1362, y: 0.13769531, z: 0}
+          tangent: {x: 0, y: 0, z: 2.125412, w: 0.14848328}
+        - position: {x: 2.125412, y: 0.14848328, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1362, w: 0.13769531}
+        - position: {x: 2.1362, y: 0.13769531, z: 0}
+          tangent: {x: 1, y: 0, z: 2.125412, w: 0.14848328}
+        - position: {x: 2.1362, y: 0.13769531, z: 0}
+          tangent: {x: 3, y: 0, z: 2.125412, w: 0.14848328}
+        - position: {x: 2.125412, y: 0.14848328, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1162872, w: 0.17027283}
+        - position: {x: 2.1162872, y: 0.17027283, z: 0}
+          tangent: {x: 0, y: 0, z: 2.125412, w: 0.14848328}
+        - position: {x: 2.125412, y: 0.14848328, z: 0}
+          tangent: {x: 1, y: 0, z: 2.1162872, w: 0.17027283}
+        - position: {x: 2.125412, y: 0.14848328, z: 0}
+          tangent: {x: 3, y: 0, z: 2.1162872, w: 0.17027283}
+        - position: {x: 2.1162872, y: 0.17027283, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1060486, w: 1.4815826}
+        - position: {x: 2.1060486, y: 1.4815826, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1162872, w: 0.17027283}
+        - position: {x: 2.1162872, y: 0.17027283, z: 0}
+          tangent: {x: 1, y: 0, z: 2.1060486, w: 1.4815826}
+        - position: {x: 2.1162872, y: 0.17027283, z: 0}
+          tangent: {x: 3, y: 0, z: 2.1060486, w: 1.4815826}
+        - position: {x: 2.1060486, y: 1.4815826, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1227264, w: 1.5048981}
+        - position: {x: 2.1227264, y: 1.5048981, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1060486, w: 1.4815826}
+        - position: {x: 2.1060486, y: 1.4815826, z: 0}
+          tangent: {x: 1, y: 0, z: 2.1227264, w: 1.5048981}
+        - position: {x: 2.1060486, y: 1.4815826, z: 0}
+          tangent: {x: 3, y: 0, z: 2.1227264, w: 1.5048981}
+        - position: {x: 2.1227264, y: 1.5048981, z: 0}
+          tangent: {x: 0, y: 0, z: 2.116272, w: 1.515274}
+        - position: {x: 2.116272, y: 1.515274, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1227264, w: 1.5048981}
+        - position: {x: 2.1227264, y: 1.5048981, z: 0}
+          tangent: {x: 1, y: 0, z: 2.116272, w: 1.515274}
+        - position: {x: 2.1227264, y: 1.5048981, z: 0}
+          tangent: {x: 3, y: 0, z: 2.116272, w: 1.515274}
+        - position: {x: 2.116272, y: 1.515274, z: 0}
+          tangent: {x: 0, y: 0, z: 2.106079, w: 3.55719}
+        - position: {x: 2.106079, y: 3.55719, z: 0}
+          tangent: {x: 0, y: 0, z: 2.116272, w: 1.515274}
+        - position: {x: 2.116272, y: 1.515274, z: 0}
+          tangent: {x: 1, y: 0, z: 2.106079, w: 3.55719}
+        - position: {x: 2.116272, y: 1.515274, z: 0}
+          tangent: {x: 3, y: 0, z: 2.106079, w: 3.55719}
+        - position: {x: 2.106079, y: 3.55719, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1362, w: 3.5874634}
+        - position: {x: 2.1362, y: 3.5874634, z: 0}
+          tangent: {x: 0, y: 0, z: 2.106079, w: 3.55719}
+        - position: {x: 2.106079, y: 3.55719, z: 0}
+          tangent: {x: 1, y: 0, z: 2.1362, w: 3.5874634}
+        - position: {x: 2.106079, y: 3.55719, z: 0}
+          tangent: {x: 3, y: 0, z: 2.1362, w: 3.5874634}
+        - position: {x: 2.1362, y: 3.5874634, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1362, w: 3.595459}
+        - position: {x: 2.1362, y: 3.595459, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1362, w: 3.5874634}
+        - position: {x: 2.1362, y: 3.5874634, z: 0}
+          tangent: {x: 1, y: 0, z: 2.1362, w: 3.595459}
+        - position: {x: 2.1362, y: 3.5874634, z: 0}
+          tangent: {x: 3, y: 0, z: 2.1362, w: 3.595459}
+        - position: {x: 2.1362, y: 3.595459, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1346436, w: 3.5962372}
+        - position: {x: 2.1346436, y: 3.5962372, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1362, w: 3.595459}
+        - position: {x: 2.1362, y: 3.595459, z: 0}
+          tangent: {x: 1, y: 0, z: 2.1346436, w: 3.5962372}
+        - position: {x: 2.1362, y: 3.595459, z: 0}
+          tangent: {x: 3, y: 0, z: 2.1346436, w: 3.5962372}
+        - position: {x: 2.1346436, y: 3.5962372, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1168213, w: 3.6239471}
+        - position: {x: 2.1168213, y: 3.6239471, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1346436, w: 3.5962372}
+        - position: {x: 2.1346436, y: 3.5962372, z: 0}
+          tangent: {x: 1, y: 0, z: 2.1168213, w: 3.6239471}
+        - position: {x: 2.1346436, y: 3.5962372, z: 0}
+          tangent: {x: 3, y: 0, z: 2.1168213, w: 3.6239471}
+        - position: {x: 2.1168213, y: 3.6239471, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1074524, w: 3.8863525}
+        - position: {x: 2.1074524, y: 3.8863525, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1168213, w: 3.6239471}
+        - position: {x: 2.1168213, y: 3.6239471, z: 0}
+          tangent: {x: 1, y: 0, z: 2.1074524, w: 3.8863525}
+        - position: {x: 2.1168213, y: 3.6239471, z: 0}
+          tangent: {x: 3, y: 0, z: 2.1074524, w: 3.8863525}
+        - position: {x: 2.1074524, y: 3.8863525, z: 0}
+          tangent: {x: 0, y: 0, z: 1.8544617, w: 3.9134674}
+        - position: {x: 1.8544617, y: 3.9134674, z: 0}
+          tangent: {x: 0, y: 0, z: 2.1074524, w: 3.8863525}
+        - position: {x: 2.1074524, y: 3.8863525, z: 0}
+          tangent: {x: 1, y: 0, z: 1.8544617, w: 3.9134674}
+        - position: {x: 2.1074524, y: 3.8863525, z: 0}
+          tangent: {x: 3, y: 0, z: 1.8544617, w: 3.9134674}
+        - position: {x: 1.8544617, y: 3.9134674, z: 0}
+          tangent: {x: 0, y: 0, z: 1.844162, w: 3.9164886}
+        - position: {x: 1.844162, y: 3.9164886, z: 0}
+          tangent: {x: 0, y: 0, z: 1.8544617, w: 3.9134674}
+        - position: {x: 1.8544617, y: 3.9134674, z: 0}
+          tangent: {x: 1, y: 0, z: 1.844162, w: 3.9164886}
+        - position: {x: 1.8544617, y: 3.9134674, z: 0}
+          tangent: {x: 3, y: 0, z: 1.844162, w: 3.9164886}
+        - position: {x: 1.844162, y: 3.9164886, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7813873, w: 3.947876}
+        - position: {x: 1.7813873, y: 3.947876, z: 0}
+          tangent: {x: 0, y: 0, z: 1.844162, w: 3.9164886}
+        - position: {x: 1.844162, y: 3.9164886, z: 0}
+          tangent: {x: 1, y: 0, z: 1.7813873, w: 3.947876}
+        - position: {x: 1.844162, y: 3.9164886, z: 0}
+          tangent: {x: 3, y: 0, z: 1.7813873, w: 3.947876}
+        - position: {x: 1.7813873, y: 3.947876, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7635193, w: 3.9838562}
+        - position: {x: 1.7635193, y: 3.9838562, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7813873, w: 3.947876}
+        - position: {x: 1.7813873, y: 3.947876, z: 0}
+          tangent: {x: 1, y: 0, z: 1.7635193, w: 3.9838562}
+        - position: {x: 1.7813873, y: 3.947876, z: 0}
+          tangent: {x: 3, y: 0, z: 1.7635193, w: 3.9838562}
+        - position: {x: 1.7635193, y: 3.9838562, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7966461, w: 4.160568}
+        - position: {x: 1.7966461, y: 4.160568, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7635193, w: 3.9838562}
+        - position: {x: 1.7635193, y: 3.9838562, z: 0}
+          tangent: {x: 1, y: 0, z: 1.7966461, w: 4.160568}
+        - position: {x: 1.7635193, y: 3.9838562, z: 0}
+          tangent: {x: 3, y: 0, z: 1.7966461, w: 4.160568}
+        - position: {x: 1.7966461, y: 4.160568, z: 0}
+          tangent: {x: 0, y: 0, z: 1.8062744, w: 4.2761536}
+        - position: {x: 1.8062744, y: 4.2761536, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7966461, w: 4.160568}
+        - position: {x: 1.7966461, y: 4.160568, z: 0}
+          tangent: {x: 1, y: 0, z: 1.8062744, w: 4.2761536}
+        - position: {x: 1.7966461, y: 4.160568, z: 0}
+          tangent: {x: 3, y: 0, z: 1.8062744, w: 4.2761536}
+        - position: {x: 1.8062744, y: 4.2761536, z: 0}
+          tangent: {x: 0, y: 0, z: 1.8151398, w: 4.524536}
+        - position: {x: 1.8151398, y: 4.524536, z: 0}
+          tangent: {x: 0, y: 0, z: 1.8062744, w: 4.2761536}
+        - position: {x: 1.8062744, y: 4.2761536, z: 0}
+          tangent: {x: 1, y: 0, z: 1.8151398, w: 4.524536}
+        - position: {x: 1.8062744, y: 4.2761536, z: 0}
+          tangent: {x: 3, y: 0, z: 1.8151398, w: 4.524536}
+        - position: {x: 1.8151398, y: 4.524536, z: 0}
+          tangent: {x: 0, y: 0, z: 1.77771, w: 4.554474}
+        - position: {x: 1.77771, y: 4.554474, z: 0}
+          tangent: {x: 0, y: 0, z: 1.8151398, w: 4.524536}
+        - position: {x: 1.8151398, y: 4.524536, z: 0}
+          tangent: {x: 1, y: 0, z: 1.77771, w: 4.554474}
+        - position: {x: 1.8151398, y: 4.524536, z: 0}
+          tangent: {x: 3, y: 0, z: 1.77771, w: 4.554474}
+        - position: {x: 1.77771, y: 4.554474, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7658386, w: 4.580017}
+        - position: {x: 1.7658386, y: 4.580017, z: 0}
+          tangent: {x: 0, y: 0, z: 1.77771, w: 4.554474}
+        - position: {x: 1.77771, y: 4.554474, z: 0}
+          tangent: {x: 1, y: 0, z: 1.7658386, w: 4.580017}
+        - position: {x: 1.77771, y: 4.554474, z: 0}
+          tangent: {x: 3, y: 0, z: 1.7658386, w: 4.580017}
+        - position: {x: 1.7658386, y: 4.580017, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7766418, w: 5.000702}
+        - position: {x: 1.7766418, y: 5.000702, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7658386, w: 4.580017}
+        - position: {x: 1.7658386, y: 4.580017, z: 0}
+          tangent: {x: 1, y: 0, z: 1.7766418, w: 5.000702}
+        - position: {x: 1.7658386, y: 4.580017, z: 0}
+          tangent: {x: 3, y: 0, z: 1.7766418, w: 5.000702}
+        - position: {x: 1.7766418, y: 5.000702, z: 0}
+          tangent: {x: 0, y: 0, z: 1.778595, w: 5.003784}
+        - position: {x: 1.778595, y: 5.003784, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7766418, w: 5.000702}
+        - position: {x: 1.7766418, y: 5.000702, z: 0}
+          tangent: {x: 1, y: 0, z: 1.778595, w: 5.003784}
+        - position: {x: 1.7766418, y: 5.000702, z: 0}
+          tangent: {x: 3, y: 0, z: 1.778595, w: 5.003784}
+        - position: {x: 1.778595, y: 5.003784, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7781372, w: 5.0041504}
+        - position: {x: 1.7781372, y: 5.0041504, z: 0}
+          tangent: {x: 0, y: 0, z: 1.778595, w: 5.003784}
+        - position: {x: 1.778595, y: 5.003784, z: 0}
+          tangent: {x: 1, y: 0, z: 1.7781372, w: 5.0041504}
+        - position: {x: 1.778595, y: 5.003784, z: 0}
+          tangent: {x: 3, y: 0, z: 1.7781372, w: 5.0041504}
+        - position: {x: 1.7781372, y: 5.0041504, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7663116, w: 5.028473}
+        - position: {x: 1.7663116, y: 5.028473, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7781372, w: 5.0041504}
+        - position: {x: 1.7781372, y: 5.0041504, z: 0}
+          tangent: {x: 1, y: 0, z: 1.7663116, w: 5.028473}
+        - position: {x: 1.7781372, y: 5.0041504, z: 0}
+          tangent: {x: 3, y: 0, z: 1.7663116, w: 5.028473}
+        - position: {x: 1.7663116, y: 5.028473, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7566528, w: 6.0725555}
+        - position: {x: 1.7566528, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7663116, w: 5.028473}
+        - position: {x: 1.7663116, y: 5.028473, z: 0}
+          tangent: {x: 1, y: 0, z: 1.7566528, w: 6.0725555}
+        - position: {x: 1.7663116, y: 5.028473, z: 0}
+          tangent: {x: 3, y: 0, z: 1.7566528, w: 6.0725555}
+        - position: {x: 1.7566528, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: 1.3510284, w: 6.0725555}
+        - position: {x: 1.3510284, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: 1.7566528, w: 6.0725555}
+        - position: {x: 1.7566528, y: 6.0725555, z: 0}
+          tangent: {x: 1, y: 0, z: 1.3510284, w: 6.0725555}
+        - position: {x: 1.7566528, y: 6.0725555, z: 0}
+          tangent: {x: 3, y: 0, z: 1.3510284, w: 6.0725555}
+        - position: {x: 1.3510284, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: 1.3249207, w: 6.0464325}
+        - position: {x: 1.3249207, y: 6.0464325, z: 0}
+          tangent: {x: 0, y: 0, z: 1.3510284, w: 6.0725555}
+        - position: {x: 1.3510284, y: 6.0725555, z: 0}
+          tangent: {x: 1, y: 0, z: 1.3249207, w: 6.0464325}
+        - position: {x: 1.3510284, y: 6.0725555, z: 0}
+          tangent: {x: 3, y: 0, z: 1.3249207, w: 6.0464325}
+        - position: {x: 1.3249207, y: 6.0464325, z: 0}
+          tangent: {x: 0, y: 0, z: 1.2866821, w: 6.040222}
+        - position: {x: 1.2866821, y: 6.040222, z: 0}
+          tangent: {x: 0, y: 0, z: 1.3249207, w: 6.0464325}
+        - position: {x: 1.3249207, y: 6.0464325, z: 0}
+          tangent: {x: 1, y: 0, z: 1.2866821, w: 6.040222}
+        - position: {x: 1.3249207, y: 6.0464325, z: 0}
+          tangent: {x: 3, y: 0, z: 1.2866821, w: 6.040222}
+        - position: {x: 1.2866821, y: 6.040222, z: 0}
+          tangent: {x: 0, y: 0, z: 1.2220154, w: 6.0725555}
+        - position: {x: 1.2220154, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: 1.2866821, w: 6.040222}
+        - position: {x: 1.2866821, y: 6.040222, z: 0}
+          tangent: {x: 1, y: 0, z: 1.2220154, w: 6.0725555}
+        - position: {x: 1.2866821, y: 6.040222, z: 0}
+          tangent: {x: 3, y: 0, z: 1.2220154, w: 6.0725555}
+        - position: {x: 1.2220154, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: 0.6494446, w: 6.0725555}
+        - position: {x: 0.6494446, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: 1.2220154, w: 6.0725555}
+        - position: {x: 1.2220154, y: 6.0725555, z: 0}
+          tangent: {x: 1, y: 0, z: 0.6494446, w: 6.0725555}
+        - position: {x: 1.2220154, y: 6.0725555, z: 0}
+          tangent: {x: 3, y: 0, z: 0.6494446, w: 6.0725555}
+        - position: {x: 0.6494446, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: 0.6470337, w: 6.065323}
+        - position: {x: 0.6470337, y: 6.065323, z: 0}
+          tangent: {x: 0, y: 0, z: 0.6494446, w: 6.0725555}
+        - position: {x: 0.6494446, y: 6.0725555, z: 0}
+          tangent: {x: 1, y: 0, z: 0.6470337, w: 6.065323}
+        - position: {x: 0.6494446, y: 6.0725555, z: 0}
+          tangent: {x: 3, y: 0, z: 0.6470337, w: 6.065323}
+        - position: {x: 0.6470337, y: 6.065323, z: 0}
+          tangent: {x: 0, y: 0, z: 0.61587524, w: 6.042694}
+        - position: {x: 0.61587524, y: 6.042694, z: 0}
+          tangent: {x: 0, y: 0, z: 0.6470337, w: 6.065323}
+        - position: {x: 0.6470337, y: 6.065323, z: 0}
+          tangent: {x: 1, y: 0, z: 0.61587524, w: 6.042694}
+        - position: {x: 0.6470337, y: 6.065323, z: 0}
+          tangent: {x: 3, y: 0, z: 0.61587524, w: 6.042694}
+        - position: {x: 0.61587524, y: 6.042694, z: 0}
+          tangent: {x: 0, y: 0, z: -0.81051636, w: 6.032425}
+        - position: {x: -0.81051636, y: 6.032425, z: 0}
+          tangent: {x: 0, y: 0, z: 0.61587524, w: 6.042694}
+        - position: {x: 0.61587524, y: 6.042694, z: 0}
+          tangent: {x: 1, y: 0, z: -0.81051636, w: 6.032425}
+        - position: {x: 0.61587524, y: 6.042694, z: 0}
+          tangent: {x: 3, y: 0, z: -0.81051636, w: 6.032425}
+        - position: {x: -0.81051636, y: 6.032425, z: 0}
+          tangent: {x: 0, y: 0, z: -0.83706665, w: 6.048706}
+        - position: {x: -0.83706665, y: 6.048706, z: 0}
+          tangent: {x: 0, y: 0, z: -0.81051636, w: 6.032425}
+        - position: {x: -0.81051636, y: 6.032425, z: 0}
+          tangent: {x: 1, y: 0, z: -0.83706665, w: 6.048706}
+        - position: {x: -0.81051636, y: 6.032425, z: 0}
+          tangent: {x: 3, y: 0, z: -0.83706665, w: 6.048706}
+        - position: {x: -0.83706665, y: 6.048706, z: 0}
+          tangent: {x: 0, y: 0, z: -0.85713196, w: 6.0402527}
+        - position: {x: -0.85713196, y: 6.0402527, z: 0}
+          tangent: {x: 0, y: 0, z: -0.83706665, w: 6.048706}
+        - position: {x: -0.83706665, y: 6.048706, z: 0}
+          tangent: {x: 1, y: 0, z: -0.85713196, w: 6.0402527}
+        - position: {x: -0.83706665, y: 6.048706, z: 0}
+          tangent: {x: 3, y: 0, z: -0.85713196, w: 6.0402527}
+        - position: {x: -0.85713196, y: 6.0402527, z: 0}
+          tangent: {x: 0, y: 0, z: -1.0294037, w: 6.0725555}
+        - position: {x: -1.0294037, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: -0.85713196, w: 6.0402527}
+        - position: {x: -0.85713196, y: 6.0402527, z: 0}
+          tangent: {x: 1, y: 0, z: -1.0294037, w: 6.0725555}
+        - position: {x: -0.85713196, y: 6.0402527, z: 0}
+          tangent: {x: 3, y: 0, z: -1.0294037, w: 6.0725555}
+        - position: {x: -1.0294037, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: -1.1089478, w: 6.0725555}
+        - position: {x: -1.1089478, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: -1.0294037, w: 6.0725555}
+        - position: {x: -1.0294037, y: 6.0725555, z: 0}
+          tangent: {x: 1, y: 0, z: -1.1089478, w: 6.0725555}
+        - position: {x: -1.0294037, y: 6.0725555, z: 0}
+          tangent: {x: 3, y: 0, z: -1.1089478, w: 6.0725555}
+        - position: {x: -1.1089478, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: -1.1318665, w: 6.0496216}
+        - position: {x: -1.1318665, y: 6.0496216, z: 0}
+          tangent: {x: 0, y: 0, z: -1.1089478, w: 6.0725555}
+        - position: {x: -1.1089478, y: 6.0725555, z: 0}
+          tangent: {x: 1, y: 0, z: -1.1318665, w: 6.0496216}
+        - position: {x: -1.1089478, y: 6.0725555, z: 0}
+          tangent: {x: 3, y: 0, z: -1.1318665, w: 6.0496216}
+        - position: {x: -1.1318665, y: 6.0496216, z: 0}
+          tangent: {x: 0, y: 0, z: -1.1602478, w: 6.040848}
+        - position: {x: -1.1602478, y: 6.040848, z: 0}
+          tangent: {x: 0, y: 0, z: -1.1318665, w: 6.0496216}
+        - position: {x: -1.1318665, y: 6.0496216, z: 0}
+          tangent: {x: 1, y: 0, z: -1.1602478, w: 6.040848}
+        - position: {x: -1.1318665, y: 6.0496216, z: 0}
+          tangent: {x: 3, y: 0, z: -1.1602478, w: 6.040848}
+        - position: {x: -1.1602478, y: 6.040848, z: 0}
+          tangent: {x: 0, y: 0, z: -1.3294067, w: 6.0725555}
+        - position: {x: -1.3294067, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: -1.1602478, w: 6.040848}
+        - position: {x: -1.1602478, y: 6.040848, z: 0}
+          tangent: {x: 1, y: 0, z: -1.3294067, w: 6.0725555}
+        - position: {x: -1.1602478, y: 6.040848, z: 0}
+          tangent: {x: 3, y: 0, z: -1.3294067, w: 6.0725555}
+        - position: {x: -1.3294067, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: -1.4089508, w: 6.0725555}
+        - position: {x: -1.4089508, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: -1.3294067, w: 6.0725555}
+        - position: {x: -1.3294067, y: 6.0725555, z: 0}
+          tangent: {x: 1, y: 0, z: -1.4089508, w: 6.0725555}
+        - position: {x: -1.3294067, y: 6.0725555, z: 0}
+          tangent: {x: 3, y: 0, z: -1.4089508, w: 6.0725555}
+        - position: {x: -1.4089508, y: 6.0725555, z: 0}
+          tangent: {x: 0, y: 0, z: -1.4294281, w: 6.052063}
+        - position: {x: -1.4294281, y: 6.052063, z: 0}
+          tangent: {x: 0, y: 0, z: -1.4089508, w: 6.0725555}
+        - position: {x: -1.4089508, y: 6.0725555, z: 0}
+          tangent: {x: 1, y: 0, z: -1.4294281, w: 6.052063}
+        - position: {x: -1.4089508, y: 6.0725555, z: 0}
+          tangent: {x: 3, y: 0, z: -1.4294281, w: 6.052063}
+        - position: {x: -1.4294281, y: 6.052063, z: 0}
+          tangent: {x: 0, y: 0, z: -1.4503326, w: 6.042984}
+        - position: {x: -1.4503326, y: 6.042984, z: 0}
+          tangent: {x: 0, y: 0, z: -1.4294281, w: 6.052063}
+        - position: {x: -1.4294281, y: 6.052063, z: 0}
+          tangent: {x: 1, y: 0, z: -1.4503326, w: 6.042984}
+        - position: {x: -1.4294281, y: 6.052063, z: 0}
+          tangent: {x: 3, y: 0, z: -1.4503326, w: 6.042984}
+        - position: {x: -1.4503326, y: 6.042984, z: 0}
+          tangent: {x: 0, y: 0, z: -1.752243, w: 6.0325623}
+        - position: {x: -1.752243, y: 6.0325623, z: 0}
+          tangent: {x: 0, y: 0, z: -1.4503326, w: 6.042984}
+        - position: {x: -1.4503326, y: 6.042984, z: 0}
+          tangent: {x: 1, y: 0, z: -1.752243, w: 6.0325623}
+        - position: {x: -1.4503326, y: 6.042984, z: 0}
+          tangent: {x: 3, y: 0, z: -1.752243, w: 6.0325623}
+        - position: {x: -1.752243, y: 6.0325623, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7532806, w: 6.032547}
+        - position: {x: -1.7532806, y: 6.032547, z: 0}
+          tangent: {x: 0, y: 0, z: -1.752243, w: 6.0325623}
+        - position: {x: -1.752243, y: 6.0325623, z: 0}
+          tangent: {x: 1, y: 0, z: -1.7532806, w: 6.032547}
+        - position: {x: -1.752243, y: 6.0325623, z: 0}
+          tangent: {x: 3, y: 0, z: -1.7532806, w: 6.032547}
+        - position: {x: -1.7532806, y: 6.032547, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7836151, w: 6.032547}
+        - position: {x: -1.7836151, y: 6.032547, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7532806, w: 6.032547}
+        - position: {x: -1.7532806, y: 6.032547, z: 0}
+          tangent: {x: 1, y: 0, z: -1.7836151, w: 6.032547}
+        - position: {x: -1.7532806, y: 6.032547, z: 0}
+          tangent: {x: 3, y: 0, z: -1.7836151, w: 6.032547}
+        - position: {x: -1.7836151, y: 6.032547, z: 0}
+          tangent: {x: 0, y: 0, z: -1.8089447, w: 5.971039}
+        - position: {x: -1.8089447, y: 5.971039, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7836151, w: 6.032547}
+        - position: {x: -1.7836151, y: 6.032547, z: 0}
+          tangent: {x: 1, y: 0, z: -1.8089447, w: 5.971039}
+        - position: {x: -1.7836151, y: 6.032547, z: 0}
+          tangent: {x: 3, y: 0, z: -1.8089447, w: 5.971039}
+        - position: {x: -1.8089447, y: 5.971039, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7832336, w: 5.9673767}
+        - position: {x: -1.7832336, y: 5.9673767, z: 0}
+          tangent: {x: 0, y: 0, z: -1.8089447, w: 5.971039}
+        - position: {x: -1.8089447, y: 5.971039, z: 0}
+          tangent: {x: 1, y: 0, z: -1.7832336, w: 5.9673767}
+        - position: {x: -1.8089447, y: 5.971039, z: 0}
+          tangent: {x: 3, y: 0, z: -1.7832336, w: 5.9673767}
+        - position: {x: -1.7832336, y: 5.9673767, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7557068, w: 5.9087067}
+        - position: {x: -1.7557068, y: 5.9087067, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7832336, w: 5.9673767}
+        - position: {x: -1.7832336, y: 5.9673767, z: 0}
+          tangent: {x: 1, y: 0, z: -1.7557068, w: 5.9087067}
+        - position: {x: -1.7832336, y: 5.9673767, z: 0}
+          tangent: {x: 3, y: 0, z: -1.7557068, w: 5.9087067}
+        - position: {x: -1.7557068, y: 5.9087067, z: 0}
+          tangent: {x: 0, y: 0, z: -1.8342896, w: 5.7809906}
+        - position: {x: -1.8342896, y: 5.7809906, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7557068, w: 5.9087067}
+        - position: {x: -1.7557068, y: 5.9087067, z: 0}
+          tangent: {x: 1, y: 0, z: -1.8342896, w: 5.7809906}
+        - position: {x: -1.7557068, y: 5.9087067, z: 0}
+          tangent: {x: 3, y: 0, z: -1.8342896, w: 5.7809906}
+        - position: {x: -1.8342896, y: 5.7809906, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7964935, w: 5.712967}
+        - position: {x: -1.7964935, y: 5.712967, z: 0}
+          tangent: {x: 0, y: 0, z: -1.8342896, w: 5.7809906}
+        - position: {x: -1.8342896, y: 5.7809906, z: 0}
+          tangent: {x: 1, y: 0, z: -1.7964935, w: 5.712967}
+        - position: {x: -1.8342896, y: 5.7809906, z: 0}
+          tangent: {x: 3, y: 0, z: -1.7964935, w: 5.712967}
+        - position: {x: -1.7964935, y: 5.712967, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7929688, w: 5.6932983}
+        - position: {x: -1.7929688, y: 5.6932983, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7964935, w: 5.712967}
+        - position: {x: -1.7964935, y: 5.712967, z: 0}
+          tangent: {x: 1, y: 0, z: -1.7929688, w: 5.6932983}
+        - position: {x: -1.7964935, y: 5.712967, z: 0}
+          tangent: {x: 3, y: 0, z: -1.7929688, w: 5.6932983}
+        - position: {x: -1.7929688, y: 5.6932983, z: 0}
+          tangent: {x: 0, y: 0, z: -1.8092194, w: 5.587723}
+        - position: {x: -1.8092194, y: 5.587723, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7929688, w: 5.6932983}
+        - position: {x: -1.7929688, y: 5.6932983, z: 0}
+          tangent: {x: 1, y: 0, z: -1.8092194, w: 5.587723}
+        - position: {x: -1.7929688, y: 5.6932983, z: 0}
+          tangent: {x: 3, y: 0, z: -1.8092194, w: 5.587723}
+        - position: {x: -1.8092194, y: 5.587723, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7715912, w: 5.5576324}
+        - position: {x: -1.7715912, y: 5.5576324, z: 0}
+          tangent: {x: 0, y: 0, z: -1.8092194, w: 5.587723}
+        - position: {x: -1.8092194, y: 5.587723, z: 0}
+          tangent: {x: 1, y: 0, z: -1.7715912, w: 5.5576324}
+        - position: {x: -1.8092194, y: 5.587723, z: 0}
+          tangent: {x: 3, y: 0, z: -1.7715912, w: 5.5576324}
+        - position: {x: -1.7715912, y: 5.5576324, z: 0}
+          tangent: {x: 0, y: 0, z: -1.76091, w: 5.521469}
+        - position: {x: -1.76091, y: 5.521469, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7715912, w: 5.5576324}
+        - position: {x: -1.7715912, y: 5.5576324, z: 0}
+          tangent: {x: 1, y: 0, z: -1.76091, w: 5.521469}
+        - position: {x: -1.7715912, y: 5.5576324, z: 0}
+          tangent: {x: 3, y: 0, z: -1.76091, w: 5.521469}
+        - position: {x: -1.76091, y: 5.521469, z: 0}
+          tangent: {x: 0, y: 0, z: -1.8143005, w: 5.361328}
+        - position: {x: -1.8143005, y: 5.361328, z: 0}
+          tangent: {x: 0, y: 0, z: -1.76091, w: 5.521469}
+        - position: {x: -1.76091, y: 5.521469, z: 0}
+          tangent: {x: 1, y: 0, z: -1.8143005, w: 5.361328}
+        - position: {x: -1.76091, y: 5.521469, z: 0}
+          tangent: {x: 3, y: 0, z: -1.8143005, w: 5.361328}
+        - position: {x: -1.8143005, y: 5.361328, z: 0}
+          tangent: {x: 0, y: 0, z: -1.8214722, w: 5.2250214}
+        - position: {x: -1.8214722, y: 5.2250214, z: 0}
+          tangent: {x: 0, y: 0, z: -1.8143005, w: 5.361328}
+        - position: {x: -1.8143005, y: 5.361328, z: 0}
+          tangent: {x: 1, y: 0, z: -1.8214722, w: 5.2250214}
+        - position: {x: -1.8143005, y: 5.361328, z: 0}
+          tangent: {x: 3, y: 0, z: -1.8214722, w: 5.2250214}
+        - position: {x: -1.8214722, y: 5.2250214, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7788391, w: 5.2108154}
+        - position: {x: -1.7788391, y: 5.2108154, z: 0}
+          tangent: {x: 0, y: 0, z: -1.8214722, w: 5.2250214}
+        - position: {x: -1.8214722, y: 5.2250214, z: 0}
+          tangent: {x: 1, y: 0, z: -1.7788391, w: 5.2108154}
+        - position: {x: -1.8214722, y: 5.2250214, z: 0}
+          tangent: {x: 3, y: 0, z: -1.7788391, w: 5.2108154}
+        - position: {x: -1.7788391, y: 5.2108154, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7578735, w: 5.1602173}
+        - position: {x: -1.7578735, y: 5.1602173, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7788391, w: 5.2108154}
+        - position: {x: -1.7788391, y: 5.2108154, z: 0}
+          tangent: {x: 1, y: 0, z: -1.7578735, w: 5.1602173}
+        - position: {x: -1.7788391, y: 5.2108154, z: 0}
+          tangent: {x: 3, y: 0, z: -1.7578735, w: 5.1602173}
+        - position: {x: -1.7578735, y: 5.1602173, z: 0}
+          tangent: {x: 0, y: 0, z: -1.8144073, w: 5.0471344}
+        - position: {x: -1.8144073, y: 5.0471344, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7578735, w: 5.1602173}
+        - position: {x: -1.7578735, y: 5.1602173, z: 0}
+          tangent: {x: 1, y: 0, z: -1.8144073, w: 5.0471344}
+        - position: {x: -1.7578735, y: 5.1602173, z: 0}
+          tangent: {x: 3, y: 0, z: -1.8144073, w: 5.0471344}
+        - position: {x: -1.8144073, y: 5.0471344, z: 0}
+          tangent: {x: 0, y: 0, z: -1.8218842, w: 4.8751526}
+        - position: {x: -1.8218842, y: 4.8751526, z: 0}
+          tangent: {x: 0, y: 0, z: -1.8144073, w: 5.0471344}
+        - position: {x: -1.8144073, y: 5.0471344, z: 0}
+          tangent: {x: 1, y: 0, z: -1.8218842, w: 4.8751526}
+        - position: {x: -1.8144073, y: 5.0471344, z: 0}
+          tangent: {x: 3, y: 0, z: -1.8218842, w: 4.8751526}
+        - position: {x: -1.8218842, y: 4.8751526, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7850037, w: 4.862854}
+        - position: {x: -1.7850037, y: 4.862854, z: 0}
+          tangent: {x: 0, y: 0, z: -1.8218842, w: 4.8751526}
+        - position: {x: -1.8218842, y: 4.8751526, z: 0}
+          tangent: {x: 1, y: 0, z: -1.7850037, w: 4.862854}
+        - position: {x: -1.8218842, y: 4.8751526, z: 0}
+          tangent: {x: 3, y: 0, z: -1.7850037, w: 4.862854}
+        - position: {x: -1.7850037, y: 4.862854, z: 0}
+          tangent: {x: 0, y: 0, z: -1.762146, w: 4.8279114}
+        - position: {x: -1.762146, y: 4.8279114, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7850037, w: 4.862854}
+        - position: {x: -1.7850037, y: 4.862854, z: 0}
+          tangent: {x: 1, y: 0, z: -1.762146, w: 4.8279114}
+        - position: {x: -1.7850037, y: 4.862854, z: 0}
+          tangent: {x: 3, y: 0, z: -1.762146, w: 4.8279114}
+        - position: {x: -1.762146, y: 4.8279114, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7846527, w: 4.580368}
+        - position: {x: -1.7846527, y: 4.580368, z: 0}
+          tangent: {x: 0, y: 0, z: -1.762146, w: 4.8279114}
+        - position: {x: -1.762146, y: 4.8279114, z: 0}
+          tangent: {x: 1, y: 0, z: -1.7846527, w: 4.580368}
+        - position: {x: -1.762146, y: 4.8279114, z: 0}
+          tangent: {x: 3, y: 0, z: -1.7846527, w: 4.580368}
+        - position: {x: -1.7846527, y: 4.580368, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7888641, w: 4.5674744}
+        - position: {x: -1.7888641, y: 4.5674744, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7846527, w: 4.580368}
+        - position: {x: -1.7846527, y: 4.580368, z: 0}
+          tangent: {x: 1, y: 0, z: -1.7888641, w: 4.5674744}
+        - position: {x: -1.7846527, y: 4.580368, z: 0}
+          tangent: {x: 3, y: 0, z: -1.7888641, w: 4.5674744}
+        - position: {x: -1.7888641, y: 4.5674744, z: 0}
+          tangent: {x: 0, y: 0, z: -1.813797, w: 4.5259247}
+        - position: {x: -1.813797, y: 4.5259247, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7888641, w: 4.5674744}
+        - position: {x: -1.7888641, y: 4.5674744, z: 0}
+          tangent: {x: 1, y: 0, z: -1.813797, w: 4.5259247}
+        - position: {x: -1.7888641, y: 4.5674744, z: 0}
+          tangent: {x: 3, y: 0, z: -1.813797, w: 4.5259247}
+        - position: {x: -1.813797, y: 4.5259247, z: 0}
+          tangent: {x: 0, y: 0, z: -1.813797, w: 4.523178}
+        - position: {x: -1.813797, y: 4.523178, z: 0}
+          tangent: {x: 0, y: 0, z: -1.813797, w: 4.5259247}
+        - position: {x: -1.813797, y: 4.5259247, z: 0}
+          tangent: {x: 1, y: 0, z: -1.813797, w: 4.523178}
+        - position: {x: -1.813797, y: 4.5259247, z: 0}
+          tangent: {x: 3, y: 0, z: -1.813797, w: 4.523178}
+        - position: {x: -1.813797, y: 4.523178, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7752075, w: 4.5077515}
+        - position: {x: -1.7752075, y: 4.5077515, z: 0}
+          tangent: {x: 0, y: 0, z: -1.813797, w: 4.523178}
+        - position: {x: -1.813797, y: 4.523178, z: 0}
+          tangent: {x: 1, y: 0, z: -1.7752075, w: 4.5077515}
+        - position: {x: -1.813797, y: 4.523178, z: 0}
+          tangent: {x: 3, y: 0, z: -1.7752075, w: 4.5077515}
+        - position: {x: -1.7752075, y: 4.5077515, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7580261, w: 4.4537506}
+        - position: {x: -1.7580261, y: 4.4537506, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7752075, w: 4.5077515}
+        - position: {x: -1.7752075, y: 4.5077515, z: 0}
+          tangent: {x: 1, y: 0, z: -1.7580261, w: 4.4537506}
+        - position: {x: -1.7752075, y: 4.5077515, z: 0}
+          tangent: {x: 3, y: 0, z: -1.7580261, w: 4.4537506}
+        - position: {x: -1.7580261, y: 4.4537506, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1051483, w: 3.917282}
+        - position: {x: -2.1051483, y: 3.917282, z: 0}
+          tangent: {x: 0, y: 0, z: -1.7580261, w: 4.4537506}
+        - position: {x: -1.7580261, y: 4.4537506, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1051483, w: 3.917282}
+        - position: {x: -1.7580261, y: 4.4537506, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1051483, w: 3.917282}
+        - position: {x: -2.1051483, y: 3.917282, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1091309, w: 3.9123535}
+        - position: {x: -2.1091309, y: 3.9123535, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1051483, w: 3.917282}
+        - position: {x: -2.1051483, y: 3.917282, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1091309, w: 3.9123535}
+        - position: {x: -2.1051483, y: 3.917282, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1091309, w: 3.9123535}
+        - position: {x: -2.1091309, y: 3.9123535, z: 0}
+          tangent: {x: 0, y: 0, z: -2.151352, w: 3.8701477}
+        - position: {x: -2.151352, y: 3.8701477, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1091309, w: 3.9123535}
+        - position: {x: -2.1091309, y: 3.9123535, z: 0}
+          tangent: {x: 1, y: 0, z: -2.151352, w: 3.8701477}
+        - position: {x: -2.1091309, y: 3.9123535, z: 0}
+          tangent: {x: 3, y: 0, z: -2.151352, w: 3.8701477}
+        - position: {x: -2.151352, y: 3.8701477, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1537933, w: 3.8628082}
+        - position: {x: -2.1537933, y: 3.8628082, z: 0}
+          tangent: {x: 0, y: 0, z: -2.151352, w: 3.8701477}
+        - position: {x: -2.151352, y: 3.8701477, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1537933, w: 3.8628082}
+        - position: {x: -2.151352, y: 3.8701477, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1537933, w: 3.8628082}
+        - position: {x: -2.1537933, y: 3.8628082, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1537933, w: 3.563263}
+        - position: {x: -2.1537933, y: 3.563263, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1537933, w: 3.8628082}
+        - position: {x: -2.1537933, y: 3.8628082, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1537933, w: 3.563263}
+        - position: {x: -2.1537933, y: 3.8628082, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1537933, w: 3.563263}
+        - position: {x: -2.1537933, y: 3.563263, z: 0}
+          tangent: {x: 0, y: 0, z: -2.174652, w: 3.5469818}
+        - position: {x: -2.174652, y: 3.5469818, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1537933, w: 3.563263}
+        - position: {x: -2.1537933, y: 3.563263, z: 0}
+          tangent: {x: 1, y: 0, z: -2.174652, w: 3.5469818}
+        - position: {x: -2.1537933, y: 3.563263, z: 0}
+          tangent: {x: 3, y: 0, z: -2.174652, w: 3.5469818}
+        - position: {x: -2.174652, y: 3.5469818, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1639404, w: 3.5322266}
+        - position: {x: -2.1639404, y: 3.5322266, z: 0}
+          tangent: {x: 0, y: 0, z: -2.174652, w: 3.5469818}
+        - position: {x: -2.174652, y: 3.5469818, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1639404, w: 3.5322266}
+        - position: {x: -2.174652, y: 3.5469818, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1639404, w: 3.5322266}
+        - position: {x: -2.1639404, y: 3.5322266, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1536102, w: 2.1480103}
+        - position: {x: -2.1536102, y: 2.1480103, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1639404, w: 3.5322266}
+        - position: {x: -2.1639404, y: 3.5322266, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1536102, w: 2.1480103}
+        - position: {x: -2.1639404, y: 3.5322266, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1536102, w: 2.1480103}
+        - position: {x: -2.1536102, y: 2.1480103, z: 0}
+          tangent: {x: 0, y: 0, z: -2.167694, w: 2.1338196}
+        - position: {x: -2.167694, y: 2.1338196, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1536102, w: 2.1480103}
+        - position: {x: -2.1536102, y: 2.1480103, z: 0}
+          tangent: {x: 1, y: 0, z: -2.167694, w: 2.1338196}
+        - position: {x: -2.1536102, y: 2.1480103, z: 0}
+          tangent: {x: 3, y: 0, z: -2.167694, w: 2.1338196}
+        - position: {x: -2.167694, y: 2.1338196, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1634064, w: 2.12294}
+        - position: {x: -2.1634064, y: 2.12294, z: 0}
+          tangent: {x: 0, y: 0, z: -2.167694, w: 2.1338196}
+        - position: {x: -2.167694, y: 2.1338196, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1634064, w: 2.12294}
+        - position: {x: -2.167694, y: 2.1338196, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1634064, w: 2.12294}
+        - position: {x: -2.1634064, y: 2.12294, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1743927, w: 1.8040161}
+        - position: {x: -2.1743927, y: 1.8040161, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1634064, w: 2.12294}
+        - position: {x: -2.1634064, y: 2.12294, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1743927, w: 1.8040161}
+        - position: {x: -2.1634064, y: 2.12294, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1743927, w: 1.8040161}
+        - position: {x: -2.1743927, y: 1.8040161, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1767426, w: 1.800354}
+        - position: {x: -2.1767426, y: 1.800354, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1743927, w: 1.8040161}
+        - position: {x: -2.1743927, y: 1.8040161, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1767426, w: 1.800354}
+        - position: {x: -2.1743927, y: 1.8040161, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1767426, w: 1.800354}
+        - position: {x: -2.1767426, y: 1.800354, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1696625, w: 1.7932587}
+        - position: {x: -2.1696625, y: 1.7932587, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1767426, w: 1.800354}
+        - position: {x: -2.1767426, y: 1.800354, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1696625, w: 1.7932587}
+        - position: {x: -2.1767426, y: 1.800354, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1696625, w: 1.7932587}
+        - position: {x: -2.1696625, y: 1.7932587, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1615753, w: 1.7611542}
+        - position: {x: -2.1615753, y: 1.7611542, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1696625, w: 1.7932587}
+        - position: {x: -2.1696625, y: 1.7932587, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1615753, w: 1.7611542}
+        - position: {x: -2.1696625, y: 1.7932587, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1615753, w: 1.7611542}
+        - position: {x: -2.1615753, y: 1.7611542, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1938019, w: 1.6537476}
+        - position: {x: -2.1938019, y: 1.6537476, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1615753, w: 1.7611542}
+        - position: {x: -2.1615753, y: 1.7611542, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1938019, w: 1.6537476}
+        - position: {x: -2.1615753, y: 1.7611542, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1938019, w: 1.6537476}
+        - position: {x: -2.1938019, y: 1.6537476, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1938019, w: 1.6173859}
+        - position: {x: -2.1938019, y: 1.6173859, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1938019, w: 1.6537476}
+        - position: {x: -2.1938019, y: 1.6537476, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1938019, w: 1.6173859}
+        - position: {x: -2.1938019, y: 1.6537476, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1938019, w: 1.6173859}
+        - position: {x: -2.1938019, y: 1.6173859, z: 0}
+          tangent: {x: 0, y: 0, z: -2.173111, w: 1.5967102}
+        - position: {x: -2.173111, y: 1.5967102, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1938019, w: 1.6173859}
+        - position: {x: -2.1938019, y: 1.6173859, z: 0}
+          tangent: {x: 1, y: 0, z: -2.173111, w: 1.5967102}
+        - position: {x: -2.1938019, y: 1.6173859, z: 0}
+          tangent: {x: 3, y: 0, z: -2.173111, w: 1.5967102}
+        - position: {x: -2.173111, y: 1.5967102, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1640015, w: 1.57518}
+        - position: {x: -2.1640015, y: 1.57518, z: 0}
+          tangent: {x: 0, y: 0, z: -2.173111, w: 1.5967102}
+        - position: {x: -2.173111, y: 1.5967102, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1640015, w: 1.57518}
+        - position: {x: -2.173111, y: 1.5967102, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1640015, w: 1.57518}
+        - position: {x: -2.1640015, y: 1.57518, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1533966, w: 0.90838623}
+        - position: {x: -2.1533966, y: 0.90838623, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1640015, w: 1.57518}
+        - position: {x: -2.1640015, y: 1.57518, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1533966, w: 0.90838623}
+        - position: {x: -2.1640015, y: 1.57518, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1533966, w: 0.90838623}
+        - position: {x: -2.1533966, y: 0.90838623, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1744537, w: 0.8869934}
+        - position: {x: -2.1744537, y: 0.8869934, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1533966, w: 0.90838623}
+        - position: {x: -2.1533966, y: 0.90838623, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1744537, w: 0.8869934}
+        - position: {x: -2.1533966, y: 0.90838623, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1744537, w: 0.8869934}
+        - position: {x: -2.1744537, y: 0.8869934, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1606903, w: 0.8636017}
+        - position: {x: -2.1606903, y: 0.8636017, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1744537, w: 0.8869934}
+        - position: {x: -2.1744537, y: 0.8869934, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1606903, w: 0.8636017}
+        - position: {x: -2.1744537, y: 0.8869934, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1606903, w: 0.8636017}
+        - position: {x: -2.1606903, y: 0.8636017, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1938019, w: 0.6869354}
+        - position: {x: -2.1938019, y: 0.6869354, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1606903, w: 0.8636017}
+        - position: {x: -2.1606903, y: 0.8636017, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1938019, w: 0.6869354}
+        - position: {x: -2.1606903, y: 0.8636017, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1938019, w: 0.6869354}
+        - position: {x: -2.1938019, y: 0.6869354, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1938019, w: 0.61738586}
+        - position: {x: -2.1938019, y: 0.61738586, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1938019, w: 0.6869354}
+        - position: {x: -2.1938019, y: 0.6869354, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1938019, w: 0.61738586}
+        - position: {x: -2.1938019, y: 0.6869354, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1938019, w: 0.61738586}
+        - position: {x: -2.1938019, y: 0.61738586, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1731415, w: 0.5967407}
+        - position: {x: -2.1731415, y: 0.5967407, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1938019, w: 0.61738586}
+        - position: {x: -2.1938019, y: 0.61738586, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1731415, w: 0.5967407}
+        - position: {x: -2.1938019, y: 0.61738586, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1731415, w: 0.5967407}
+        - position: {x: -2.1731415, y: 0.5967407, z: 0}
+          tangent: {x: 0, y: 0, z: -2.164032, w: 0.5753174}
+        - position: {x: -2.164032, y: 0.5753174, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1731415, w: 0.5967407}
+        - position: {x: -2.1731415, y: 0.5967407, z: 0}
+          tangent: {x: 1, y: 0, z: -2.164032, w: 0.5753174}
+        - position: {x: -2.1731415, y: 0.5967407, z: 0}
+          tangent: {x: 3, y: 0, z: -2.164032, w: 0.5753174}
+        - position: {x: -2.164032, y: 0.5753174, z: 0}
+          tangent: {x: 0, y: 0, z: -2.154068, w: 0.04727173}
+        - position: {x: -2.154068, y: 0.04727173, z: 0}
+          tangent: {x: 0, y: 0, z: -2.164032, w: 0.5753174}
+        - position: {x: -2.164032, y: 0.5753174, z: 0}
+          tangent: {x: 1, y: 0, z: -2.154068, w: 0.04727173}
+        - position: {x: -2.164032, y: 0.5753174, z: 0}
+          tangent: {x: 3, y: 0, z: -2.154068, w: 0.04727173}
+        - position: {x: -2.154068, y: 0.04727173, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1467133, w: 0.032562256}
+        - position: {x: -2.1467133, y: 0.032562256, z: 0}
+          tangent: {x: 0, y: 0, z: -2.154068, w: 0.04727173}
+        - position: {x: -2.154068, y: 0.04727173, z: 0}
+          tangent: {x: 1, y: 0, z: -2.1467133, w: 0.032562256}
+        - position: {x: -2.154068, y: 0.04727173, z: 0}
+          tangent: {x: 3, y: 0, z: -2.1467133, w: 0.032562256}
+        - position: {x: -2.1467133, y: 0.032562256, z: 0}
+          tangent: {x: 0, y: 0, z: -1.0819702, w: 0.032562256}
+        - position: {x: -1.0819702, y: 0.032562256, z: 0}
+          tangent: {x: 0, y: 0, z: -2.1467133, w: 0.032562256}
+        - position: {x: -2.1467133, y: 0.032562256, z: 0}
+          tangent: {x: 1, y: 0, z: -1.0819702, w: 0.032562256}
+        - position: {x: -2.1467133, y: 0.032562256, z: 0}
+          tangent: {x: 3, y: 0, z: -1.0819702, w: 0.032562256}
+        - position: {x: -1.0819702, y: 0.032562256, z: 0}
+          tangent: {x: 0, y: 0, z: -1.0579987, w: 0.048553467}
+        - position: {x: -1.0579987, y: 0.048553467, z: 0}
+          tangent: {x: 0, y: 0, z: -1.0819702, w: 0.032562256}
+        - position: {x: -1.0819702, y: 0.032562256, z: 0}
+          tangent: {x: 1, y: 0, z: -1.0579987, w: 0.048553467}
+        - position: {x: -1.0819702, y: 0.032562256, z: 0}
+          tangent: {x: 3, y: 0, z: -1.0579987, w: 0.048553467}
+        m_Indices: 00000000750000007600000076000000010000000000000001000000790000007a0000007a0000000200000001000000020000007d0000007e0000007e000000030000000200000003000000810000008200000082000000040000000300000004000000850000008600000086000000050000000400000005000000890000008a0000008a0000000600000005000000060000008d0000008e0000008e000000070000000600000007000000910000009200000092000000080000000700000008000000950000009600000096000000090000000800000009000000990000009a0000009a0000000a000000090000000a0000009d0000009e0000009e0000000b0000000a0000000b000000a1000000a2000000a20000000c0000000b0000000c000000a5000000a6000000a60000000d0000000c0000000d000000a9000000aa000000aa0000000e0000000d0000000e000000ad000000ae000000ae0000000f0000000e0000000f000000b1000000b2000000b2000000100000000f00000010000000b5000000b6000000b6000000110000001000000011000000b9000000ba000000ba000000120000001100000012000000bd000000be000000be000000130000001200000013000000c1000000c2000000c2000000140000001300000014000000c5000000c6000000c6000000150000001400000015000000c9000000ca000000ca000000160000001500000016000000cd000000ce000000ce000000170000001600000017000000d1000000d2000000d2000000180000001700000018000000d5000000d6000000d6000000190000001800000019000000d9000000da000000da0000001a000000190000001a000000dd000000de000000de0000001b0000001a0000001b000000e1000000e2000000e20000001c0000001b0000001c000000e5000000e6000000e60000001d0000001c0000001d000000e9000000ea000000ea0000001e0000001d0000001e000000ed000000ee000000ee0000001f0000001e0000001f000000f1000000f2000000f2000000200000001f00000020000000f5000000f6000000f6000000210000002000000021000000f9000000fa000000fa000000220000002100000022000000fd000000fe000000fe000000230000002200000023000000010100000201000002010000240000002300000024000000050100000601000006010000250000002400000025000000090100000a0100000a0100002600000025000000260000000d0100000e0100000e010000270000002600000027000000110100001201000012010000280000002700000028000000150100001601000016010000290000002800000029000000190100001a0100001a0100002a000000290000002a0000001d0100001e0100001e0100002b0000002a0000002b0000002101000022010000220100002c0000002b0000002c0000002501000026010000260100002d0000002c0000002d000000290100002a0100002a0100002e0000002d0000002e0000002d0100002e0100002e0100002f0000002e0000002f000000310100003201000032010000300000002f00000030000000350100003601000036010000310000003000000031000000390100003a0100003a0100003200000031000000320000003d0100003e0100003e010000330000003200000033000000410100004201000042010000340000003300000034000000450100004601000046010000350000003400000035000000490100004a0100004a0100003600000035000000360000004d0100004e0100004e010000370000003600000037000000510100005201000052010000380000003700000038000000550100005601000056010000390000003800000039000000590100005a0100005a0100003a000000390000003a0000005d0100005e0100005e0100003b0000003a0000003b0000006101000062010000620100003c0000003b0000003c0000006501000066010000660100003d0000003c0000003d000000690100006a0100006a0100003e0000003d0000003e0000006d0100006e0100006e0100003f0000003e0000003f000000710100007201000072010000400000003f00000040000000750100007601000076010000410000004000000041000000790100007a0100007a0100004200000041000000420000007d0100007e0100007e010000430000004200000043000000810100008201000082010000440000004300000044000000850100008601000086010000450000004400000045000000890100008a0100008a0100004600000045000000460000008d0100008e0100008e010000470000004600000047000000910100009201000092010000480000004700000048000000950100009601000096010000490000004800000049000000990100009a0100009a0100004a000000490000004a0000009d0100009e0100009e0100004b0000004a0000004b000000a1010000a2010000a20100004c0000004b0000004c000000a5010000a6010000a60100004d0000004c0000004d000000a9010000aa010000aa0100004e0000004d0000004e000000ad010000ae010000ae0100004f0000004e0000004f000000b1010000b2010000b2010000500000004f00000050000000b5010000b6010000b6010000510000005000000051000000b9010000ba010000ba010000520000005100000052000000bd010000be010000be010000530000005200000053000000c1010000c2010000c2010000540000005300000054000000c5010000c6010000c6010000550000005400000055000000c9010000ca010000ca010000560000005500000056000000cd010000ce010000ce010000570000005600000057000000d1010000d2010000d2010000580000005700000058000000d5010000d6010000d6010000590000005800000059000000d9010000da010000da0100005a000000590000005a000000dd010000de010000de0100005b0000005a0000005b000000e1010000e2010000e20100005c0000005b0000005c000000e5010000e6010000e60100005d0000005c0000005d000000e9010000ea010000ea0100005e0000005d0000005e000000ed010000ee010000ee0100005f0000005e0000005f000000f1010000f2010000f2010000600000005f00000060000000f5010000f6010000f6010000610000006000000061000000f9010000fa010000fa010000620000006100000062000000fd010000fe010000fe010000630000006200000063000000010200000202000002020000640000006300000064000000050200000602000006020000650000006400000065000000090200000a0200000a0200006600000065000000660000000d0200000e0200000e020000670000006600000067000000110200001202000012020000680000006700000068000000150200001602000016020000690000006800000069000000190200001a0200001a0200006a000000690000006a0000001d0200001e0200001e0200006b0000006a0000006b0000002102000022020000220200006c0000006b0000006c0000002502000026020000260200006d0000006c0000006d000000290200002a0200002a0200006e0000006d0000006e0000002d0200002e0200002e0200006f0000006e0000006f000000310200003202000032020000700000006f00000070000000350200003602000036020000710000007000000071000000390200003a0200003a0200007200000071000000720000003d0200003e0200003e0200007300000072000000730000004102000042020000420200007400000073000000740000004502000046020000460200000000000074000000000000007700000078000000010000007b0000007c000000020000007f00000080000000030000008300000084000000040000008700000088000000050000008b0000008c000000060000008f00000090000000070000009300000094000000080000009700000098000000090000009b0000009c0000000a0000009f000000a00000000b000000a3000000a40000000c000000a7000000a80000000d000000ab000000ac0000000e000000af000000b00000000f000000b3000000b400000010000000b7000000b800000011000000bb000000bc00000012000000bf000000c000000013000000c3000000c400000014000000c7000000c800000015000000cb000000cc00000016000000cf000000d000000017000000d3000000d400000018000000d7000000d800000019000000db000000dc0000001a000000df000000e00000001b000000e3000000e40000001c000000e7000000e80000001d000000eb000000ec0000001e000000ef000000f00000001f000000f3000000f400000020000000f7000000f800000021000000fb000000fc00000022000000ff00000000010000230000000301000004010000240000000701000008010000250000000b0100000c010000260000000f01000010010000270000001301000014010000280000001701000018010000290000001b0100001c0100002a0000001f010000200100002b00000023010000240100002c00000027010000280100002d0000002b0100002c0100002e0000002f010000300100002f0000003301000034010000300000003701000038010000310000003b0100003c010000320000003f01000040010000330000004301000044010000340000004701000048010000350000004b0100004c010000360000004f01000050010000370000005301000054010000380000005701000058010000390000005b0100005c0100003a0000005f010000600100003b00000063010000640100003c00000067010000680100003d0000006b0100006c0100003e0000006f010000700100003f0000007301000074010000400000007701000078010000410000007b0100007c010000420000007f01000080010000430000008301000084010000440000008701000088010000450000008b0100008c010000460000008f01000090010000470000009301000094010000480000009701000098010000490000009b0100009c0100004a0000009f010000a00100004b000000a3010000a40100004c000000a7010000a80100004d000000ab010000ac0100004e000000af010000b00100004f000000b3010000b401000050000000b7010000b801000051000000bb010000bc01000052000000bf010000c001000053000000c3010000c401000054000000c7010000c801000055000000cb010000cc01000056000000cf010000d001000057000000d3010000d401000058000000d7010000d801000059000000db010000dc0100005a000000df010000e00100005b000000e3010000e40100005c000000e7010000e80100005d000000eb010000ec0100005e000000ef010000f00100005f000000f3010000f401000060000000f7010000f801000061000000fb010000fc01000062000000ff01000000020000630000000302000004020000640000000702000008020000650000000b0200000c020000660000000f02000010020000670000001302000014020000680000001702000018020000690000001b0200001c0200006a0000001f020000200200006b00000023020000240200006c00000027020000280200006d0000002b0200002c0200006e0000002f020000300200006f0000003302000034020000700000003702000038020000710000003b0200003c020000720000003f02000040020000730000004302000044020000740000004702000048020000
+        m_LocalBounds:
+          m_Center: {x: -0.028800964, y: 3.052559, z: 0}
+          m_Extent: {x: 2.165001, y: 3.0199966, z: 0}
+        m_EdgeProcessing: 1
+        m_TrimEdge: 0.06
+        m_FlipX: 0
+        m_FlipY: 0
+        m_InitialTrim: 0.06
+    - rid: 7609519437911949497
+      type: {class: Shadow2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_SelectedHashCode: 0
+        m_SelectedSource:
+          rid: -2
+        m_Provider2DCache:
+          rid: 7609519437911949501
+    - rid: 7609519437911949501
+      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.ShadowShape2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_Cache:
+        - m_Key:
+            m_TypeName: ShadowShape2DProvider_Collider2D
+            m_Component: {fileID: 2093812856167807511}
+            m_UsesComponent: 1
+          m_Value:
+            m_Provider:
+              rid: 7609519437911949537
+        - m_Key:
+            m_TypeName: ShadowShape2DProvider_SpriteRenderer
+            m_Component: {fileID: 8681702289346422498}
+            m_UsesComponent: 1
+          m_Value:
+            m_Provider:
+              rid: 7609519437911949502
+    - rid: 7609519437911949502
+      type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data: 
+    - rid: 7609519437911949537
+      type: {class: ShadowShape2DProvider_Collider2D, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data: 
+--- !u!61 &2093812856167807511
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3182057707706847771}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.04615736, y: 0.31901625}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.50647205, y: 0.0044549224}
+    oldSize: {x: 4.45, y: 6.16}
+    newSize: {x: 4.45, y: 6.16}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 4.3458633, y: 0.58878046}
+  m_EdgeRadius: 0
