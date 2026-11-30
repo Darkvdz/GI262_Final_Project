@@ -11,6 +11,7 @@ public struct CharacterPortrait
     public Image portraitImage;
 }
 
+
 public class DialogueUI : MonoBehaviour
 {
     public static DialogueUI Instance { get; private set; }
@@ -81,6 +82,7 @@ public class DialogueUI : MonoBehaviour
         }
     }
 
+    #region Show Dialogue
     public void ShowDialogue(DialogueNode node)
     {
         currentNode = node;
@@ -94,6 +96,11 @@ public class DialogueUI : MonoBehaviour
         ClearChoices();
         UpdatePortraits(node.speaker);
 
+        if (node.action != DialogueAction.None)
+        {
+            Action(node.action);
+        }
+
         var choices = new List<string>(node.nexts.Keys);
 
         if (choices.Count > 1)
@@ -104,7 +111,9 @@ public class DialogueUI : MonoBehaviour
             }
         }
     }
+    #endregion
 
+    #region Portrait
     private void UpdatePortraits(CharacterSpeaker activeSpeaker)
     {
         if (!isShowingPortraits) return;
@@ -116,7 +125,9 @@ public class DialogueUI : MonoBehaviour
             p.portraitImage.color = (p.character == activeSpeaker) ? activeColor : inactiveColor;
         }
     }
+    #endregion
 
+    #region Method Dialogue
     private void CreateChoiceButton(string text, int index)
     {
         Button newButton = Instantiate(choiceButtonPrefab, choiceContainer);
@@ -174,5 +185,20 @@ public class DialogueUI : MonoBehaviour
             Time.timeScale = 1f;
         }
     }
+    #endregion
 
+    #region Action Method
+
+    private void Action(DialogueAction action)
+    {
+        switch (action)
+        {
+            case DialogueAction.Key:
+
+                break;
+
+        }
+    }
+
+    #endregion
 }
