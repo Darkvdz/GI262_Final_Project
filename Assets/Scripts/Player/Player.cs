@@ -149,6 +149,7 @@ public class Player : MonoBehaviour
     {
         CurrentHealth += healAmout;
         CurrentHealth = Mathf.Clamp(CurrentHealth, 0, maxHealth);
+        HUD.HealthUpdate(CurrentHealth);
     }
 
 
