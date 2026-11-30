@@ -17,6 +17,7 @@ public class Heal : ItemBase, IPointerClickHandler
         if (Player.Instance != null)
         {
             Player.Instance.Heal(healAmount);
+            GameManager.Instance.currentStorage.haveHeal = false;
         }
     }
 
