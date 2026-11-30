@@ -90,7 +90,6 @@ public class Player : MonoBehaviour
             UIManager.Instance.HUD.StaminaUpdate(CurrentStamina);
         }
 
-        Debug.Log(CurrentStamina);
     }
 
     #region Movement
