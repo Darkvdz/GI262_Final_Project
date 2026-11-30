@@ -2,8 +2,10 @@ using UnityEngine;
 
 public class Pause : MonoBehaviour
 {
+    public GameObject SettingsUI;
     private void OnEnable()
     {
+        SettingsUI.SetActive(false);
         Time.timeScale = 0;
     }
 
@@ -19,7 +21,14 @@ public class Pause : MonoBehaviour
 
     public void Settings()
     {
-        throw new System.NotImplementedException();
+        if (SettingsUI.activeSelf)
+        {
+            SettingsUI.SetActive(false);
+        }
+        else
+        {
+            SettingsUI.SetActive(true);
+        }
     }
 
     public void MainMenu()
