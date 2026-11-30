@@ -406,7 +406,7 @@ TextureImporter:
       name: GhostPatrol_2
       rect:
         serializedVersion: 2
-        x: 6000
+        x: 5995
         y: 3000
         width: 3000
         height: 3000
@@ -520,8 +520,8 @@ TextureImporter:
         y: 0
         width: 3000
         height: 3000
-      alignment: 6
-      pivot: {x: 0, y: 0}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
