@@ -17,6 +17,9 @@ public class EventTrap : MonoBehaviour
     public float pressAnimDuration = 0.12f;
     public float brokeDisplayDuration = 0.5f;
 
+    [Header("Camera Shake")]
+    public float shakeLevel = 0.15f;
+
     private int currentPresses = 0;
     private bool isTrapped = false;
     private float pressVisualTimer = 0f;
@@ -51,6 +54,12 @@ public class EventTrap : MonoBehaviour
         {
             currentPresses++;
             pressVisualTimer = pressAnimDuration;
+
+            if (CameraFollow.instance != null)
+            {
+                CameraFollow.instance.Shake(pressAnimDuration, shakeLevel);
+            }
+
             if (currentPresses >= requiredPresses)
             {
                 EndEvent();

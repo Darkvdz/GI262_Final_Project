@@ -374,6 +374,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3353924680169140732, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3353924680169140732, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3671643403461033296, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -393,6 +401,14 @@ PrefabInstance:
     - target: {fileID: 6214108744537422716, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
       propertyPath: m_Name
       value: UI Manager
+      objectReference: {fileID: 0}
+    - target: {fileID: 6331505165763366449, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6331505165763366449, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6341145097022724891, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
       propertyPath: m_LocalPosition.x
@@ -434,6 +450,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6642697975288729777, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8039361472733747147, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8039361472733747147, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8353693698316786535, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -443,7 +471,8 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 6642697975288729777, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
@@ -1277,6 +1306,7 @@ MonoBehaviour:
   spacebarAnim: {fileID: 1169814495}
   pressAnimDuration: 0.12
   brokeDisplayDuration: 0.5
+  shakeLevel: 0.15
 --- !u!4 &494614254
 Transform:
   m_ObjectHideFlags: 0
