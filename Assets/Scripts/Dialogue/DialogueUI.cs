@@ -138,6 +138,7 @@ public class DialogueUI : MonoBehaviour
     public void HideDialogue()
     {
         dialoguePanel.SetActive(false);
+        Time.timeScale = 1f;
         ClearChoices();
     }
 
@@ -153,7 +154,16 @@ public class DialogueUI : MonoBehaviour
 
         currentNode = DialogueNode.LoadConversations(data.dialogueLines);
         dialoguePanel.SetActive(true);
+        Time.timeScale = 0f;
         ShowDialogue(currentNode);
+    }
+
+    private void OnDestroy()
+    {
+        if (Instance == this)
+        {
+            Time.timeScale = 1f;
+        }
     }
 
 }

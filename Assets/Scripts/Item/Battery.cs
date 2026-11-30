@@ -7,6 +7,7 @@ public class Battery : ItemBase, IPointerClickHandler
 
     public void OnPointerClick(PointerEventData eventData)
     {
+        if (DialogueUI.Instance != null && DialogueUI.Instance.IsDialogueOpen) return;
         Use();
     }
 
