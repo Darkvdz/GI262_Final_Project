@@ -62821,6 +62821,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1083748471}
     m_Modifications:
+    - target: {fileID: 3353924680169140732, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3353924680169140732, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3671643403461033296, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -62840,6 +62848,14 @@ PrefabInstance:
     - target: {fileID: 6214108744537422716, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
       propertyPath: m_Name
       value: UI Manager
+      objectReference: {fileID: 0}
+    - target: {fileID: 6331505165763366449, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6331505165763366449, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6341145097022724891, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
       propertyPath: m_LocalPosition.x
@@ -62884,6 +62900,14 @@ PrefabInstance:
     - target: {fileID: 7639087325452062479, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8039361472733747147, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8039361472733747147, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8353693698316786535, guid: e1d2075d59c5c400e87deb587b6edc95, type: 3}
       propertyPath: m_AnchorMax.x
@@ -63046,6 +63070,10 @@ PrefabInstance:
       propertyPath: npcText
       value: 
       objectReference: {fileID: 754694313}
+    - target: {fileID: 5440335982424412389, guid: 7215df137e23a154baa08cd113f6c30f, type: 3}
+      propertyPath: playOnStart
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5440335982424412389, guid: 7215df137e23a154baa08cd113f6c30f, type: 3}
       propertyPath: dialoguePanel
       value: 
