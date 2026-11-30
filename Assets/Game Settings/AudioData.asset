@@ -13,42 +13,129 @@ MonoBehaviour:
   m_Name: AudioData
   m_EditorClassIdentifier: Assembly-CSharp::AudioData
   BackGroundMusicList:
-  - Name: Whisper1
+  - Name: NightAm
     Type: 0
-    AudioClip: {fileID: 8300000, guid: da96b73a3b6e246cbb0a4d98b614b8bb, type: 3}
-  - Name: Whisper2
+    AudioClip: {fileID: 8300000, guid: bd8d585040656eb4fa22ac032d4dd513, type: 3}
+  - Name: Wind
     Type: 0
-    AudioClip: {fileID: 8300000, guid: b74f39073c5fb4d5182ee08e6d727f4e, type: 3}
+    AudioClip: {fileID: 8300000, guid: 05dc93baa7260674ba5cad4c0d2bb374, type: 3}
   UIList:
   - Name: Paper1
-    Type: 0
+    Type: 1
     AudioClip: {fileID: 8300000, guid: 9f1acdbf5e7c3429687ef10e4f75a9d8, type: 3}
   - Name: Paper2
-    Type: 0
-    AudioClip: {fileID: 8300000, guid: 0e6bd47b6be3244328a45226fcf6fb80, type: 3}
-  - Name: Walk
     Type: 1
     AudioClip: {fileID: 8300000, guid: 0e6bd47b6be3244328a45226fcf6fb80, type: 3}
-  PlayerList: []
+  - Name: Click1
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 9d9569cd7f8bf4619bf1f53395a6ca34, type: 3}
+  - Name: Click2
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: bce4ae55d421a4e4bbc0859a3091092d, type: 3}
+  PlayerList:
+  - Name: Breathing
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 416446809625340eab2b39d2bf9c8917, type: 3}
   SFXList:
   - Name: PickUp
-    Type: 0
+    Type: 1
     AudioClip: {fileID: 8300000, guid: 2eacadae2121c465fb3e59c6a4dd4438, type: 3}
-  MonsterList: []
-  AudioList:
+  - Name: SpawnPoint
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: ab43b511fe2cc4046acf6a81aa21e6f6, type: 3}
+  - Name: CloseDesk
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 96518f6c190dc924883b71a9b41256de, type: 3}
+  - Name: OpenDesk
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 49f8c9c64c30e6f4193198dd84a911da, type: 3}
+  - Name: CloseLocker
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: a4e70742a66926949afe3f433486e350, type: 3}
+  - Name: OpenLocker
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 9b737b2b0eb099c4a8087ba94f68ac5a, type: 3}
+  MonsterList:
   - Name: Whisper1
-    Type: 0
+    Type: 1
     AudioClip: {fileID: 8300000, guid: da96b73a3b6e246cbb0a4d98b614b8bb, type: 3}
   - Name: Whisper2
-    Type: 0
+    Type: 1
     AudioClip: {fileID: 8300000, guid: b74f39073c5fb4d5182ee08e6d727f4e, type: 3}
-  - Name: Paper1
+  - Name: FoodStep1
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: c0bad7c0d17f56742aee3ac1ce6812a5, type: 3}
+  - Name: FoodStep2
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 8c66e1d8429a0df41ada7775352a2f6f, type: 3}
+  - Name: FoodStep3
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 2d599404ddb28604198b4c5ea80190db, type: 3}
+  - Name: GhostTrap
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 1ebcb56b2cb3fcc448ce31f818e1670f, type: 3}
+  - Name: GhostAttack
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 3266ca6c3b908d74a853d7df02ffd5cd, type: 3}
+  AudioList:
+  - Name: NightAm
     Type: 0
+    AudioClip: {fileID: 8300000, guid: bd8d585040656eb4fa22ac032d4dd513, type: 3}
+  - Name: Wind
+    Type: 0
+    AudioClip: {fileID: 8300000, guid: 05dc93baa7260674ba5cad4c0d2bb374, type: 3}
+  - Name: Paper1
+    Type: 1
     AudioClip: {fileID: 8300000, guid: 9f1acdbf5e7c3429687ef10e4f75a9d8, type: 3}
   - Name: Paper2
-    Type: 0
+    Type: 1
     AudioClip: {fileID: 8300000, guid: 0e6bd47b6be3244328a45226fcf6fb80, type: 3}
+  - Name: Click1
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 9d9569cd7f8bf4619bf1f53395a6ca34, type: 3}
+  - Name: Click2
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: bce4ae55d421a4e4bbc0859a3091092d, type: 3}
+  - Name: Breathing
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 416446809625340eab2b39d2bf9c8917, type: 3}
   - Name: PickUp
-    Type: 0
+    Type: 1
     AudioClip: {fileID: 8300000, guid: 2eacadae2121c465fb3e59c6a4dd4438, type: 3}
+  - Name: SpawnPoint
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: ab43b511fe2cc4046acf6a81aa21e6f6, type: 3}
+  - Name: CloseDesk
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 96518f6c190dc924883b71a9b41256de, type: 3}
+  - Name: OpenDesk
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 49f8c9c64c30e6f4193198dd84a911da, type: 3}
+  - Name: CloseLocker
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: a4e70742a66926949afe3f433486e350, type: 3}
+  - Name: OpenLocker
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 9b737b2b0eb099c4a8087ba94f68ac5a, type: 3}
+  - Name: Whisper1
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: da96b73a3b6e246cbb0a4d98b614b8bb, type: 3}
+  - Name: Whisper2
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: b74f39073c5fb4d5182ee08e6d727f4e, type: 3}
+  - Name: FoodStep1
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: c0bad7c0d17f56742aee3ac1ce6812a5, type: 3}
+  - Name: FoodStep2
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 8c66e1d8429a0df41ada7775352a2f6f, type: 3}
+  - Name: FoodStep3
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 2d599404ddb28604198b4c5ea80190db, type: 3}
+  - Name: GhostTrap
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 1ebcb56b2cb3fcc448ce31f818e1670f, type: 3}
+  - Name: GhostAttack
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 3266ca6c3b908d74a853d7df02ffd5cd, type: 3}
   GlobalVolume: 0.5

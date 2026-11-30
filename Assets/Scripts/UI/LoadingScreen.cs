@@ -42,7 +42,7 @@ public class LoadingScreen : MonoBehaviour
     public IEnumerator FadeOutCoroutine()
     {
         // Debug.Log("Fade out");
-        yield return new WaitForSeconds(1f);
+        yield return new WaitForSecondsRealtime(1f);
         while (loadingImage.color.a > 0f)
         {
             color.a -= 1 * Time.unscaledDeltaTime;

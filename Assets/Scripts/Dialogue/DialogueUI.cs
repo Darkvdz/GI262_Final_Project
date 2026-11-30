@@ -64,6 +64,8 @@ public class DialogueUI : MonoBehaviour
     {
         if (!dialoguePanel.activeSelf || currentNode == null) return;
 
+        if (UIManager.Instance != null && UIManager.Instance.Pause != null && UIManager.Instance.Pause.activeSelf) return;
+
         bool enterPressed = Keyboard.current != null &&
             (Keyboard.current.enterKey.wasPressedThisFrame ||
              Keyboard.current.numpadEnterKey.wasPressedThisFrame);
