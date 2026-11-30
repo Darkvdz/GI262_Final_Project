@@ -14,31 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   showPortraits: 0
   dialogueLines:
-  - speaker: 0
-    text: Welcome to... (Enter to next)
+  - speaker: 1
+    customSpeakerName: "\u0E13\u0E31\u0E10\u0E01\u0E38\u0E25"
+    text: "(\u0E19\u0E35\u0E48\u0E21\u0E31\u0E19\u0E2D\u0E30\u0E44\u0E23\u0E19\u0E48\u0E30)"
     choices: []
-  - speaker: 0
-    text: This Game is...
+    checkPaper: 0
+  - speaker: 1
+    customSpeakerName: "\u0E13\u0E31\u0E10\u0E01\u0E38\u0E25"
+    text: "\u0E40\u0E14\u0E35\u0E4B\u0E22\u0E27\u0E19\u0E30!?.. \u0E17\u0E33\u0E44\u0E21\u0E40\u0E23\u0E32\u0E21\u0E32\u0E2D\u0E22\u0E39\u0E48\u0E0A\u0E31\u0E49\u0E19
+      4 \u0E44\u0E14\u0E49\u0E25\u0E48\u0E30 \u0E40\u0E21\u0E37\u0E48\u0E2D\u0E01\u0E35\u0E49\u0E22\u0E31\u0E07\u0E2D\u0E22\u0E39\u0E48\u0E02\u0E49\u0E32\u0E07\u0E25\u0E48\u0E32\u0E07\u0E19\u0E35\u0E48"
     choices: []
-  - speaker: 0
-    text: You must....
-    choices: []
-  - speaker: 0
-    text: You can choose...
-    choices:
-    - choiceButtonText: Choice1
-      resultSpeaker: 0
-      resultText: You chose 1
-      canBack: 0
-    - choiceButtonText: Choice2
-      resultSpeaker: 0
-      resultText: You chose 2
-      canBack: 0
-    - choiceButtonText: Choice3
-      resultSpeaker: 0
-      resultText: You chose 3 (Enter to back)
-      canBack: 1
-    - choiceButtonText: Choice4
-      resultSpeaker: 0
-      resultText: You chose 4 (Enter to back)
-      canBack: 1
+    checkPaper: 0
