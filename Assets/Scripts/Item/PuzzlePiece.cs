@@ -15,6 +15,10 @@ public class PuzzlePiece : ItemBase, IPointerClickHandler
         {
             unlockDoor();
         }
+        else 
+        {
+            Player.Instance.haveNumber = true;
+        }
 
         if (isEvent)
         {

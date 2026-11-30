@@ -131,6 +131,12 @@ public class Player : MonoBehaviour
         UIManager.Instance.Die();
     }
 
+    public void Heal(float healAmout) 
+    {
+        CurrentHealth += healAmout;
+        CurrentHealth = Mathf.Clamp(CurrentHealth, 0, maxHealth);
+    }
+
 
     #endregion
 

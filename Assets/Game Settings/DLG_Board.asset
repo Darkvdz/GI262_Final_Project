@@ -18,13 +18,6 @@ MonoBehaviour:
     customSpeakerName: 
     text: you found paper board and have something missing
     choices:
-    - choiceButtonText: leave
-      resultSpeaker: 0
-      customSpeakerName: 
-      resultText: 
-      canBack: 0
-      checkPaper: 0
-      action: 0
     - choiceButtonText: Inspect
       resultSpeaker: 0
       customSpeakerName: 
@@ -39,4 +32,11 @@ MonoBehaviour:
       canBack: 0
       checkPaper: 1
       action: 2
+    - choiceButtonText: leave
+      resultSpeaker: 0
+      customSpeakerName: 
+      resultText: 
+      canBack: 0
+      checkPaper: 0
+      action: 0
     checkPaper: 1

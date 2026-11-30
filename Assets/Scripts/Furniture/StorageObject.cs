@@ -42,6 +42,9 @@ public class StorageObject : FurnitureObject
         {
             switch (keyNumber) 
             {
+                case 0:
+                    UIManager.Instance.Paper_UI.SetActive(true);
+                    break;
                 case 1:
                     UIManager.Instance.Key1_UI.SetActive(true);
                     break;
