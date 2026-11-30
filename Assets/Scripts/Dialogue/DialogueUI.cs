@@ -229,7 +229,7 @@ public class DialogueUI : MonoBehaviour
     private void GetKey()
     {
         UIManager.Instance.StorageUI.SetActive(true);
-        UIManager.Instance.Key1_UI.SetActive(true);
+        UIManager.Instance.Key2_UI.SetActive(true);
         Player.Instance.canMove = false;
     }
 
