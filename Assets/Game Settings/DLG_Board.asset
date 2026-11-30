@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd2bd59c64f5bb548a8f5d44289df90c, type: 3}
+  m_Name: DLG_Board
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  showPortraits: 0
+  dialogueLines:
+  - speaker: 0
+    customSpeakerName: 
+    text: you found paper board and have something missing
+    choices:
+    - choiceButtonText: leave
+      resultSpeaker: 0
+      customSpeakerName: 
+      resultText: 
+      canBack: 0
+      checkPaper: 0
+      action: 0
+    - choiceButtonText: Inspect
+      resultSpeaker: 0
+      customSpeakerName: 
+      resultText: A paper board that number 4 missing
+      canBack: 0
+      checkPaper: 0
+      action: 2
+    - choiceButtonText: Use paper
+      resultSpeaker: 0
+      customSpeakerName: 
+      resultText: you use paper
+      canBack: 0
+      checkPaper: 1
+      action: 2
+    checkPaper: 1

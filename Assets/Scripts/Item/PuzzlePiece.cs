@@ -5,14 +5,30 @@ public class PuzzlePiece : ItemBase, IPointerClickHandler
 {
 
     public GameObject useToUnlock;
+    public bool isEvent = false;
+    public bool isPaper = false;
 
     public override void Use()
     {
-        unlockDoor();
+        if (!isPaper)
+        {
+            unlockDoor();
+        }
+
+        if (isEvent)
+        {
+            UIManager.Instance.StorageUI.SetActive(false);
+            UIManager.Instance.Key1_UI.SetActive(false);
+            Player.Instance.canMove = true;
+        }
 
         if (GameManager.Instance.currentStorage != null)
         {
             GameManager.Instance.currentStorage.haveKey = false;
+        }
+        else if (isPaper) 
+        {
+            //
         }
         else 
         {
@@ -38,6 +54,6 @@ public class PuzzlePiece : ItemBase, IPointerClickHandler
     public void OnPointerClick(PointerEventData eventData)
     {
         Use();
-        print("check");
+        //print("check");
     }
 }

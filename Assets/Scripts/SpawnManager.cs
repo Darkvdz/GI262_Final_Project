@@ -32,6 +32,7 @@ public class SpawnManager : MonoBehaviour
 
     [SerializeField] private List<StorageDic> StorageData;
     [SerializeField] private float ratio = 0.6f;
+    [SerializeField] private float ratioHeal = 0.6f;
 
     private void Awake()
     {
@@ -50,7 +51,7 @@ public class SpawnManager : MonoBehaviour
     {
         SpawnBattery();
         SpawnKey();
-        
+        SpawnHeal();
     }
 
     private void SpawnKey() 
@@ -99,6 +100,22 @@ public class SpawnManager : MonoBehaviour
             int sectionRandom = Random.Range(0, allStorage.Count);
             StorageObject storage = allStorage[sectionRandom];
             storage.haveBattery = true;
+
+            allStorage.RemoveAt(sectionRandom);
+        }
+    }
+    private void SpawnHeal() 
+    {
+        List<StorageObject> allStorage = ReturnTotalStorages();
+
+        int healSpawnCount = Mathf.RoundToInt(allStorage.Count * ratioHeal);
+        //print(batterySpawnCount);
+
+        for (int i = 0; i < healSpawnCount; i++) 
+        {
+            int sectionRandom = Random.Range(0, allStorage.Count);
+            StorageObject storage = allStorage[sectionRandom];
+            storage.haveHeal = true;
 
             allStorage.RemoveAt(sectionRandom);
         }

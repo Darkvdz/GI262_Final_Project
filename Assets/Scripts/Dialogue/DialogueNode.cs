@@ -10,7 +10,8 @@ public enum CharacterSpeaker
 public enum DialogueAction
 {
     None,
-    Key
+    Key,
+    script
 }
 
 [System.Serializable]
@@ -22,6 +23,7 @@ public struct ChoiceData
     [TextArea(2, 5)]
     public string resultText;
     public bool canBack;
+    public bool checkPaper;
     public DialogueAction action;
 }
 
@@ -33,6 +35,7 @@ public struct DialogueLineData
     [TextArea(2, 5)]
     public string text;
     public List<ChoiceData> choices;
+    public bool checkPaper;
 }
 
 public class DialogueNode
@@ -108,7 +111,11 @@ public class DialogueNode
             {
                 foreach (ChoiceData choice in lines[i].choices)
                 {
- 
+                    if (lines[i].checkPaper && choice.checkPaper != Player.Instance.haveNumber) 
+                    {
+                       continue; 
+                    }
+
                     string resultName = ResolveSpeakerName(choice.resultSpeaker, choice.customSpeakerName);
                     DialogueNode resultNode = new DialogueNode(choice.resultText, choice.resultSpeaker, resultName, choice.action); 
 
@@ -120,9 +127,11 @@ public class DialogueNode
                     {
                         resultNode.AddNext(nextLineNode, "Next");
                     }
+                    
 
                     currentNode.AddNext(resultNode, choice.choiceButtonText);
                 }
+
             }
         }
 

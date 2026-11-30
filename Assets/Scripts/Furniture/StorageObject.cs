@@ -6,6 +6,8 @@ public class StorageObject : FurnitureObject
     public int keyNumber = 0;
 
     public bool haveBattery = false;
+
+    public bool haveHeal = false;
     
     private bool isOpen = false;
 
@@ -57,6 +59,12 @@ public class StorageObject : FurnitureObject
         {
             UIManager.Instance.Battery_UI.SetActive(true);
         }
+
+        if (haveHeal) 
+        {
+        
+        }
+
     }
 
 

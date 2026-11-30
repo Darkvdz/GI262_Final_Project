@@ -1,8 +1,10 @@
-using UnityEngine;
-using UnityEngine.UI;
-using TMPro;
 using System.Collections.Generic;
+using TMPro;
+using Unity.VisualScripting.Antlr3.Runtime;
+using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
+using UnityEngine.VFX;
 
 [System.Serializable]
 public struct CharacterPortrait
@@ -196,9 +198,42 @@ public class DialogueUI : MonoBehaviour
             case DialogueAction.Key:
 
                 break;
+            case DialogueAction.script:
+
+                PuzzleNumber();
+
+                break;
 
         }
     }
 
     #endregion
+
+
+    #region Puzzle
+
+    private bool alreadyPuzzle = false;
+
+    private void PuzzleNumber()
+    {
+        if (Player.Instance.haveNumber)
+        {
+            if (!alreadyPuzzle)
+            {
+                alreadyPuzzle = true;
+                GetKey();
+            }
+        }
+    }
+
+    private void GetKey()
+    {
+        UIManager.Instance.StorageUI.SetActive(true);
+        UIManager.Instance.Key1_UI.SetActive(true);
+        Player.Instance.canMove = false;
+    }
+
+
+    #endregion
+
 }

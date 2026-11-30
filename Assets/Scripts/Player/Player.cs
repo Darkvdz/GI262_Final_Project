@@ -31,6 +31,7 @@ public class Player : MonoBehaviour
     [Header("Staus")]
     private bool isHide = false;
     public bool canMove = true;
+    public bool haveNumber = true;
 
     [Header("Component")]
     public GameObject PlayerOBJ;
@@ -61,7 +62,7 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
-        print($"hide : {isHide}");
+        //print($"hide : {isHide}");
 
         if (canMove)
         {
