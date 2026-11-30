@@ -7,6 +7,7 @@ public class UIManager : MonoBehaviour
     [Header("Player UI")]
     public PlayerHUD HUD { get; private set; }
     public DieUI dieUI;
+    public GameObject winUI;
 
     [Header("Others UI")]
     public GameObject StorageUI;
