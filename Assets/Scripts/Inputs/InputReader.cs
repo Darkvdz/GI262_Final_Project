@@ -15,6 +15,9 @@ public class InputReader : MonoBehaviour
     public event Action FlashLightEvent;
     public event Action InteractEvent;
 
+    public event Action PauseEvent;
+
+
     private void Awake()
     {
         if (input == null)
@@ -39,6 +42,8 @@ public class InputReader : MonoBehaviour
         input.Gameplay.FlashLight.performed += OnFlashLight;
 
         input.Gameplay.Interact.performed += OnInteract;
+
+        input.Gameplay.Pause.performed += OnPause;
     }
 
     private void OnDisable()
@@ -55,6 +60,8 @@ public class InputReader : MonoBehaviour
         input.Gameplay.FlashLight.performed -= OnFlashLight;
 
         input.Gameplay.Interact.performed -= OnInteract;
+
+        input.Gameplay.Pause.performed -= OnPause;
 
         input.Disable();
     }
@@ -106,6 +113,14 @@ public class InputReader : MonoBehaviour
         if (context.performed)
         {
             InteractEvent?.Invoke();
+        }
+    }
+
+    private void OnPause(InputAction.CallbackContext context)
+    {
+        if (context.performed)
+        {
+            PauseEvent?.Invoke();
         }
     }
 
