@@ -3,36 +3,34 @@ using UnityEngine;
 public class Pause : MonoBehaviour
 {
     public GameObject SettingsUI;
+
     private void OnEnable()
     {
-        SettingsUI.SetActive(false);
-        Time.timeScale = 0;
-    }
-
-    private void OnDisable()
-    {
-        Time.timeScale = 1;
+        if (SettingsUI != null) SettingsUI.SetActive(false);
     }
 
     public void Resume()
     {
-        gameObject.SetActive(false);
+        if (UIManager.Instance != null)
+        {
+            UIManager.Instance.OnPause();
+        }
     }
 
     public void Settings()
     {
-        if (SettingsUI.activeSelf)
+        if (SettingsUI != null)
         {
-            SettingsUI.SetActive(false);
-        }
-        else
-        {
-            SettingsUI.SetActive(true);
+            SettingsUI.SetActive(!SettingsUI.activeSelf);
         }
     }
 
     public void MainMenu()
     {
-        GameManager.Instance.LoadMainMenuScene();
+        gameObject.SetActive(false);
+        if (UIManager.Instance != null)
+        {
+            UIManager.Instance.BackToMainMenu();
+        }
     }
 }

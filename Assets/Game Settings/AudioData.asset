@@ -36,6 +36,12 @@ MonoBehaviour:
   - Name: Breathing
     Type: 1
     AudioClip: {fileID: 8300000, guid: 416446809625340eab2b39d2bf9c8917, type: 3}
+  - Name: Walking
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 1c6f86b285050044aa1eeb4d4c973f23, type: 3}
+  - Name: Running
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 853245e3e2d59d64d97b183c0dbbd7c2, type: 3}
   SFXList:
   - Name: PickUp
     Type: 1
@@ -55,6 +61,12 @@ MonoBehaviour:
   - Name: OpenLocker
     Type: 1
     AudioClip: {fileID: 8300000, guid: 9b737b2b0eb099c4a8087ba94f68ac5a, type: 3}
+  - Name: FlashOn
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 51ef10aa5ca63354d93723af91a0d9d5, type: 3}
+  - Name: FlashOff
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 67c6463a60e996544b2e3e9f3b102b10, type: 3}
   MonsterList:
   - Name: Whisper1
     Type: 1

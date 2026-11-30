@@ -10,9 +10,12 @@ public class LoadingScreen : MonoBehaviour
 
     private void OnEnable()
     {
+        color = loadingImage.color;
         color.a = 0f;
         loadingImage.color = color;
         CanSent = false;
+
+        StartCoroutine(FadeInCoroutine()); 
     }
 
     private void OnDisable()
@@ -22,14 +25,8 @@ public class LoadingScreen : MonoBehaviour
         CanSent = false;
     }
 
-    private void Start()
-    {
-        StartCoroutine(FadeInCoroutine());
-    }
-
     private IEnumerator FadeInCoroutine()
     {
-        // Debug.Log("Loading.");
         while (loadingImage.color.a < 1f)
         {
             color.a += 1 * Time.unscaledDeltaTime;
@@ -41,7 +38,6 @@ public class LoadingScreen : MonoBehaviour
 
     public IEnumerator FadeOutCoroutine()
     {
-        // Debug.Log("Fade out");
         yield return new WaitForSecondsRealtime(1f);
         while (loadingImage.color.a > 0f)
         {
