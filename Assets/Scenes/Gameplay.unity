@@ -17737,7 +17737,7 @@ GameObject:
   - component: {fileID: 301075872}
   - component: {fileID: 301075871}
   m_Layer: 0
-  m_Name: GameObject
+  m_Name: DG3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -80225,7 +80225,7 @@ GameObject:
   - component: {fileID: 1059501716}
   - component: {fileID: 1059501715}
   m_Layer: 0
-  m_Name: GameObject (1)
+  m_Name: DG4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
