@@ -48,8 +48,8 @@ public class Player : MonoBehaviour
     {
         Instance = this;
 
-        UIManager UIManager_ = UIManager.Instance;
-        if (UIManager_ != null) { HUD = UIManager_.HUD; }
+        //UIManager UIManager_ = UIManager.Instance;
+        //if (UIManager_ != null) { HUD = UIManager_.HUD; }
 
         anim = GetComponent<PlayerAnimation>();
 
@@ -61,6 +61,14 @@ public class Player : MonoBehaviour
 
         CurrentHealth = maxHealth;
         CurrentStamina = maxStamina;
+    }
+
+    private void Start()
+    {
+        if (UIManager.Instance != null)
+        {
+            HUD = UIManager.Instance.HUD;
+        }
     }
 
     private void Update()
