@@ -102,4 +102,9 @@ public class GameManager : MonoBehaviour
 
     #endregion
 
+    public void Quit()
+    {
+        Application.Quit();
+    }
+
 }
