@@ -42,6 +42,12 @@ MonoBehaviour:
   - Name: Running
     Type: 1
     AudioClip: {fileID: 8300000, guid: 853245e3e2d59d64d97b183c0dbbd7c2, type: 3}
+  - Name: Hurt1
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 514a4b16d8c236349aef353e581d6a30, type: 3}
+  - Name: Hurt2
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 9669f8bc28d08cf469f6bcc6330e71ef, type: 3}
   SFXList:
   - Name: PickUp
     Type: 1
