@@ -6,6 +6,8 @@ public class Door : FurnitureObject
     //[SerializeField] private bool isLock = false;
     private Collider2D Collider2D;
 
+    public bool isSideDoor = false;
+
 
     private void Awake()
     {
@@ -20,18 +22,26 @@ public class Door : FurnitureObject
         if (!isLock) 
         {
             Collider2D.enabled = false;
-            ChangeSprite();
+
+            if (!isSideDoor)
+            {
+                ChangeSprite();
+            }
+            else 
+            {
+                gameObject.SetActive(false);
+            }
 
             // comment this after add pic
 
             //print(SpriteRenderer);
 
-            if (SpriteRenderer != null)
-            {
-                Color color = SpriteRenderer.color;
-                color.a = 0.25f;
-                SpriteRenderer.color = color;
-            }
+            //if (SpriteRenderer != null)
+            //{
+            //    Color color = SpriteRenderer.color;
+            //    color.a = 0.25f;
+            //    SpriteRenderer.color = color;
+            //}
 
         }
         else 

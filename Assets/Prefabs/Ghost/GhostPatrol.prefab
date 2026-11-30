@@ -113,8 +113,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.011529565, y: 0.06778085}
-  m_Size: {x: 0.50416875, y: 1.6274674}
+  m_Offset: {x: 0.0062230974, y: -0.5826317}
+  m_Size: {x: 0.28403583, y: 0.32664227}
   m_Direction: 0
 --- !u!1 &6832219250473201303
 GameObject:
@@ -143,7 +143,7 @@ Transform:
   m_GameObject: {fileID: 6832219250473201303}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -0.91, z: 0}
   m_LocalScale: {x: 0.06, y: 0.06, z: 0.06}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -207,7 +207,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
   m_BlendShapeWeights: []
 --- !u!95 &7226342251225525701
 Animator:

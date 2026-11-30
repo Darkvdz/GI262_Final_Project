@@ -166,6 +166,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e14f3d20887308642925903ea07d4e7e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StorageObject
+  isLock: 0
   on: {fileID: -5527987429711102156, guid: a95eab06c36504a60b286de4e9356932, type: 3}
   off: {fileID: -7006072801687905685, guid: cca22eb9db50b46a68f357d341cb49bc, type: 3}
   isSwapSpriteAble: 0

@@ -151,8 +151,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6f381fa5a964af34497d1576691bc4a3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckPoint
+  isLock: 0
   on: {fileID: 0}
   off: {fileID: 0}
+  isSwapSpriteAble: 0
   checkPoint: {fileID: 6634276823168414609}
 --- !u!1001 &4214893784844458635
 PrefabInstance:
