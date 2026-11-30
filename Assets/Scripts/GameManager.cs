@@ -6,7 +6,7 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
     
-    private Transform lastCheckPoint;
+    public Transform lastCheckPoint;
 
     private void Awake()
     {
