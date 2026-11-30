@@ -15,14 +15,18 @@ MonoBehaviour:
   showPortraits: 1
   dialogueLines:
   - speaker: 2
+    customSpeakerName: ???
     text: Hi I'm a ghost
     choices: []
   - speaker: 2
+    customSpeakerName: ???
     text: I'm friendly
     choices: []
   - speaker: 2
+    customSpeakerName: ???
     text: I can help you
     choices: []
   - speaker: 1
+    customSpeakerName: "\u0E13\u0E31\u0E10\u0E01\u0E38\u0E25"
     text: I am so glad for your help
     choices: []
