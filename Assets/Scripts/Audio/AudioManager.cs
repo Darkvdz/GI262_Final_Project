@@ -13,15 +13,17 @@ public class AudioManager : MonoBehaviour
 
     private void Awake()
     {
-        audioPlayer = this.gameObject;
         if (Instance == null)
         {
             Instance = this;
+            audioPlayer = this.gameObject;
             DontDestroyOnLoad(this.gameObject);
         }
-        else { Destroy(this.gameObject); }
-
-        // CreateAudioPlayer();
+        else
+        {
+            Destroy(this.gameObject);
+            return;
+        }
     }
 
     private void Start()
@@ -79,12 +81,11 @@ public class AudioManager : MonoBehaviour
 
     private void PlayBackground(int index)
     {
-        AudioSource audio_ = backUIAudio.GetComponent<AudioSource>();
-        audio_.Stop();
-        audio_.clip = data.AudioList[index].AudioClip;
-        audio_.volume = data.GlobalVolume;
-        audio_.loop = true;
-        audio_.Play();
+        backgroundMusicAudio.Stop();
+        backgroundMusicAudio.clip = data.AudioList[index].AudioClip;
+        backgroundMusicAudio.volume = data.GlobalVolume;
+        backgroundMusicAudio.loop = true;
+        backgroundMusicAudio.Play();
     }
 
     private void playSFX(int index)
@@ -94,25 +95,28 @@ public class AudioManager : MonoBehaviour
         audio_.volume = data.GlobalVolume;
         audio_.Play();
 
-        DestroyAudio(audio_);
+        StartCoroutine(DestroyAudio(audio_));
     }
 
     private void PlayUI(int index)
     {
-        AudioSource audio_ = backgroundMusicAudio.GetComponent<AudioSource>();
-        audio_.Stop();
-        audio_.clip = data.AudioList[index].AudioClip;
-        audio_.volume = data.GlobalVolume;
-        audio_.Play();
+        backUIAudio.Stop();
+        backUIAudio.clip = data.AudioList[index].AudioClip;
+        backUIAudio.volume = data.GlobalVolume;
+        backUIAudio.Play();
     }
 
     private IEnumerator DestroyAudio(AudioSource audio_)
     {
-        while (audio_.isPlaying && audio_ != null)
+        while (audio_ != null && audio_.isPlaying)
         {
-            yield return new WaitForSeconds(1f);
+            yield return new WaitForSecondsRealtime(1f);
         }
-        Destroy(audio_);
+
+        if (audio_ != null)
+        {
+            Destroy(audio_);
+        }
     }
 
     private void CreateAudioPlayer()
