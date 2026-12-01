@@ -3,13 +3,21 @@ using UnityEngine;
 public class CheckPointTrigger : MonoBehaviour
 {
     [Header("Check Point Settings")]
-    [SerializeField] private Transform checkPoint; 
+    [SerializeField] private Transform checkPoint;
     [SerializeField] private bool triggerOnce = true;
 
     private bool hasTriggered = false;
 
+    int i = 0;
+
     private void OnTriggerEnter2D(Collider2D other)
     {
+        if (i == 0)
+        {
+            i++;
+            AudioManager.Instance.PlayAudio("SpawnPoint");
+        }
+
         print("trigger");
 
         if (triggerOnce && hasTriggered) return;
