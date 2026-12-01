@@ -73,6 +73,9 @@ MonoBehaviour:
   - Name: FlashOff
     Type: 1
     AudioClip: {fileID: 8300000, guid: 67c6463a60e996544b2e3e9f3b102b10, type: 3}
+  - Name: Door
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 2ed3fa0136c3f3c4f9e1f197e72c6081, type: 3}
   MonsterList:
   - Name: Whisper1
     Type: 1
@@ -117,6 +120,18 @@ MonoBehaviour:
   - Name: Breathing
     Type: 1
     AudioClip: {fileID: 8300000, guid: 416446809625340eab2b39d2bf9c8917, type: 3}
+  - Name: Walking
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 1c6f86b285050044aa1eeb4d4c973f23, type: 3}
+  - Name: Running
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 853245e3e2d59d64d97b183c0dbbd7c2, type: 3}
+  - Name: Hurt1
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 514a4b16d8c236349aef353e581d6a30, type: 3}
+  - Name: Hurt2
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 9669f8bc28d08cf469f6bcc6330e71ef, type: 3}
   - Name: PickUp
     Type: 1
     AudioClip: {fileID: 8300000, guid: 2eacadae2121c465fb3e59c6a4dd4438, type: 3}
@@ -135,6 +150,15 @@ MonoBehaviour:
   - Name: OpenLocker
     Type: 1
     AudioClip: {fileID: 8300000, guid: 9b737b2b0eb099c4a8087ba94f68ac5a, type: 3}
+  - Name: FlashOn
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 51ef10aa5ca63354d93723af91a0d9d5, type: 3}
+  - Name: FlashOff
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 67c6463a60e996544b2e3e9f3b102b10, type: 3}
+  - Name: Door
+    Type: 1
+    AudioClip: {fileID: 8300000, guid: 2ed3fa0136c3f3c4f9e1f197e72c6081, type: 3}
   - Name: Whisper1
     Type: 1
     AudioClip: {fileID: 8300000, guid: da96b73a3b6e246cbb0a4d98b614b8bb, type: 3}

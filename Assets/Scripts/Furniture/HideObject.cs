@@ -64,7 +64,7 @@ public class HideObject : FurnitureObject
         {
             if (AudioManager.Instance != null)
             {
-                AudioManager.Instance.PlayAudio("เข้าที่แอบ");
+                AudioManager.Instance.PlayAudio("OpenLocker");
             }
 
             Player.Instance.SetPlayerHide(true);
@@ -84,6 +84,7 @@ public class HideObject : FurnitureObject
             Player.Instance.HidePlayer();
             isPlayerUse = false;
             Player.Instance.canMove = true;
+            AudioManager.Instance.PlayAudio("CloseLocker");
 
             if (GetComponent<ShowLight>() != null)
             {

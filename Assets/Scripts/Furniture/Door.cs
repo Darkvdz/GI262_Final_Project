@@ -23,7 +23,7 @@ public class Door : FurnitureObject
         {
             if (AudioManager.Instance != null)
             {
-                AudioManager.Instance.PlayAudio("ชื่อเสียงเปิดประตู");
+                AudioManager.Instance.PlayAudio("Door");
             }
 
             Collider2D.enabled = false;

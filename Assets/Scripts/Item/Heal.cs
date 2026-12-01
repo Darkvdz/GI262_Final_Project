@@ -18,10 +18,10 @@ public class Heal : ItemBase, IPointerClickHandler
         {
             Player.Instance.Heal(healAmount);
 
-            if (AudioManager.Instance != null)
-            {
-                AudioManager.Instance.PlayAudio("àÊÕÂ§ÎÕÅ");
-            }
+            // if (AudioManager.Instance != null)
+            // {
+            //     AudioManager.Instance.PlayAudio("ï¿½ï¿½ï¿½Â§ï¿½ï¿½ï¿½");
+            // }
 
             GameManager.Instance.currentStorage.haveHeal = false;
             this.gameObject.SetActive(false);

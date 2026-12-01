@@ -28,7 +28,7 @@ public class Battery : ItemBase, IPointerClickHandler
 
             if (AudioManager.Instance != null)
             {
-                AudioManager.Instance.PlayAudio("เสียงแบต");
+                AudioManager.Instance.PlayAudio("PickUp");
             }
 
             this.gameObject.SetActive(false);

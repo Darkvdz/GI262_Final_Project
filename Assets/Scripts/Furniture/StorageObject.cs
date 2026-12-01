@@ -17,7 +17,7 @@ public class StorageObject : FurnitureObject
         {
             if (AudioManager.Instance != null)
             {
-                AudioManager.Instance.PlayAudio("à»Ô´µÙé");
+                AudioManager.Instance.PlayAudio("OpenDesk");
             }
 
             UIManager.Instance.StorageUI.SetActive(true);
@@ -36,6 +36,7 @@ public class StorageObject : FurnitureObject
             UIManager.Instance.StorageUI.SetActive(false);
             isOpen = false;
             Player.Instance.canMove = true;
+            AudioManager.Instance.PlayAudio("CloseDesk");
         }
     }
 

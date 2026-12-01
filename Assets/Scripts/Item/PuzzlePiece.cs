@@ -15,7 +15,7 @@ public class PuzzlePiece : ItemBase, IPointerClickHandler
         {
             if (AudioManager.Instance != null)
             {
-                AudioManager.Instance.PlayAudio("ชื่อเสียงเก็บกุญแจ");
+                AudioManager.Instance.PlayAudio("Click1");
             }
 
             unlockDoor();
@@ -24,7 +24,7 @@ public class PuzzlePiece : ItemBase, IPointerClickHandler
         {
             if (AudioManager.Instance != null)
             {
-                AudioManager.Instance.PlayAudio("ชื่อเสียงเก็บกระดาษ");
+                AudioManager.Instance.PlayAudio("Paper1");
             }
 
             Player.Instance.haveNumber = true;

@@ -79,7 +79,7 @@ public class Player : MonoBehaviour
         {
             Move();
         }
-        else 
+        else
         {
             rb.linearVelocity = Vector3.zero;
         }
@@ -108,6 +108,8 @@ public class Player : MonoBehaviour
         {
             speed_ *= runSpeedMultiplierWhenCrouch;
         }
+
+
         rb.linearVelocity = input.MoveValue * speed_;
     }
 
@@ -115,7 +117,7 @@ public class Player : MonoBehaviour
 
     #region Hide Set
 
-    public void SetPlayerHide(bool status) 
+    public void SetPlayerHide(bool status)
     {
         isHide = status;
     }
@@ -125,7 +127,7 @@ public class Player : MonoBehaviour
         return isHide;
     }
 
-    public void HidePlayer() 
+    public void HidePlayer()
     {
         PlayerOBJ.SetActive(!isHide);
     }
@@ -152,7 +154,7 @@ public class Player : MonoBehaviour
         UIManager.Instance.Die();
     }
 
-    public void Heal(float healAmout) 
+    public void Heal(float healAmout)
     {
         CurrentHealth += healAmout;
         CurrentHealth = Mathf.Clamp(CurrentHealth, 0, maxHealth);

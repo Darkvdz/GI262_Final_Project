@@ -117,7 +117,7 @@ public class FlashLight : MonoBehaviour
 
         if (AudioManager.Instance != null)
         {
-            AudioManager.Instance.PlayAudio("ชื่อเสียงเปิดปิดไฟฉาย");
+            AudioManager.Instance.PlayAudio("AudioManager.Instance.PlayAudio");
         }
 
         if (spotLight != null)
