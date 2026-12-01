@@ -19,34 +19,27 @@ public class Door : FurnitureObject
 
     protected override void Active(Player player)
     {
-        if (!isLock) 
+        if (!isLock)
         {
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayAudio("ชื่อเสียงเปิดประตู");
+            }
+
             Collider2D.enabled = false;
 
             if (!isSideDoor)
             {
                 ChangeSprite();
             }
-            else 
+            else
             {
                 gameObject.SetActive(false);
             }
-
-            // comment this after add pic
-
-            //print(SpriteRenderer);
-
-            //if (SpriteRenderer != null)
-            //{
-            //    Color color = SpriteRenderer.color;
-            //    color.a = 0.25f;
-            //    SpriteRenderer.color = color;
-            //}
-
         }
-        else 
+        else
         {
-            //
+    
         }
     }
 

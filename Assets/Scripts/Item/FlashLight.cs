@@ -114,6 +114,12 @@ public class FlashLight : MonoBehaviour
         if (currentbattery <= 0f) return;
 
         isOn = !isOn;
+
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayAudio("ชื่อเสียงเปิดปิดไฟฉาย");
+        }
+
         if (spotLight != null)
         {
             spotLight.enabled = isOn;

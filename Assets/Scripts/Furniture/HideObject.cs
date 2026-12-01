@@ -62,6 +62,11 @@ public class HideObject : FurnitureObject
 
         if (!Player.Instance.GetPlayerHide())
         {
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayAudio("เข้าที่แอบ");
+            }
+
             Player.Instance.SetPlayerHide(true);
             Player.Instance.HidePlayer();
             isPlayerUse = true;

@@ -15,6 +15,11 @@ public class StorageObject : FurnitureObject
     {
         if (!isOpen)
         {
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayAudio("à»Ô´µÙé");
+            }
+
             UIManager.Instance.StorageUI.SetActive(true);
             GameManager.Instance.currentStorage = this;
             spawnItem();

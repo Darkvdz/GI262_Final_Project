@@ -3,23 +3,27 @@ using System.Collections;
 
 public class AudioManager : MonoBehaviour
 {
-    public static AudioManager Instance { get; private set;}
+    public static AudioManager Instance { get; private set; }
     public AudioData data;
 
     private GameObject audioPlayer;
     private AudioSource backgroundMusicAudio;
     private AudioSource backUIAudio;
 
-
     private void Awake()
     {
         if (Instance == null)
         {
             Instance = this;
-            DontDestroyOnLoad(this);
+            DontDestroyOnLoad(this.gameObject);
+            if (data != null) data.CombineAllLists();
+            CreateAudioPlayer();
         }
-        else { Destroy(this.gameObject); }
-        CreateAudioPlayer();
+        else
+        {
+            Destroy(this.gameObject);
+            return;
+        }
     }
 
     #region Command
@@ -34,7 +38,7 @@ public class AudioManager : MonoBehaviour
 
     #region Others (Process)
 
-    private (bool,int) FindAudio(string name)
+    private (bool, int) FindAudio(string name)
     {
         int index_ = -1;
         foreach (AudioFlie audio_ in data.AudioList)
@@ -69,45 +73,57 @@ public class AudioManager : MonoBehaviour
 
     private void PlayBackground(int index)
     {
-        AudioSource audio_ = backUIAudio.GetComponent<AudioSource>();
-        audio_.Stop();
-        audio_.clip = data.AudioList[index].AudioClip;
-        audio_.volume = data.GlobalVolume;
-        audio_.loop = true;
-        audio_.Play();
+        if (backgroundMusicAudio == null) CreateAudioPlayer();
+
+        backgroundMusicAudio.Stop();
+        backgroundMusicAudio.clip = data.AudioList[index].AudioClip;
+        backgroundMusicAudio.volume = data.GlobalVolume;
+        backgroundMusicAudio.loop = true;
+        backgroundMusicAudio.Play();
     }
 
     private void playSFX(int index)
     {
+        if (audioPlayer == null) CreateAudioPlayer();
+
         AudioSource audio_ = audioPlayer.AddComponent<AudioSource>();
         audio_.clip = data.AudioList[index].AudioClip;
         audio_.volume = data.GlobalVolume;
         audio_.Play();
 
-        DestroyAudio(audio_);
+        StartCoroutine(DestroyAudio(audio_));
     }
 
     private void PlayUI(int index)
     {
-        AudioSource audio_ = backgroundMusicAudio.GetComponent<AudioSource>();
-        audio_.Stop();
-        audio_.clip = data.AudioList[index].AudioClip;
-        audio_.volume = data.GlobalVolume;
-        audio_.Play();
+        if (backUIAudio == null) CreateAudioPlayer();
+
+        backUIAudio.Stop();
+        backUIAudio.clip = data.AudioList[index].AudioClip;
+        backUIAudio.volume = data.GlobalVolume;
+        backUIAudio.Play();
     }
 
     private IEnumerator DestroyAudio(AudioSource audio_)
     {
-        while (audio_.isPlaying && audio_ != null)
+        while (audio_ != null && audio_.isPlaying)
         {
-            yield return new WaitForSeconds(1f);
+            yield return new WaitForSecondsRealtime(1f);
         }
-        Destroy(audio_);
+
+        if (audio_ != null)
+        {
+            Destroy(audio_);
+        }
     }
 
     private void CreateAudioPlayer()
     {
-        audioPlayer = new GameObject("Audio Player");
+        if (audioPlayer == null)
+        {
+            audioPlayer = new GameObject("Audio Player");
+            audioPlayer.transform.SetParent(this.transform);
+        }
 
         if (backgroundMusicAudio == null)
         {

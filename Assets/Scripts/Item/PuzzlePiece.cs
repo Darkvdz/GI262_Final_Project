@@ -13,10 +13,20 @@ public class PuzzlePiece : ItemBase, IPointerClickHandler
     {
         if (!isPaper)
         {
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayAudio("ชื่อเสียงเก็บกุญแจ");
+            }
+
             unlockDoor();
         }
         else 
         {
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayAudio("ชื่อเสียงเก็บกระดาษ");
+            }
+
             Player.Instance.haveNumber = true;
             GameManager.Instance.currentStorage.haveKey = false;
             this.gameObject.SetActive(false);

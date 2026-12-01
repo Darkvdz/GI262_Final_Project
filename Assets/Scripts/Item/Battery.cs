@@ -25,6 +25,12 @@ public class Battery : ItemBase, IPointerClickHandler
             }
 
             FlashLight.Instance.RefillBattery(energyAmount);
+
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayAudio("เสียงแบต");
+            }
+
             this.gameObject.SetActive(false);
         }
     }
